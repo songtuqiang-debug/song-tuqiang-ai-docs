@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://songtuqiang-debug.github.io/song-tuqiang-ai-docs/sitemap.xml
