@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="把需求说清楚，让 AI 更稳定地写和改代码。">
+  <title>编程代码提示词手册 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a class="active" href="index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">05-AI编程</a><span>/</span><span>编程代码提示词手册</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">05 / AI编程</p>
+        <h1>编程代码提示词手册</h1>
+        <p class="lead">把需求说清楚，让 AI 更稳定地写和改代码。</p>
+      </div>
+      
+      <main class="content-wrap">
+
+
+
+<blockquote>
+<strong>你不需要会写代码，但你需要会"说清楚要什么"。</strong> 这份手册教你怎么跟AI说清楚你的编程需求，不管你是程序员还是完全不懂代码的人。
+</blockquote>
+<hr />
+<h2 id="一不会写代码的人怎么用">一、不会写代码的人怎么用</h2>
+<h3 id="你只需要说清楚三件事">你只需要说清楚三件事：</h3>
+<ol>
+<li><strong>你想做什么</strong>（用大白话描述功能）</li>
+<li><strong>用什么技术</strong>（不确定就问AI推荐）</li>
+<li><strong>输入什么、输出什么</strong>（给什么数据，要什么结果）</li>
+</ol>
+<h3 id="模板-1完全不懂代码让ai从零开始">模板 1：完全不懂代码——让AI从零开始</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">我想做一个[功能描述，如：自动整理Excel表格的脚本/一个简单的网页/一个数据统计工具]。
+
+具体需求：
+- 输入：[你会提供什么数据，如：一个Excel文件/用户输入的文字/网页链接]
+- 输出：[你想要什么结果，如：整理后的表格/一个网页/统计数据]
+- 特殊要求：[如：速度要快/界面要好看/要能处理中文]
+
+我不太懂代码，请帮我：
+1. 推荐用什么编程语言和工具
+2. 写出完整可运行的代码
+3. 告诉我怎么运行（一步一步来）
+4. 如果需要安装什么，也告诉我怎么装</pre></div>
+<h3 id="模板-2让ai解释代码">模板 2：让AI解释代码</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请帮我解释以下代码在做什么：
+</pre></div>
+<p>[粘贴代码]</p>
+<div class="prompt-wrap"><pre class="prompt-block">
+请用大白话解释：
+1. 这段代码整体在干什么
+2. 每个关键步骤是什么意思
+3. 输入是什么，输出是什么
+4. 有没有什么需要注意的地方
+
+不要用太多专业术语，假设我完全不懂编程。</pre></div>
+<hr />
+<h2 id="二有基础的程序员怎么用">二、有基础的程序员怎么用</h2>
+<h3 id="通用技巧">通用技巧</h3>
+<ol>
+<li><strong>给出上下文</strong>——技术栈、框架版本、项目结构</li>
+<li><strong>给出约束</strong>——性能要求、兼容性、代码风格</li>
+<li><strong>给出示例</strong>——想要什么样的输出格式</li>
+<li><strong>分步骤来</strong>——先让AI出方案，确认后再写代码</li>
+</ol>
+<h3 id="模板-3功能开发">模板 3：功能开发</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请帮我实现以下功能：
+
+技术栈：[语言/框架/版本]
+项目背景：[简述项目类型和用途]
+
+功能需求：
+- [核心功能1]
+- [核心功能2]
+- [边界情况处理]
+
+约束条件：
+- [性能要求]
+- [兼容性要求]
+- [代码风格，如：遵循PEP8/使用TypeScript]
+
+请先给出实现方案（思路和关键步骤），确认后再写完整代码。</pre></div>
+<h3 id="模板-4代码审查优化">模板 4：代码审查/优化</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请审查以下代码：
+</pre></div>
+<p>[粘贴代码]</p>
+<div class="prompt-wrap"><pre class="prompt-block">
+请从以下角度分析：
+1. **Bug/逻辑错误**：有没有潜在的问题
+2. **性能**：有没有可以优化的地方
+3. **可读性**：命名、注释、结构是否清晰
+4. **安全性**：有没有安全漏洞
+5. **最佳实践**：是否符合[语言/框架]的最佳实践
+
+对每个问题，请给出修改建议和修改后的代码。</pre></div>
+<h3 id="模板-5调试排错">模板 5：调试/排错</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">我的代码出了问题，请帮我排查：
+
+代码：</pre></div>
+<p>[粘贴代码]</p>
+<div class="prompt-wrap"><pre class="prompt-block">
+预期行为：[应该怎样]
+实际行为：[实际怎样]
+错误信息（如有）：[粘贴错误信息]
+
+环境：[操作系统/语言版本/框架版本]
+
+我已经尝试过：[你试过什么方法]</pre></div>
+<h3 id="模板-6重构代码改进">模板 6：重构/代码改进</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请帮我重构以下代码：
+</pre></div>
+<p>[粘贴代码]</p>
+<div class="prompt-wrap"><pre class="prompt-block">
+重构目标：
+- [提高可读性/减少重复/提升性能/改善结构]
+- 保持功能不变
+- 添加必要的注释和类型标注
+
+请先列出你打算改哪些地方，确认后再改。</pre></div>
+<h3 id="模板-7写单元测试">模板 7：写单元测试</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请为以下代码写单元测试：
+</pre></div>
+<p>[粘贴代码]</p>
+<div class="prompt-wrap"><pre class="prompt-block">
+测试框架：[pytest/Jest/JUnit/其他]
+
+要求：
+- 覆盖正常场景
+- 覆盖边界情况
+- 覆盖异常/错误输入
+- 测试名称要能说明在测什么
+- 加上必要的注释</pre></div>
+<h3 id="模板-8api接口设计">模板 8：API/接口设计</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请帮我设计一个[类型]API：
+
+业务场景：[这个API要解决什么问题]
+用户：[谁会调用这个API]
+
+请给出：
+1. 接口列表（RESTful/GraphQL）
+2. 每个接口的请求/响应格式
+3. 认证方式
+4. 错误码设计
+5. 一个调用示例</pre></div>
+<hr />
+<h2 id="三常用场景模板">三、常用场景模板</h2>
+<h3 id="模板-9爬虫数据采集">模板 9：爬虫/数据采集</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请帮我写一个爬虫：
+
+目标网站：[URL]
+要采集的数据：[具体字段]
+数据量：[大概多少页/多少条]
+输出格式：[CSV/JSON/Excel]
+
+技术要求：
+- [反爬处理/代理/延时/并发]
+- 处理中文编码
+- 异常处理和日志
+
+请先确认这个网站能不能爬（robots.txt），再写代码。</pre></div>
+<h3 id="模板-10自动化脚本">模板 10：自动化脚本</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请帮我写一个自动化脚本：
+
+要自动化的事情：[具体描述，如：每天定时备份文件/批量重命名/自动发送邮件]
+
+触发方式：[手动运行/定时执行/事件触发]
+输入：[需要什么数据或文件]
+输出/效果：[期望的结果]
+运行环境：[Windows/Mac/Linux]
+
+请写出完整脚本，并告诉我怎么配置运行。</pre></div>
+<h3 id="模板-11excel数据处理">模板 11：Excel/数据处理</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请帮我写一个处理Excel的脚本：
+
+数据文件：[文件描述，如：一个包含销售数据的Excel]
+处理需求：
+1. [第一步：如按月份汇总]
+2. [第二步：如计算增长率]
+3. [第三步：如生成图表]
+
+输出：[新的Excel/图表/报告]
+
+技术：Python + pandas/openpyxl</pre></div>
+<h3 id="模板-12网页前端">模板 12：网页/前端</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请帮我做一个[类型]网页：
+
+页面功能：[描述]
+设计风格：[简约/现代/复古/科技感]
+需要的元素：
+- [导航栏/表单/图表/动画等]
+响应式：[是否需要适配手机]
+
+技术：[HTML+CSS/React/Vue/其他]
+参考网站（如有）：[URL]</pre></div>
+<hr />
+<h2 id="四各模型编程能力对比">四、各模型编程能力对比</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>编程能力</th>
+<th>擅长语言</th>
+<th>特色</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DeepSeek V4</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>Python, JS, Go</td>
+<td>免费、中文好、推理强</td>
+</tr>
+<tr>
+<td>GPT-5.5</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>全语言</td>
+<td>格式规范、文档好</td>
+</tr>
+<tr>
+<td>Claude Sonnet 4.6</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>Python, TS</td>
+<td>代码质量高、解释清晰</td>
+</tr>
+<tr>
+<td>通义千问</td>
+<td>⭐⭐⭐⭐</td>
+<td>Python, Java</td>
+<td>阿里生态、可执行</td>
+</tr>
+<tr>
+<td>Gemini 2.0</td>
+<td>⭐⭐⭐⭐</td>
+<td>全语言</td>
+<td>长上下文、多模态</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="不同场景选模型">不同场景选模型</h3>
+<ul>
+<li><strong>快速原型/脚本</strong> → DeepSeek V4（免费、快）</li>
+<li><strong>复杂系统设计</strong> → Claude Opus 4.7 / GPT-5.5</li>
+<li><strong>代码审查/重构</strong> → Claude Sonnet 4.6（解释最清晰）</li>
+<li><strong>调试排错</strong> → 都行，给够上下文最重要</li>
+</ul>
+<hr />
+<blockquote>
+<strong>最后提醒：</strong> AI写的代码不一定能直接跑。它可能会用不存在的库、过时的API、或者忽略边界情况。<strong>一定要先跑一遍再用</strong>，有问题就把报错信息贴回去让它修。
+</blockquote>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 05-AI编程</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="GitHubCopilot-代码补全与解释-适合持续开发.html" class="foot-link foot-prev" title="GitHubCopilot-代码补全与解释-适合持续开发">← 上一篇</a>
+<a href="AI编程IDE免费方案-KIRO-Continue-Copilot.html" class="foot-link foot-next" title="AI编程IDE免费方案-KIRO-Continue-Copilot">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="GitHubCopilot-代码补全与解释-适合持续开发.html"><span>上一篇</span><strong>GitHub Copilot</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#一不会写代码的人怎么用">一、不会写代码的人怎么用</a><a class="toc-h3" href="#你只需要说清楚三件事">你只需要说清楚三件事：</a><a class="toc-h3" href="#模板-1完全不懂代码让ai从零开始">模板 1：完全不懂代码——让AI从零开始</a><a class="toc-h3" href="#模板-2让ai解释代码">模板 2：让AI解释代码</a><a class="toc-h2" href="#二有基础的程序员怎么用">二、有基础的程序员怎么用</a><a class="toc-h3" href="#通用技巧">通用技巧</a><a class="toc-h3" href="#模板-3功能开发">模板 3：功能开发</a><a class="toc-h3" href="#模板-4代码审查优化">模板 4：代码审查/优化</a><a class="toc-h3" href="#模板-5调试排错">模板 5：调试/排错</a><a class="toc-h3" href="#模板-6重构代码改进">模板 6：重构/代码改进</a><a class="toc-h3" href="#模板-7写单元测试">模板 7：写单元测试</a><a class="toc-h3" href="#模板-8api接口设计">模板 8：API/接口设计</a><a class="toc-h2" href="#三常用场景模板">三、常用场景模板</a><a class="toc-h3" href="#模板-9爬虫数据采集">模板 9：爬虫/数据采集</a><a class="toc-h3" href="#模板-10自动化脚本">模板 10：自动化脚本</a><a class="toc-h3" href="#模板-11excel数据处理">模板 11：Excel/数据处理</a><a class="toc-h3" href="#模板-12网页前端">模板 12：网页/前端</a><a class="toc-h2" href="#四各模型编程能力对比">四、各模型编程能力对比</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">05 AI编程</a><a class="" href="30分钟做出能用的小工具-完整项目实战.html">30 分钟做出能用的小工具</a><a class="" href="Cursor-AI编程与改代码-适合非科班上手.html">Cursor AI 编程</a><a class="" href="在线AI编程工具速查-Bolt-V0-Lovable-Replit.html">在线 AI 编程工具速查</a><a class="" href="AI编程IDE免费方案-KIRO-Continue-Copilot.html">AI 编程 IDE 免费方案</a><a class="" href="Claude-Code-终端编程助手接入指南.html">Claude Code 接入指南</a><a class="" href="GitHubCopilot-代码补全与解释-适合持续开发.html">GitHub Copilot</a><a class="current" href="编程代码提示词手册.html">编程代码提示词手册</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="快速理解 AiPPT、Gamma、PPTMaster 等工具。">
+  <title>AI 自动生成 PPT · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a class="active" href="index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a href="../05-AI编程/index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">04-AI做PPT</a><span>/</span><span>AI 自动生成 PPT</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">04 / AI做PPT</p>
+        <h1>AI 自动生成 PPT</h1>
+        <p class="lead">快速理解 AiPPT、Gamma、PPTMaster 等工具。</p>
+      </div>
+      
+      <main class="content-wrap">
+
+
+
+<blockquote>
+想看完整对比和选型决策树？翻 <a href="AI做PPT工具对比-哪个最适合你的场景.html">AI做PPT工具对比-哪个最适合你的场景</a>，那篇是详细版。
+
+这页只解决一件事：<strong>你已经知道想用 AI 生成 PPT，但不确定 AiPPT / Gamma / PPT Master 这三个怎么选</strong>。
+</blockquote>
+<hr />
+<h2 id="三工具一眼对比">三工具一眼对比</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>AiPPT</th>
+<th>Gamma</th>
+<th>PPT Master</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>类型</strong></td>
+<td>国内在线工具</td>
+<td>海外在线工具</td>
+<td>开源命令行工具</td>
+</tr>
+<tr>
+<td><strong>入口</strong></td>
+<td>aippt.cn</td>
+<td>gamma.app（需翻墙）</td>
+<td>github.com/hugohe3/ppt-master（⚠️ 需要梯子访问 GitHub）</td>
+</tr>
+<tr>
+<td><strong>上手难度</strong></td>
+<td>5 分钟</td>
+<td>5 分钟</td>
+<td>半天（需 Python + API Key）</td>
+</tr>
+<tr>
+<td><strong>模板风格</strong></td>
+<td>国内办公风格丰富</td>
+<td>现代/极简/路演风强</td>
+<td>22 种专业风格（咨询风/暗色科技风/杂志风等）</td>
+</tr>
+<tr>
+<td><strong>导出格式</strong></td>
+<td>PPTX / PDF / 图片</td>
+<td>PDF（免费版有水印）/ PPTX（付费）</td>
+<td>原生可编辑 PPTX</td>
+</tr>
+<tr>
+<td><strong>中文支持</strong></td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>⭐⭐⭐</td>
+<td>⭐⭐⭐⭐⭐</td>
+</tr>
+<tr>
+<td><strong>费用</strong></td>
+<td>免费 + 会员升级</td>
+<td>免费 400 credits + 订阅</td>
+<td>项目免费，只付 API 费（约 0.6 元/份）</td>
+</tr>
+<tr>
+<td><strong>适合谁</strong></td>
+<td>国内办公场景首选</td>
+<td>海外路演/对外展示</td>
+<td>想批量产出 + 有技术基础</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="三句话决策">三句话决策</h2>
+<p><strong>AiPPT</strong>：你只用国内网络、想要中文模板多、追求"5 分钟出能用的 PPT" → 选这个</p>
+<p><strong>Gamma</strong>：你能翻墙、追求审美质感、做对外路演或产品介绍 → 选这个</p>
+<p><strong>PPT Master</strong>：你会一点 Python、想批量产出、要原生可编辑 PPTX → 选这个</p>
+<hr />
+<h2 id="ppt-master-详细信息">PPT Master 详细信息</h2>
+<p>因为另外两个是在线工具，登录就能用，不需要额外说明。<strong>PPT Master 是命令行工具，配置稍复杂，单独说一下：</strong></p>
+<ul>
+<li><strong>项目地址</strong>：https://github.com/hugohe3/ppt-master（⚠️ 需要梯子访问 GitHub）</li>
+<li><strong>输出</strong>：原生可编辑的 PPTX（不是图片拼的）</li>
+<li><strong>风格</strong>：22 种内置风格，包括咨询风、谷歌风、暗色科技风、杂志风、商业蓝、学术风等</li>
+<li><strong>环境要求</strong>：Python 3.10+ 和 AI 模型 API Key（推荐 Claude Sonnet 4.6）</li>
+<li><strong>成本</strong>：每份 PPT 约 0.6 元（仅 API 调用费）</li>
+</ul>
+<blockquote>
+💡 <strong>不会 Python？</strong> 直接用 AiPPT 或 Gamma 即可，效果对绝大多数场景已经够用。PPT Master 适合需要批量产出（一次几十份课件/方案）的进阶用户。
+</blockquote>
+<hr />
+<h2 id="想看完整工作流">想看完整工作流？</h2>
+<p>下一步：<code>PPT完整工作流-从空白到上台演讲.html</code>——从空白页到上台演讲的完整流程，里面有路演 PPT、培训 PPT、周会 PPT 三个完整场景案例。</p>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 04-AI做PPT</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="AI做PPT工具对比-哪个最适合你的场景.html" class="foot-link foot-next" title="AI做PPT工具对比-哪个最适合你的场景">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="AI做PPT工具对比-哪个最适合你的场景.html"><span>上一篇</span><strong>AI 做 PPT 工具对比</strong></a><a class="next" href="PPT完整工作流-从空白到上台演讲.html"><span>下一篇</span><strong>PPT 完整工作流</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#三工具一眼对比">三工具一眼对比</a><a class="toc-h2" href="#三句话决策">三句话决策</a><a class="toc-h2" href="#ppt-master-详细信息">PPT Master 详细信息</a><a class="toc-h2" href="#想看完整工作流">想看完整工作流？</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">04 AI做PPT</a><a class="" href="AI做PPT工具对比-哪个最适合你的场景.html">AI 做 PPT 工具对比</a><a class="current" href="AI自动生成PPT-AiPPT-Gamma-PPTMaster.html">AI 自动生成 PPT</a><a class="" href="PPT完整工作流-从空白到上台演讲.html">PPT 完整工作流</a><a class="" href="成果展示-看看AI做PPT能做到什么.html">AI 做 PPT 成果展示</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>

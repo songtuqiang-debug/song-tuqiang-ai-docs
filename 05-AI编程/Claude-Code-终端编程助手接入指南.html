@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="用终端编程助手完成更深入的项目任务。">
+  <title>Claude Code 接入指南 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a class="active" href="index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">05-AI编程</a><span>/</span><span>Claude Code 接入指南</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">05 / AI编程</p>
+        <h1>Claude Code 接入指南</h1>
+        <p class="lead">用终端编程助手完成更深入的项目任务。</p>
+      </div>
+      
+      <main class="content-wrap">
+
+
+
+<p>Claude Code 是 Anthropic 官方的 CLI 编程助手。它能直接在终端里读代码、改文件、跑命令——比在网页里问 Claude "这段代码怎么改" 高效得多。</p>
+<blockquote>
+💡 <strong>零基础用户</strong>：直接用 Cursor（图形界面，看 <code>Cursor-AI编程与改代码-适合非科班上手.html</code>）。Claude Code 适合<strong>已经会用终端</strong>的人，速度更快、操作更直接。
+</blockquote>
+<hr />
+<h2 id="适用人群">适用人群</h2>
+<ul>
+<li>开发者、程序员</li>
+<li>已经会用 VS Code、终端的非科班朋友</li>
+<li>想用 AI 改代码但不想切网页的人</li>
+<li>想做自动化、脚本、工具开发的人</li>
+</ul>
+<hr />
+<h2 id="怎么用上-claude-code">怎么用上 Claude Code</h2>
+<h3 id="方式一通过-api-key推荐">方式一：通过 API Key（推荐）</h3>
+<p><strong>第 1 步：拿到一个 Anthropic API Key</strong></p>
+<p>去 https://console.anthropic.com 注册账号 → 充值（最低 $5，需要海外信用卡）→ 点 API Keys → 创建 Key → 复制那串以 <code>sk-ant-</code> 开头的字符。</p>
+<p><strong>第 2 步：安装 Claude Code</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash">npm install -g @anthropic-ai/claude-code</pre></div>
+<p>如果报 <code>command not found: npm</code>，说明你没装 Node.js。先去 https://nodejs.org 下载 LTS 版本安装。</p>
+<p><strong>第 3 步：设置 API Key</strong></p>
+<p>Mac/Linux 用户（Terminal 里）：</p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash">export ANTHROPIC_API_KEY=sk-ant-xxxxxxxx</pre></div>
+<p>Windows 用户（PowerShell 里）：</p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="powershell">$env:ANTHROPIC_API_KEY=&quot;sk-ant-xxxxxxxx&quot;</pre></div>
+<blockquote>
+⚠️ 上面这种设置只在当前终端窗口有效。<strong>关闭终端就失效了</strong>——下次打开要重新设置。如果想永久生效，搜一下你系统对应的"环境变量永久设置"方法。
+</blockquote>
+<p><strong>第 4 步：启动</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash">claude</pre></div>
+<p>如果看到 Claude Code 的欢迎界面，说明成功了。</p>
+<h3 id="方式二通过中转-api-使用">方式二：通过中转 API 使用</h3>
+<p>很多中转站支持 Anthropic 的模型，接入方式一样：</p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash">export ANTHROPIC_BASE_URL=https://你的中转站地址/v1
+export ANTHROPIC_API_KEY=sk-你的中转key
+claude</pre></div>
+<blockquote>
+⚠️ <strong>中转站风险</strong>：中转站可能跑路、可能记录你的对话、速度和稳定性取决于这家中转站质量。<strong>只用小额充值测试，不要把全部预算砸进一家中转站。</strong> 中转出来的 Claude 可能和官方有响应速度、上下文长度、模型映射的差异。
+</blockquote>
+<h3 id="方式三官方-oauth需要海外网络">方式三：官方 OAuth（需要海外网络）</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash">claude login</pre></div>
+<p>浏览器会打开 Anthropic 的登录页面（需要能访问 anthropic.com）。</p>
+<hr />
+<h2 id="能干什么">能干什么</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>场景</th>
+<th>用法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>读代码、理解项目</td>
+<td><code>claude "解释一下这个项目是干什么的"</code></td>
+</tr>
+<tr>
+<td>改 bug</td>
+<td><code>claude "修复这个函数的边界条件"</code></td>
+</tr>
+<tr>
+<td>加功能</td>
+<td><code>claude "给这个 API 加一个分页参数"</code></td>
+</tr>
+<tr>
+<td>写测试</td>
+<td><code>claude "给这个模块写单元测试"</code></td>
+</tr>
+<tr>
+<td>重构</td>
+<td><code>claude "把这个函数拆成更小的模块"</code></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="日常操作示例">日常操作示例</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash"># 进入项目目录（用终端进入你项目所在的文件夹）
+cd my-project
+
+# 启动 Claude Code
+claude
+
+# 然后在对话里问：
+# &quot;帮我看看 package.json 里有没有过时的依赖&quot;
+# &quot;写一个 README，解释这个项目的用途和怎么安装&quot;
+# &quot;这个函数能优化吗？&quot;</pre></div>
+<blockquote>
+💡 <strong>不会 <code>cd</code> 进入目录？</strong> Mac/Windows 都可以在文件管理器里"打开终端"——右键点你想进入的文件夹 → 选"在终端中打开"或"Open in Terminal"。这样会自动进入那个目录。
+</blockquote>
+<hr />
+<h2 id="配合-u-盘工具包">配合 U 盘工具包</h2>
+<p>如果你把 Claude Code 和 OpenClaw（U 盘里的另一个工具）一起用：</p>
+<ul>
+<li>Claude Code 负责写代码、改代码</li>
+<li>OpenClaw 负责任务调度、跨平台消息、长期记忆</li>
+</ul>
+<p>两者互补，可以搭出一条「AI 编程 → 自动执行 → 结果通知」的闭环。</p>
+<hr />
+<h2 id="注意">注意</h2>
+<ul>
+<li>Claude Code 是 CLI 工具，<strong>适合已经会用终端的开发者</strong>；零基础朋友建议从 Cursor 起步，熟悉后再回来</li>
+<li>API Key 需要花钱（按 Token 计费，写代码场景一般每月 $5-20 够用，重度开发更高）</li>
+<li>中转站的 Claude 模型<strong>理论上效果接近官方</strong>，但<strong>响应速度、上下文长度、模型版本映射可能有差异</strong>——不要假设 100% 一致</li>
+<li>相比网页版 Claude，Claude Code 的优势是能直接操作你的文件系统</li>
+<li><strong>API Key 安全</strong>：不要把 Key 截图发到群里、上传到 GitHub 公开仓库</li>
+</ul>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 05-AI编程</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="Cursor-AI编程与改代码-适合非科班上手.html" class="foot-link foot-prev" title="Cursor-AI编程与改代码-适合非科班上手">← 上一篇</a>
+<a href="GitHubCopilot-代码补全与解释-适合持续开发.html" class="foot-link foot-next" title="GitHubCopilot-代码补全与解释-适合持续开发">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="AI编程IDE免费方案-KIRO-Continue-Copilot.html"><span>上一篇</span><strong>AI 编程 IDE 免费方案</strong></a><a class="next" href="GitHubCopilot-代码补全与解释-适合持续开发.html"><span>下一篇</span><strong>GitHub Copilot</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#适用人群">适用人群</a><a class="toc-h2" href="#怎么用上-claude-code">怎么用上 Claude Code</a><a class="toc-h3" href="#方式一通过-api-key推荐">方式一：通过 API Key（推荐）</a><a class="toc-h3" href="#方式二通过中转-api-使用">方式二：通过中转 API 使用</a><a class="toc-h3" href="#方式三官方-oauth需要海外网络">方式三：官方 OAuth（需要海外网络）</a><a class="toc-h2" href="#能干什么">能干什么</a><a class="toc-h3" href="#日常操作示例">日常操作示例</a><a class="toc-h2" href="#配合-u-盘工具包">配合 U 盘工具包</a><a class="toc-h2" href="#注意">注意</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">05 AI编程</a><a class="" href="30分钟做出能用的小工具-完整项目实战.html">30 分钟做出能用的小工具</a><a class="" href="Cursor-AI编程与改代码-适合非科班上手.html">Cursor AI 编程</a><a class="" href="在线AI编程工具速查-Bolt-V0-Lovable-Replit.html">在线 AI 编程工具速查</a><a class="" href="AI编程IDE免费方案-KIRO-Continue-Copilot.html">AI 编程 IDE 免费方案</a><a class="current" href="Claude-Code-终端编程助手接入指南.html">Claude Code 接入指南</a><a class="" href="GitHubCopilot-代码补全与解释-适合持续开发.html">GitHub Copilot</a><a class="" href="编程代码提示词手册.html">编程代码提示词手册</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>

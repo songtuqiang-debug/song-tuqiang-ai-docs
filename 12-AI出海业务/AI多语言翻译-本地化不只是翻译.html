@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="让翻译更接近目标市场的表达方式。">
+  <title>AI 多语言翻译与本地化 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a href="../05-AI编程/index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a class="active" href="index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">12-AI出海业务</a><span>/</span><span>AI 多语言翻译与本地化</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">12 / AI出海业务</p>
+        <h1>AI 多语言翻译与本地化</h1>
+        <p class="lead">让翻译更接近目标市场的表达方式。</p>
+      </div>
+      <div class="notice-card"><strong>使用提醒</strong><p>本页内容用于学习和实践参考。涉及平台规则、账号安全、版权、隐私、费用或商业结果的部分，请以官方说明和你的实际情况为准。</p></div>
+      <main class="content-wrap">
+
+
+
+<blockquote>
+📅 2026 年 5 月
+"翻译"和"本地化"是两件事。前者把中文换成英文，后者让目标语言的人读起来像母语广告。卖家自己在 Google Translate 上抠出来的英文/日文/西语，老外一眼就能看出来"这是中国人翻的"。AI 能帮你做"本地化"——只要你提示词写对。这一篇讲怎么让 AI 真的帮你把一段话变成另一种文化的人愿意读的东西。
+</blockquote>
+<hr />
+<h2 id="一翻译-vs-本地化的区别">一、翻译 vs 本地化的区别</h2>
+<p>最直观的对比：</p>
+<h3 id="例-1促销活动文案">例 1：促销活动文案</h3>
+<p><strong>中文原文</strong>：春节大促，全场五折！</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>处理方式</th>
+<th>结果</th>
+<th>老外感受</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>直译（Google Translate）</td>
+<td>"Spring Festival Big Promotion, All Items 50% OFF!"</td>
+<td>"Spring Festival 是啥？" 完全不懂，跳过</td>
+</tr>
+<tr>
+<td>一般翻译</td>
+<td>"Lunar New Year Sale, 50% OFF Everything"</td>
+<td>知道是亚洲节日，但跟我没关系</td>
+</tr>
+<tr>
+<td>本地化</td>
+<td>"Mid-Winter Sale: Up to 50% OFF for a Limited Time"</td>
+<td>老外能 get，会点开</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="例-2产品卖点">例 2：产品卖点</h3>
+<p><strong>中文原文</strong>：性价比之王，闭眼入！</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>处理方式</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>直译</td>
+<td>"King of cost-performance ratio, buy with eyes closed!" 老外完全懵</td>
+</tr>
+<tr>
+<td>一般翻译</td>
+<td>"Best value for money, you won't regret!" 还是中式</td>
+</tr>
+<tr>
+<td>本地化</td>
+<td>"More bang for your buck. No-brainer." 自然口语</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="例-3用户评价">例 3：用户评价</h3>
+<p><strong>中文原文</strong>：宝贝收到了，物流很快，老板态度很好，五星好评！</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>处理方式</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>直译</td>
+<td>"Baby received, logistics very fast, boss attitude very good, five stars!" 完全不通顺，老外笑出声</td>
+</tr>
+<tr>
+<td>本地化</td>
+<td>"Just got it — shipped super fast, customer service was great. 5/5 ⭐" 真实自然</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+💡 <strong>核心区别一句话</strong>：翻译是 "把字换掉"，本地化是 "把整段话拆掉重新搭一遍，目标人群读起来像母语者写的"。
+</blockquote>
+<hr />
+<h2 id="二为什么-google-translate-不够用">二、为什么 Google Translate 不够用</h2>
+<p>Google Translate / 百度翻译 / 有道翻译这类工具：</p>
+<ul>
+<li>✅ 字面意思能翻</li>
+<li>✅ 简单事实陈述能用</li>
+<li>❌ 不懂上下文（同一个词在不同行业翻译完全不同）</li>
+<li>❌ 不懂语气（正式 vs 口语 vs 营销）</li>
+<li>❌ 不懂文化背景（梗、节日、禁忌）</li>
+<li>❌ 不会改写结构（中文喜欢长句，英文喜欢短句，硬翻就别扭）</li>
+</ul>
+<p><strong>AI 模型（Claude/GPT/DeepSeek）做翻译跟传统翻译工具的区别</strong>：</p>
+<ul>
+<li>✅ 能理解上下文（你给它整段背景，它会调整翻译）</li>
+<li>✅ 能切换语气（你说"casual"它就给你口语化）</li>
+<li>✅ 能改写结构（不只是替换词，会重新组织句子）</li>
+<li>✅ 能本地化（你说"adapt for US market"它会换成本地说法）</li>
+</ul>
+<blockquote>
+⚠️ <strong>但 AI 也不是万能的</strong>：罕见小语种（如冰岛语、马耳他语）AI 训练数据少，质量会下降。母语者最终把关还是要的。
+</blockquote>
+<hr />
+<h2 id="三5-种主要语言的本地化要点">三、5 种主要语言的本地化要点</h2>
+<h3 id="1-英语美英澳区别-口语-vs-正式">1. 英语（美/英/澳区别 + 口语 vs 正式）</h3>
+<p><strong>美国英语 vs 英国英语</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>中文</th>
+<th>美国英语</th>
+<th>英国英语</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>公寓</td>
+<td>apartment</td>
+<td>flat</td>
+</tr>
+<tr>
+<td>电梯</td>
+<td>elevator</td>
+<td>lift</td>
+</tr>
+<tr>
+<td>卡车</td>
+<td>truck</td>
+<td>lorry</td>
+</tr>
+<tr>
+<td>颜色</td>
+<td>color</td>
+<td>colour</td>
+</tr>
+<tr>
+<td>中心</td>
+<td>center</td>
+<td>centre</td>
+</tr>
+<tr>
+<td>收藏夹</td>
+<td>favorites</td>
+<td>favourites</td>
+</tr>
+<tr>
+<td>邮编</td>
+<td>zip code</td>
+<td>postcode</td>
+</tr>
+<tr>
+<td>假期</td>
+<td>vacation</td>
+<td>holiday</td>
+</tr>
+<tr>
+<td>秋天</td>
+<td>fall</td>
+<td>autumn</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>口语 vs 正式</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>场景</th>
+<th>口语风格</th>
+<th>正式风格</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TikTok 文案</td>
+<td>"no cap, this thing slaps"</td>
+<td>"this product offers exceptional value"</td>
+</tr>
+<tr>
+<td>Amazon 描述</td>
+<td>mix（标题正式，描述偏口语）</td>
+<td>全部正式</td>
+</tr>
+<tr>
+<td>Email 营销</td>
+<td>"Hey friend, quick heads up..."</td>
+<td>"Dear customer, we'd like to inform you..."</td>
+</tr>
+<tr>
+<td>客服</td>
+<td>"totally hear you, let me fix this"</td>
+<td>"We apologize for the inconvenience"</td>
+</tr>
+<tr>
+<td>法律条款</td>
+<td>(不能用口语)</td>
+<td>必须正式</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>让 AI 切换的提示词</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">Translate the following Chinese marketing copy to American English (casual TikTok tone):
+[原文]
+
+Variations needed:
+1. American English, casual TikTok tone
+2. British English, neutral marketing tone
+3. American English, formal Amazon description tone</pre></div>
+<h3 id="2-日语敬语层级-文化禁忌">2. 日语（敬语层级 + 文化禁忌）</h3>
+<p>日语翻译最大的坑：<strong>敬语等级</strong>。同一句话用不同敬语，效果天差地别。</p>
+<p><strong>敬语三档</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>档位</th>
+<th>适用场景</th>
+<th>例子（"产品已发货"）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>常体</strong></td>
+<td>朋友、年轻人、社交媒体</td>
+<td>商品を発送したよ</td>
+</tr>
+<tr>
+<td><strong>丁宁体（ます形）</strong></td>
+<td>商务、客服、电商默认</td>
+<td>商品を発送いたしました</td>
+</tr>
+<tr>
+<td><strong>尊敬语/谦让语</strong></td>
+<td>高端品牌、对长辈</td>
+<td>商品をお送りいたしました</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>电商默认用丁宁体</strong>。客服回复用谦让语。社交媒体（X/Instagram）用常体。</p>
+<p><strong>日语本地化避雷</strong>：</p>
+<ul>
+<li>❌ 数字 4 / 9（谐音"死"/"苦"），不要在产品命名或定价里强调（避免 ¥1990, ¥4990）</li>
+<li>❌ "中国制造" 直翻 "中国製"——日本市场敏感，建议写 "アジア製造" 或 "海外製造"</li>
+<li>❌ 颜色：白色礼物盒在日本可以代表丧礼场合，要慎重</li>
+<li>✅ 标点：日语用 「」 不用 ""，全角逗号 、 不用 ,</li>
+<li>✅ 标题习惯：常用 ｜（全角竖线）分隔，比如 "新商品｜限定発売"</li>
+</ul>
+<p><strong>让 AI 做日语本地化的提示词</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">Translate the following to Japanese, optimized for [Rakuten / Amazon Japan / TikTok Japan / brand website]:
+[原文]
+
+Requirements:
+- Use 丁宁体 (です/ます) for the main copy
+- Use 「」 not &quot;&quot; for quotes
+- Use 全角 punctuation
+- Avoid numbers 4 and 9 in pricing if possible
+- Adapt cultural references (replace Chinese New Year with Japanese equivalents like お正月 if relevant)
+- Keep the marketing tone but make it less aggressive — Japanese audiences prefer subtlety
+
+Provide:
+1. Main translation
+2. 3 alternative phrasings for the headline (varying levels of formality)
+3. Cultural notes if any reference doesn&#x27;t translate well</pre></div>
+<h3 id="3-西班牙语拉美-vs-西班牙差异">3. 西班牙语（拉美 vs 西班牙差异）</h3>
+<p>西语全球第二大母语，4 亿人口。<strong>但西班牙的西语和拉美的西语差距很大</strong>。</p>
+<p><strong>关键差异</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>中文</th>
+<th>西班牙（España）</th>
+<th>拉美（墨/阿/智利等）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>你</td>
+<td>tú</td>
+<td>tú（部分国家用 vos）</td>
+</tr>
+<tr>
+<td>你们</td>
+<td>vosotros</td>
+<td>ustedes</td>
+</tr>
+<tr>
+<td>电脑</td>
+<td>ordenador</td>
+<td>computadora</td>
+</tr>
+<tr>
+<td>手机</td>
+<td>móvil</td>
+<td>celular</td>
+</tr>
+<tr>
+<td>公交车</td>
+<td>autobús</td>
+<td>camión / colectivo / guagua（看国家）</td>
+</tr>
+<tr>
+<td>草莓</td>
+<td>fresa</td>
+<td>fresa / frutilla（阿根廷/智利）</td>
+</tr>
+<tr>
+<td>现在</td>
+<td>ahora</td>
+<td>ahorita（墨西哥）/ ahora</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>重点</strong>：拉美内部各国也有差异。墨西哥、阿根廷、哥伦比亚的西语都不一样。</p>
+<p><strong>怎么处理</strong>：</p>
+<ul>
+<li>如果做"全西语市场"，用 <strong>中性西语 (Spanish neutral / Latin American Spanish)</strong>——电视新闻和好莱坞配音用的</li>
+<li>如果只做西班牙：用 <strong>European Spanish</strong></li>
+<li>如果只做某国：明确指定 <strong>Mexican Spanish / Argentine Spanish / Colombian Spanish</strong></li>
+</ul>
+<p><strong>提示词模板</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">Translate the following to neutral Latin American Spanish (suitable for Mexico, Colombia, Argentina, Chile):
+[原文]
+
+Constraints:
+- Use &quot;ustedes&quot; not &quot;vosotros&quot;
+- Use &quot;computadora&quot; not &quot;ordenador&quot;
+- Avoid country-specific slang (no &quot;chido&quot;/Mexico, no &quot;guay&quot;/Spain)
+- Marketing tone: warm and energetic (Latin culture appreciates expressive language)
+- Use exclamation marks where appropriate (Spanish opens with ¡ and closes with !)</pre></div>
+<p><strong>注意</strong>：西语的 ¡ 和 ¿ 是开头标点，AI 经常忘加，要明确提醒。</p>
+<h3 id="4-阿拉伯语从右到左书写-文化禁忌">4. 阿拉伯语（从右到左书写 + 文化禁忌）</h3>
+<p>阿拉伯语市场（沙特、阿联酋、埃及）是中国卖家增长最快的市场之一，但坑也最多。</p>
+<p><strong>技术坑</strong>：</p>
+<ul>
+<li>阿拉伯语<strong>从右到左</strong>书写（RTL），网页/App 设计要做 RTL 适配</li>
+<li>数字常用阿拉伯-印度数字（٠١٢٣٤٥٦٧٨٩），但西方阿拉伯数字（0-9）也通用</li>
+<li>HTML 要加 <code>dir="rtl"</code> 或 <code>lang="ar"</code></li>
+<li>Shopify 主题要支持 RTL 才不会乱版</li>
+</ul>
+<p><strong>文化禁忌（极其重要）</strong>：</p>
+<ul>
+<li>❌ <strong>不能有酒</strong>（产品图、模特动作、文案都不能涉及酒精）</li>
+<li>❌ <strong>不能有猪</strong>（食品、玩具、印花都不行）</li>
+<li>❌ <strong>不能有偶像崇拜</strong>（人形宗教雕像、佛像、十字架）</li>
+<li>❌ <strong>女性模特要"端庄"</strong>——不能露肩、露膝盖以上、低胸、紧身</li>
+<li>❌ 不能用以色列国旗、犹太教符号</li>
+<li>❌ 商业活动期间避开斋月白天（开斋后才是消费高峰）</li>
+<li>❌ 周五是穆斯林祈祷日，避免做大促</li>
+</ul>
+<p><strong>应该做</strong>：</p>
+<ul>
+<li>✅ 斋月（Ramadan）大促比黑五还重要，提前 1 个月准备</li>
+<li>✅ Eid al-Fitr（开斋节）和 Eid al-Adha（宰牲节）是消费旺季</li>
+<li>✅ 文案可以用 "halal-friendly"（清真友好）作为加分项</li>
+<li>✅ 用 "elegant", "modest", "refined" 类词</li>
+</ul>
+<p><strong>提示词模板</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">Translate the following to Modern Standard Arabic (Fusha) for Saudi Arabia / UAE market:
+[原文]
+
+Cultural adaptation requirements:
+- Avoid any reference to alcohol, pork, or non-modest content
+- Use formal, respectful tone (Arabic marketing prefers elegance over aggression)
+- Adapt holiday references: replace Christmas/Easter with Eid al-Fitr / Ramadan if appropriate
+- For numbers, use Western Arabic numerals (0-9) for prices
+- If the original has a casual joke or slang, replace it with a culturally appropriate alternative
+
+Note: Output direction is right-to-left (the result will display correctly in RTL contexts)</pre></div>
+<h3 id="5-东南亚语言泰越印尼ai-翻译容易翻车的地方">5. 东南亚语言（泰/越/印尼，AI 翻译容易翻车的地方）</h3>
+<p>东南亚四国（印尼、泰国、越南、马来）是 TikTok Shop 的主战场，中国卖家进入门槛最低。</p>
+<p><strong>印尼语（Bahasa Indonesia）</strong>：</p>
+<ul>
+<li>AI 翻译质量：⭐⭐⭐⭐ 不错（语法相对简单，词汇多有英语借词）</li>
+<li>文化禁忌：穆斯林为主，避免猪/酒/暴露内容</li>
+<li>文案风格：温和友好，多用 "kak"（哥/姐）"sis" 等亲昵称呼</li>
+</ul>
+<p><strong>泰语（ไทย）</strong>：</p>
+<ul>
+<li>AI 翻译质量：⭐⭐⭐ 中等（声调复杂，AI 经常翻得生硬）</li>
+<li>文化禁忌：避免触及王室、佛像不能踩在脚下</li>
+<li>文案风格：礼貌、含蓄、句尾加 "ค่ะ"（女）/ "ครับ"（男）显礼貌</li>
+</ul>
+<p><strong>越南语（Tiếng Việt）</strong>：</p>
+<ul>
+<li>AI 翻译质量：⭐⭐⭐ 中等偏下（声调标记容易丢）</li>
+<li>文化禁忌：相对开放，但避免战争话题</li>
+<li>文案风格：年轻、活泼、爱用感叹号</li>
+</ul>
+<p><strong>马来语（Bahasa Melayu）</strong>：</p>
+<ul>
+<li>AI 翻译质量：⭐⭐⭐⭐ 跟印尼语接近</li>
+<li>文化禁忌：穆斯林为主，比印尼更保守</li>
+<li>文案风格：礼貌、温和</li>
+</ul>
+<p><strong>AI 翻译东南亚语容易翻车的点</strong>：</p>
+<ol>
+<li><strong>字符显示</strong>：泰语、越南语的特殊字符容易在某些字体下乱码</li>
+<li><strong>声调标记</strong>：越南语的声调标记 (à á ả ã ạ) 经常被 AI 漏掉</li>
+<li><strong>方言混淆</strong>：印尼正式语 vs 印尼日常口语差距大，AI 默认给正式</li>
+<li><strong>代码切换</strong>：东南亚年轻人喜欢英语+本地语混用，AI 不一定 get</li>
+</ol>
+<p><strong>提示词模板（以印尼语为例）</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">Translate the following to Indonesian (Bahasa Indonesia) for TikTok Shop Indonesia audience aged 18-30:
+[原文]
+
+Style requirements:
+- Use casual everyday Indonesian (not the formal &quot;bahasa baku&quot;)
+- Mix in light English words where natural (e.g. &quot;promo&quot;, &quot;online shop&quot;, &quot;free ongkir&quot;)
+- Use &quot;kak&quot; / &quot;sis&quot; as casual address
+- Add emoji sparingly (Indonesian audience likes them, but not too many)
+- Marketing tone: friendly, value-focused, urgency-driven
+- For prices, use &quot;Rp&quot; prefix and dot as thousand separator (Rp 199.000)
+
+After translation, also provide:
+- 3 alternative headlines
+- Cultural note if anything needs adjustment</pre></div>
+<hr />
+<h2 id="四让-ai-做本地化而不是翻译的提示词模板">四、让 AI 做"本地化"而不是"翻译"的提示词模板</h2>
+<p><strong>这是本篇最重要的提示词模板</strong>，套这个写不会翻车：</p>
+<div class="prompt-wrap"><pre class="prompt-block">You are a professional localization expert (NOT a translator) for [target language] market.
+
+Source text:
+&quot;&quot;&quot;
+[原文，中文或英文]
+&quot;&quot;&quot;
+
+Target market: [目标市场，比如 &quot;young female TikTok users in the US, ages 18-28&quot;]
+Source language: [Chinese / English]
+Target language: [English / Japanese / Spanish / Arabic / Indonesian / etc.]
+Tone: [casual / formal / luxurious / energetic / warm]
+Platform context: [Amazon / Shopify / TikTok / Email / Customer Service]
+Original word count: [N words]
+
+Localization requirements (CRITICAL):
+1. Do NOT translate literally — REWRITE the message so it reads as if originally written by a native speaker for the target market
+2. Replace cultural references with target-culture equivalents (festivals, idioms, examples)
+3. Adjust the structure if needed (e.g. Chinese loves long sentences, English prefers short)
+4. Use target-market vocabulary (slang, current trends, platform-specific terms)
+5. Avoid any phrases that signal &quot;this was translated&quot;
+6. Keep the core marketing intent and emotion
+
+Output:
+1. Main localized version
+2. 2 alternative variations (different angle / different tone)
+3. List of cultural adaptations you made and why
+4. Flag any reference that may need further localization</pre></div>
+<p>把这个模板存成 snippet，每次出海要翻译时直接粘贴改。</p>
+<hr />
+<h2 id="五推荐工具组合">五、推荐工具组合</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>任务</th>
+<th>推荐工具</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>快速翻译（事实陈述）</strong></td>
+<td>DeepL</td>
+<td>最准的传统翻译，免费 50 万字符/月</td>
+</tr>
+<tr>
+<td><strong>本地化（营销/文案）</strong></td>
+<td>Claude > ChatGPT</td>
+<td>Claude 上下文理解最好</td>
+</tr>
+<tr>
+<td><strong>国内可用</strong></td>
+<td>DeepSeek / 通义千问</td>
+<td>没梯子用这个，质量也不差</td>
+</tr>
+<tr>
+<td><strong>批量翻译</strong></td>
+<td>DeepL Pro API + Claude 后处理</td>
+<td>先 DeepL 出量，再用 Claude 本地化润色</td>
+</tr>
+<tr>
+<td><strong>合规检查</strong></td>
+<td>Claude（让它扮演法律审查）</td>
+<td>"Review this for [target market] cultural taboos"</td>
+</tr>
+<tr>
+<td><strong>母语者复核</strong></td>
+<td>Fiverr / Preply</td>
+<td>关键页面值得花 50-100 元请人审一遍</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="deepl-vs-claude-vs-chatgpt-怎么选">DeepL vs Claude vs ChatGPT 怎么选</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>场景</th>
+<th>选哪个</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>翻译产品规格表（一行一行的事实）</td>
+<td>DeepL（最准、最快）</td>
+</tr>
+<tr>
+<td>翻译营销文案（要本地化）</td>
+<td>Claude（最懂调性）</td>
+</tr>
+<tr>
+<td>翻译客服回复（要语气）</td>
+<td>Claude / ChatGPT</td>
+</tr>
+<tr>
+<td>翻译法律条款</td>
+<td>DeepL + 律师审</td>
+</tr>
+<tr>
+<td>翻译用户评价（短句、口语）</td>
+<td>ChatGPT（能 get 口语）</td>
+</tr>
+<tr>
+<td>翻译长文章</td>
+<td>Claude（长文连贯性强）</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="六完整工作流ai-翻译-母语者复核">六、完整工作流：AI 翻译 + 母语者复核</h2>
+<p><strong>别只靠 AI</strong>。AI 把你从 0 推到 80 分，母语者把你从 80 推到 95。</p>
+<h3 id="推荐工作流">推荐工作流</h3>
+<ol>
+<li><strong>第 1 步</strong>：用 AI 出第一版本地化版本（10 分钟）</li>
+<li><strong>第 2 步</strong>：让 AI 自己审一遍（"找出 5 个最可能不像母语的地方"）（5 分钟）</li>
+<li><strong>第 3 步</strong>：根据审查结果让 AI 改写（10 分钟）</li>
+<li><strong>第 4 步</strong>：核心页面（首页、爆品详情页、Email 主标题）请母语者复核</li>
+<li><strong>第 5 步</strong>：母语者反馈后再让 AI 总结"这次的本地化错误模式"——下次提示词加进去</li>
+</ol>
+<h3 id="怎么找母语者">怎么找母语者</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>平台</th>
+<th>价格</th>
+<th>质量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Fiverr</strong></td>
+<td>$5-50</td>
+<td>看人</td>
+</tr>
+<tr>
+<td><strong>Upwork</strong></td>
+<td>$10-100/小时</td>
+<td>较稳定</td>
+</tr>
+<tr>
+<td><strong>Preply / italki</strong></td>
+<td>$15-50/小时</td>
+<td>母语老师，适合短期</td>
+</tr>
+<tr>
+<td><strong>Discord 语言交换群</strong></td>
+<td>免费/换工</td>
+<td>慢，但能交朋友</td>
+</tr>
+<tr>
+<td><strong>小红书 / 知乎</strong></td>
+<td>找海外华人</td>
+<td>适合中→英</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+⚠️ <strong>不推荐 Google Translate Community</strong>：质量参差不齐
+</blockquote>
+<hr />
+<h2 id="七踩坑提醒">七、踩坑提醒</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>坑</th>
+<th>怎么避</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>直接用 Google Translate 上 Amazon</td>
+<td>老外 0.5 秒识破，转化率低</td>
+</tr>
+<tr>
+<td>AI 翻译完不审就发</td>
+<td>至少自己读 2 遍，关键页面找母语者</td>
+</tr>
+<tr>
+<td>用一套英文打全球市场</td>
+<td>美/英/澳的英文有差，提示词要明确</td>
+</tr>
+<tr>
+<td>翻译产品名字时跟着翻</td>
+<td>品牌名一般不翻，但产品功能描述要本地化</td>
+</tr>
+<tr>
+<td>用同一套素材打中东 + 欧美</td>
+<td>中东要单独做合规版本（穿着、酒/猪元素）</td>
+</tr>
+<tr>
+<td>节日翻译直译</td>
+<td>春节→Spring Festival 错；用 Lunar New Year 或干脆替换为目标市场对应节日</td>
+</tr>
+<tr>
+<td>数字格式不本地化</td>
+<td>$1,000 vs €1.000 vs ¥1000——千分位和小数点全球不一样</td>
+</tr>
+<tr>
+<td>日期格式</td>
+<td>美国 MM/DD/YYYY，欧洲 DD/MM/YYYY，亚洲多用 YYYY-MM-DD</td>
+</tr>
+<tr>
+<td>度量单位</td>
+<td>美国用英寸/磅，全球大部分用厘米/公斤</td>
+</tr>
+<tr>
+<td>价格货币</td>
+<td>$ 不一定是美元（CAD/AUD 也是 $）——电商页面要用货币代码（USD/EUR/JPY）</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="八平台本地化测试">八、平台本地化测试</h2>
+<p>翻译做好后，最好在目标平台跑一次"本地化测试"：</p>
+<h3 id="amazon">Amazon</h3>
+<ul>
+<li>用 <a href="https://www.amazon.com/" target="_blank" rel="noopener noreferrer">Amazon</a> 作为入口，切换目标市场后查看同品类排名前 10 的 listing</li>
+<li>抄写他们的关键词、句式、卖点结构</li>
+<li>让 AI 对比你的翻译跟他们的差距</li>
+</ul>
+<h3 id="shopify-独立站">Shopify 独立站</h3>
+<ul>
+<li>装 [Hreflang 标签插件] 让 Google 知道你做了多语言版本</li>
+<li>用 [Weglot 或 LangShop] 自动多语言（这俩用 AI 翻译，质量比 Google Translate 好很多）</li>
+</ul>
+<h3 id="tiktok">TikTok</h3>
+<ul>
+<li>切到目标国家 IP 看本地用户都用什么 caption 格式</li>
+<li>看 hashtag 用本地词还是英文混用</li>
+</ul>
+<hr />
+<h2 id="九最后说一句">九、最后说一句</h2>
+<p>本地化是出海的隐形护城河。同样卖一件 T 恤：</p>
+<ul>
+<li>中文卖家 A：用 Google Translate 翻成 5 种语言，转化率 1%</li>
+<li>中文卖家 B：用 Claude + 母语者复核做了真正的本地化，转化率 4-5%</li>
+</ul>
+<p>差出来的 3-4% 就是你的利润。</p>
+<p>AI 把"做本地化"的成本从 5000 元/次压到 200 元/次（甚至更低）。这一关你要不要过，决定你能不能在海外活下去。</p>
+<blockquote>
+<strong>下一步推荐</strong>：
+- 想做独立站多语言版 → 看《AI 做独立站｜Shopify + AI 快速搭出海站》
+- 想做 TikTok 多语言投放 → 看《TikTok 短视频本土化｜海外人爱看的视频》
+- 想做跨境翻译接单 → 看《AI 跨境接单｜用 AI 差异化做高客单价》（翻译是最容易上手的接单方向之一）
+</blockquote>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 12-AI出海业务</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="TikTok短视频本土化-海外人爱看的视频.html" class="foot-link foot-prev" title="TikTok短视频本土化-海外人爱看的视频">← 上一篇</a>
+<a href="AI做独立站-Shopify+AI快速搭出海站.html" class="foot-link foot-next" title="AI做独立站-Shopify+AI快速搭出海站">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="AI写英文文案-不会英语也能做出海.html"><span>上一篇</span><strong>AI 写英文文案</strong></a><a class="next" href="AI跨境接单-用AI差异化做高客单价.html"><span>下一篇</span><strong>AI 跨境接单</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#一翻译-vs-本地化的区别">一、翻译 vs 本地化的区别</a><a class="toc-h3" href="#例-1促销活动文案">例 1：促销活动文案</a><a class="toc-h3" href="#例-2产品卖点">例 2：产品卖点</a><a class="toc-h3" href="#例-3用户评价">例 3：用户评价</a><a class="toc-h2" href="#二为什么-google-translate-不够用">二、为什么 Google Translate 不够用</a><a class="toc-h2" href="#三5-种主要语言的本地化要点">三、5 种主要语言的本地化要点</a><a class="toc-h3" href="#1-英语美英澳区别-口语-vs-正式">1. 英语（美/英/澳区别 + 口语 vs 正式）</a><a class="toc-h3" href="#2-日语敬语层级-文化禁忌">2. 日语（敬语层级 + 文化禁忌）</a><a class="toc-h3" href="#3-西班牙语拉美-vs-西班牙差异">3. 西班牙语（拉美 vs 西班牙差异）</a><a class="toc-h3" href="#4-阿拉伯语从右到左书写-文化禁忌">4. 阿拉伯语（从右到左书写 + 文化禁忌）</a><a class="toc-h3" href="#5-东南亚语言泰越印尼ai-翻译容易翻车的地方">5. 东南亚语言（泰/越/印尼，AI 翻译容易翻车的地方）</a><a class="toc-h2" href="#四让-ai-做本地化而不是翻译的提示词模板">四、让 AI 做&quot;本地化&quot;而不是&quot;翻译&quot;的提示词模板</a><a class="toc-h2" href="#五推荐工具组合">五、推荐工具组合</a><a class="toc-h3" href="#deepl-vs-claude-vs-chatgpt-怎么选">DeepL vs Claude vs ChatGPT 怎么选</a><a class="toc-h2" href="#六完整工作流ai-翻译-母语者复核">六、完整工作流：AI 翻译 + 母语者复核</a><a class="toc-h3" href="#推荐工作流">推荐工作流</a><a class="toc-h3" href="#怎么找母语者">怎么找母语者</a><a class="toc-h2" href="#七踩坑提醒">七、踩坑提醒</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">12 AI出海业务</a><a class="" href="AI做出海产品图-去中国元素的产品摄影.html">AI 做出海产品图</a><a class="" href="AI做独立站-Shopify+AI快速搭出海站.html">AI 做独立站</a><a class="" href="AI写英文文案-不会英语也能做出海.html">AI 写英文文案</a><a class="current" href="AI多语言翻译-本地化不只是翻译.html">AI 多语言翻译与本地化</a><a class="" href="AI跨境接单-用AI差异化做高客单价.html">AI 跨境接单</a><a class="" href="TikTok短视频本土化-海外人爱看的视频.html">TikTok 短视频本土化</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>

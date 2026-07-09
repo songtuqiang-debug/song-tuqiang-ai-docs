@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="了解 KIRO、Continue、Copilot 等方案。">
+  <title>AI 编程 IDE 免费方案 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a class="active" href="index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">05-AI编程</a><span>/</span><span>AI 编程 IDE 免费方案</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">05 / AI编程</p>
+        <h1>AI 编程 IDE 免费方案</h1>
+        <p class="lead">了解 KIRO、Continue、Copilot 等方案。</p>
+      </div>
+      
+      <main class="content-wrap">
+
+
+
+<p>Cursor 很好用但越来越贵。好消息是——2026 年已经有多个<strong>免费或低价接入 Claude/GPT</strong> 的编程方案。</p>
+<blockquote>
+💡 <strong>零基础用户</strong>：直接用 Cursor（看 <code>Cursor-AI编程与改代码-适合非科班上手.html</code>），图形界面、不用碰 API Key。下面这些方案适合<strong>已经在用 VS Code 的用户</strong>，想省点钱或灵活切换模型。
+</blockquote>
+<blockquote>
+📅 截至 2026 年 5 月整理。免费政策、模型版本可能更新，<strong>实际请以工具官网当前显示为准</strong>。
+</blockquote>
+<hr />
+<h2 id="api-key-是什么30-秒读懂">API Key 是什么？（30 秒读懂）</h2>
+<p><strong>API Key</strong> 就是"模型调用的充值卡密码"——一串以 <code>sk-</code> 开头的字符。你在 OpenAI/Anthropic 申请一个，填进工具里，工具就能代你调用 AI。</p>
+<p><strong>国内用户最常见的玩法</strong>是用"中转站"：付钱给国内中转服务，它帮你调用海外模型 API，不用海外信用卡。</p>
+<blockquote>
+⚠️ <strong>API Key 用法小提醒</strong>：Key 别截图发群、别上传到公开仓库。中转站建议小额充值测试，确认稳定再多充。
+</blockquote>
+<hr />
+<h2 id="方案速览">方案速览</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方案</th>
+<th>接入模型</th>
+<th>费用</th>
+<th>适合谁</th>
+<th>门槛</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>KIRO（AWS）</strong></td>
+<td>Claude Sonnet 4.6/Opus 4.7</td>
+<td>新用户免费 500 积分</td>
+<td>想免费体验 Claude 编程的人</td>
+<td>中（要 AWS 账号）</td>
+</tr>
+<tr>
+<td><strong>Continue（VS Code 插件）</strong></td>
+<td>自配 API Key</td>
+<td>只需付 API 费用</td>
+<td>已经有 Key、想灵活切模型的人</td>
+<td>高（要懂 API Key）</td>
+</tr>
+<tr>
+<td><strong>OpenCode</strong></td>
+<td>多模型，开源</td>
+<td>免费（自配 Key）</td>
+<td>想要 Claude Code 级别能力的人</td>
+<td>高（开发者向）</td>
+</tr>
+<tr>
+<td><strong>GitHub Copilot 免费版</strong></td>
+<td>GPT-5.5 级别</td>
+<td>免费（每月有限额度，以官网为准）</td>
+<td>VS Code 用户、轻度补全</td>
+<td>低</td>
+</tr>
+<tr>
+<td><strong>Cursor 免费版</strong></td>
+<td>自家模型</td>
+<td>免费（有限额度）</td>
+<td>想试试 AI IDE 的人</td>
+<td>低</td>
+</tr>
+<tr>
+<td><strong>通义灵码</strong></td>
+<td>阿里通义</td>
+<td>免费</td>
+<td>国内用户、中文友好</td>
+<td>低</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+💡 <strong>不会配置 API Key？</strong> 推荐顺序：通义灵码（最简单）→ Cursor 免费版 → GitHub Copilot 免费版 → KIRO → 其他。前 3 个都不用碰 API Key。
+</blockquote>
+<hr />
+<h2 id="推荐方案详解">推荐方案详解</h2>
+<h3 id="方案-akiroaws-注册就能免费使用-claude">方案 A：KIRO（AWS）— 注册就能免费使用 Claude</h3>
+<p>KIRO 是 AWS 推出的 AI 编程助手。新用户注册时通常会送一定数量的免费体验积分（具体数量、有效期以注册时官网显示为准）。可以用来调用 Claude 系列等代码模型。</p>
+<p><strong>怎么用：</strong></p>
+<ol>
+<li>访问 https://kiro.dev/</li>
+<li>注册 AWS 账号（需手机号 + 信用卡用于实名认证，不一定立即扣费）</li>
+<li>下载 KIRO 桌面端或 VS Code 插件</li>
+<li>开始用</li>
+</ol>
+<blockquote>
+⚠️ <strong>AWS 账号注册门槛偏高</strong>：需要绑定信用卡（即使是免费体验阶段）。如果你只想免费用 AI 编程，国产的通义灵码会简单很多。
+</blockquote>
+<h3 id="方案-bcontinuevs-code-插件-灵活切换模型">方案 B：Continue（VS Code 插件）— 灵活切换模型</h3>
+<p>如果你已经有 Claude / OpenAI 的 API Key（或中转站 Key），Continue 是最灵活的方案。</p>
+<p><strong>怎么用：</strong></p>
+<ol>
+<li>VS Code 安装「Continue」插件</li>
+<li>设置里配你的 API Key（API Key 在哪里复制？OpenAI 在 https://platform.openai.com/api-keys，Claude 在 https://console.anthropic.com，中转站则看你买的那家）</li>
+<li>选模型：Claude Sonnet / GPT-5 都行</li>
+<li>在 VS Code 里选中代码 → Ctrl+I 就能问</li>
+</ol>
+<blockquote>
+⚠️ <strong>API Key 安全提醒</strong>：
+- 不要把 Key 截图发到群里、上传到 GitHub 公开仓库
+- 不要在不明网站、聊天机器人里粘贴你的 Key
+- 中转站 Key 建议先小额充值测试，确认稳定再充更多
+</blockquote>
+<h3 id="方案-cgithub-copilot-免费版">方案 C：GitHub Copilot 免费版</h3>
+<p>VS Code 里装 GitHub Copilot 插件，用 GitHub 账号登录就有每月一定数量的免费补全（具体额度以 GitHub 官网为准）。</p>
+<p><strong>适合</strong>：已经在用 VS Code 写代码的人，作为"代码补全助手"，不是"全自动写程序"。</p>
+<hr />
+<h2 id="哪个方案适合你">哪个方案适合你</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你的情况</th>
+<th>推荐</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>完全不会编程</strong></td>
+<td>推荐先看 Cursor 入门（更适合零基础）</td>
+</tr>
+<tr>
+<td><strong>国内用户、不想折腾、不想注册海外账号</strong></td>
+<td>通义灵码</td>
+</tr>
+<tr>
+<td><strong>想免费体验最强模型（Claude 编程）</strong></td>
+<td>KIRO（注意 AWS 账号门槛）</td>
+</tr>
+<tr>
+<td><strong>已经有 API Key，想 VS Code 用</strong></td>
+<td>Continue</td>
+</tr>
+<tr>
+<td><strong>VS Code 老用户，只要补全够用</strong></td>
+<td>GitHub Copilot 免费版</td>
+</tr>
+<tr>
+<td><strong>想用 Claude Code CLI</strong></td>
+<td>看 <a href="Claude-Code-终端编程助手接入指南.html">Claude-Code-终端编程助手接入指南</a>（要会终端）</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="注意">注意</h2>
+<ul>
+<li>KIRO 的免费积分不是无限的，重度编程几天可能用完</li>
+<li>Continue 本身免费，但调用模型需要 API Key，Key 要花钱</li>
+<li>"免费接入 Claude"看似诱人，但中转站 Key 有跑路风险，<strong>只用小额，不要把主账号余额都充进去</strong></li>
+<li>不要在未经验证的网站输入你的 API Key</li>
+<li><strong>本文所有数据为 2026 年 5 月整理时观察到的情况，实际请以工具官网当前显示为准</strong></li>
+</ul>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 05-AI编程</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="编程代码提示词手册.html" class="foot-link foot-prev" title="编程代码提示词手册">← 上一篇</a>
+<a href="在线AI编程工具速查-Bolt-V0-Lovable-Replit.html" class="foot-link foot-next" title="在线AI编程工具速查-Bolt-V0-Lovable-Replit">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="在线AI编程工具速查-Bolt-V0-Lovable-Replit.html"><span>上一篇</span><strong>在线 AI 编程工具速查</strong></a><a class="next" href="Claude-Code-终端编程助手接入指南.html"><span>下一篇</span><strong>Claude Code 接入指南</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#api-key-是什么30-秒读懂">API Key 是什么？（30 秒读懂）</a><a class="toc-h2" href="#方案速览">方案速览</a><a class="toc-h2" href="#推荐方案详解">推荐方案详解</a><a class="toc-h3" href="#方案-akiroaws-注册就能免费使用-claude">方案 A：KIRO（AWS）— 注册就能免费使用 Claude</a><a class="toc-h3" href="#方案-bcontinuevs-code-插件-灵活切换模型">方案 B：Continue（VS Code 插件）— 灵活切换模型</a><a class="toc-h3" href="#方案-cgithub-copilot-免费版">方案 C：GitHub Copilot 免费版</a><a class="toc-h2" href="#哪个方案适合你">哪个方案适合你</a><a class="toc-h2" href="#注意">注意</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">05 AI编程</a><a class="" href="30分钟做出能用的小工具-完整项目实战.html">30 分钟做出能用的小工具</a><a class="" href="Cursor-AI编程与改代码-适合非科班上手.html">Cursor AI 编程</a><a class="" href="在线AI编程工具速查-Bolt-V0-Lovable-Replit.html">在线 AI 编程工具速查</a><a class="current" href="AI编程IDE免费方案-KIRO-Continue-Copilot.html">AI 编程 IDE 免费方案</a><a class="" href="Claude-Code-终端编程助手接入指南.html">Claude Code 接入指南</a><a class="" href="GitHubCopilot-代码补全与解释-适合持续开发.html">GitHub Copilot</a><a class="" href="编程代码提示词手册.html">编程代码提示词手册</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>

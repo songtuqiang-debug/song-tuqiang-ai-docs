@@ -1,0 +1,1672 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="用更明确的镜头、动作和场景描述提升视频稳定性。">
+  <title>AI 视频生成提示词手册 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a class="active" href="index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a href="../05-AI编程/index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">03-AI视频</a><span>/</span><span>AI 视频生成提示词手册</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">03 / AI视频</p>
+        <h1>AI 视频生成提示词手册</h1>
+        <p class="lead">用更明确的镜头、动作和场景描述提升视频稳定性。</p>
+      </div>
+      <div class="notice-card"><strong>使用提醒</strong><p>本页内容用于学习和实践参考。涉及平台规则、账号安全、版权、隐私、费用或商业结果的部分，请以官方说明和你的实际情况为准。</p></div>
+      <main class="content-wrap">
+
+
+
+<blockquote>
+<strong>2025-2026是AI视频爆发年。</strong> 可灵3.0、即梦/Seedance 2.0、Veo 3.1、Runway Gen 4.5、Pika 2.5等模型已经能生成电影级视频，且大多支持原生音频同步生成。这份手册帮你直接上手。
+</blockquote>
+<hr />
+<hr />
+<h2 id="2025-2026最大趋势音视频一体化">2025-2026最大趋势：音视频一体化</h2>
+<p><strong>原生音频同步生成</strong>是今年最大的技术突破。以下模型已支持：</p>
+<ul>
+<li><strong>可灵 3.0</strong>：原生音频生成，支持80+特效</li>
+<li><strong>即梦/Seedance 2.0</strong>：全能参考，被誉为"视频ChatGPT时刻"</li>
+<li><strong>Veo 3.1</strong>：原生音频+Flow创作工具</li>
+<li><strong>Runway Gen 4.5</strong>：物理准确性大幅提升，Elo排名第一</li>
+<li><strong>Pika 2.5</strong>：Pikaffects特效+唇形同步</li>
+<li><strong>Minimax/Hailuo</strong>：LLM底层架构，高速动作场景最强</li>
+</ul>
+<hr />
+<h2 id="模型速查对比表">模型速查对比表</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>公司</th>
+<th>最新版本</th>
+<th>发布时间</th>
+<th>最大时长</th>
+<th>分辨率</th>
+<th>中文支持</th>
+<th>音频生成</th>
+<th>最佳场景</th>
+<th>上手难度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>可灵</strong></td>
+<td>快手</td>
+<td>v3.0</td>
+<td>2025.12</td>
+<td>3min</td>
+<td>原生4K</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>✅ 原生音频</td>
+<td>中文场景、人物动作</td>
+<td>低</td>
+</tr>
+<tr>
+<td><strong>即梦/Seedance</strong></td>
+<td>字节</td>
+<td>2.0</td>
+<td>2025.02</td>
+<td>10s</td>
+<td>1080p</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>✅ 原生音频</td>
+<td>创意短片、风格化</td>
+<td>低</td>
+</tr>
+<tr>
+<td><strong>Veo</strong></td>
+<td>Google</td>
+<td>3.1</td>
+<td>2025.10</td>
+<td>8s</td>
+<td>4K</td>
+<td>⭐⭐⭐</td>
+<td>✅ 原生音频</td>
+<td>自然风景、物理真实感</td>
+<td>低</td>
+</tr>
+<tr>
+<td><strong>Runway</strong></td>
+<td>Runway</td>
+<td>Gen 4.5</td>
+<td>2025.12</td>
+<td>10s</td>
+<td>1080p</td>
+<td>⭐⭐</td>
+<td>✅ 原生音频</td>
+<td>广告片、概念视频</td>
+<td>中</td>
+</tr>
+<tr>
+<td><strong>Pika</strong></td>
+<td>Pika</td>
+<td>2.5</td>
+<td>2025.02</td>
+<td>10s</td>
+<td>1080p</td>
+<td>⭐⭐</td>
+<td>✅ 唇形同步</td>
+<td>创意特效、风格转换</td>
+<td>低</td>
+</tr>
+<tr>
+<td><strong>Minimax/Hailuo</strong></td>
+<td>Minimax</td>
+<td>—</td>
+<td>2024-2025</td>
+<td>—</td>
+<td>1080p</td>
+<td>⭐⭐⭐</td>
+<td>❌</td>
+<td>高速动作、运动场景</td>
+<td>低</td>
+</tr>
+<tr>
+<td><strong>Luma Dream Machine</strong></td>
+<td>Luma</td>
+<td>—</td>
+<td>2024-2025</td>
+<td>—</td>
+<td>1080p</td>
+<td>⭐⭐</td>
+<td>❌</td>
+<td>图生视频、快速原型</td>
+<td>低</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>一句话选模型：</strong></p>
+<ul>
+<li>要中文场景/人物 → 可灵 3.0</li>
+<li>要创意/风格化 → 即梦/Seedance</li>
+<li>要自然风景 → Veo 3.1</li>
+<li>要广告/电影级 → Runway Gen 4.5</li>
+<li>要免费试用 → 可灵/即梦（有免费额度）</li>
+<li>要特效/唇形同步 → Pika 2.5</li>
+<li>要高速动作场景 → Minimax/Hailuo</li>
+<li>要图生视频快速动画 → Luma Dream Machine</li>
+</ul>
+<hr />
+<h2 id="镜头语言速查表">镜头语言速查表</h2>
+<p>写AI视频提示词，<strong>镜头语言</strong>是最关键的差异点。以下是常用术语：</p>
+<h3 id="机位运动">机位运动</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>中文</th>
+<th>英文</th>
+<th>说明</th>
+<th>适用场景</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>推镜头</td>
+<td>dolly in / push in</td>
+<td>相机向前移动</td>
+<td>强调细节、制造紧张感</td>
+</tr>
+<tr>
+<td>拉镜头</td>
+<td>dolly out / pull out</td>
+<td>相机向后移动</td>
+<td>展示全景、制造孤独感</td>
+</tr>
+<tr>
+<td>摇镜头（左→右）</td>
+<td>pan right</td>
+<td>相机原地水平转动</td>
+<td>展示宽广场景</td>
+</tr>
+<tr>
+<td>摇镜头（上→下）</td>
+<td>tilt down</td>
+<td>相机原地垂直转动</td>
+<td>从天空到地面</td>
+</tr>
+<tr>
+<td>移动跟拍</td>
+<td>tracking shot</td>
+<td>相机跟随主体移动</td>
+<td>跟随人物行走</td>
+</tr>
+<tr>
+<td>斜角镜头</td>
+<td>Dutch angle / tilted</td>
+<td>画面倾斜</td>
+<td>制造不安、戏剧感</td>
+</tr>
+<tr>
+<td>航拍</td>
+<td>aerial shot / drone shot</td>
+<td>从高空俯拍</td>
+<td>展示城市、风景</td>
+</tr>
+<tr>
+<td>手持</td>
+<td>handheld</td>
+<td>轻微晃动</td>
+<td>纪录片、紧张感</td>
+</tr>
+<tr>
+<td>斯坦尼康</td>
+<td>Steadicam shot</td>
+<td>平稳跟随</td>
+<td>长镜头跟拍</td>
+</tr>
+<tr>
+<td>环绕拍摄</td>
+<td>orbit shot / 360 shot</td>
+<td>绕主体旋转</td>
+<td>展示产品/人物</td>
+</tr>
+<tr>
+<td>摇臂</td>
+<td>crane shot</td>
+<td>垂直升降</td>
+<td>高低视角切换</td>
+</tr>
+<tr>
+<td>希区柯克变焦</td>
+<td>dolly zoom</td>
+<td>推拉同时变焦</td>
+<td>眩晕、不安感</td>
+</tr>
+<tr>
+<td>焦点转换</td>
+<td>rack focus</td>
+<td>前景/背景焦点切换</td>
+<td>引导注意力</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="景别">景别</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>中文</th>
+<th>英文</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>大远景</td>
+<td>extreme wide shot (EWS)</td>
+<td>人物很小，展示环境</td>
+</tr>
+<tr>
+<td>远景</td>
+<td>wide shot (WS)</td>
+<td>人物全身+环境</td>
+</tr>
+<tr>
+<td>中景</td>
+<td>medium shot (MS)</td>
+<td>膝盖以上</td>
+</tr>
+<tr>
+<td>中近景</td>
+<td>medium close-up (MCU)</td>
+<td>胸部以上</td>
+</tr>
+<tr>
+<td>近景</td>
+<td>close-up (CU)</td>
+<td>面部特写</td>
+</tr>
+<tr>
+<td>大特写</td>
+<td>extreme close-up (ECU)</td>
+<td>眼睛/嘴等局部</td>
+</tr>
+<tr>
+<td>过肩镜头</td>
+<td>over-the-shoulder</td>
+<td>从一人肩膀后看另一人</td>
+</tr>
+<tr>
+<td>鸟瞰</td>
+<td>bird's eye view</td>
+<td>正上方俯视</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="光线">光线</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>中文</th>
+<th>英文</th>
+<th>效果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>黄金时段</td>
+<td>golden hour</td>
+<td>温暖金色，最适合拍人</td>
+</tr>
+<tr>
+<td>蓝调时刻</td>
+<td>blue hour</td>
+<td>冷蓝色调，日出前/日落后</td>
+</tr>
+<tr>
+<td>顶光</td>
+<td>overhead light</td>
+<td>戏剧性阴影</td>
+</tr>
+<tr>
+<td>侧光</td>
+<td>side lighting</td>
+<td>轮廓分明</td>
+</tr>
+<tr>
+<td>逆光</td>
+<td>backlight / silhouette</td>
+<td>剪影效果</td>
+</tr>
+<tr>
+<td>霓虹光</td>
+<td>neon lighting</td>
+<td>赛博朋克感</td>
+</tr>
+<tr>
+<td>自然光</td>
+<td>natural lighting</td>
+<td>真实日常</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="景深">景深</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>英文术语</th>
+<th>中文</th>
+<th>效果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>shallow depth of field</code></td>
+<td>浅景深</td>
+<td>主体清晰，背景模糊</td>
+</tr>
+<tr>
+<td><code>deep focus</code></td>
+<td>深焦</td>
+<td>全部清晰</td>
+</tr>
+<tr>
+<td><code>bokeh</code></td>
+<td>散景</td>
+<td>背景光点虚化</td>
+</tr>
+<tr>
+<td><code>macro lens</code></td>
+<td>微距镜头</td>
+<td>极近距离细节</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="一可灵-30kling">一、可灵 3.0（Kling）</h2>
+<blockquote>
+快手出品，中文理解最好的AI视频模型。v3.0版本于2025年12月发布，支持原生4K、原生音频生成、80+特效。
+</blockquote>
+<h3 id="版本信息">版本信息</h3>
+<ul>
+<li><strong>最新版本</strong>：Kling 3.0</li>
+<li><strong>发布时间</strong>：2025年12月</li>
+<li><strong>核心特点</strong>：原生4K、原生音频生成、80+特效、中文理解最佳</li>
+</ul>
+<h3 id="提示词结构">提示词结构</h3>
+<div class="prompt-wrap"><pre class="prompt-block">[场景描述]，[人物/主体描述]，[动作描述]，[光线/氛围]
+镜头：[机位运动]
+风格：[视频风格]
+音频：[音效/音乐描述]</pre></div>
+<h3 id="六要素公式可灵推荐">六要素公式（可灵推荐）</h3>
+<div class="prompt-wrap"><pre class="prompt-block">(镜头运动) + (镜头类型) + (主体与动作) + (场景与光线) + (风格与氛围) + (物理细节)</pre></div>
+<h3 id="模板-1中式场景">模板 1：中式场景</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">古镇街道，清晨时分，一位身穿汉服的年轻女子正在石桥上撑着油纸伞缓步行走，
+阳光透过树叶洒下斑驳光影，
+镜头从远景缓慢推近到中景
+风格：电影质感
+音频：鸟鸣、流水声、轻柔的古筝背景音乐</pre></div>
+<h3 id="模板-2产品展示">模板 2：产品展示</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">[产品名称]放置在大理石台面上，金属质感反射环境光，
+柔和的工作室灯光从左侧打来，
+产品缓慢旋转，镜头从远景推近到特写，
+画面质感：高级、简约、科技感
+音频：轻柔的电子音乐、产品旋转时的机械声</pre></div>
+<h3 id="模板-3人物动作">模板 3：人物动作</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">一个穿着白色T恤的年轻男子在篮球场上运球，
+表情专注，汗水顺着脸颊滑落，
+黄昏时分，金色阳光从侧面打来，
+镜头跟拍，景别为中景
+风格：纪录片质感
+音频：篮球撞击地面的声音、观众欢呼</pre></div>
+<h3 id="模板-4美食制作">模板 4：美食制作</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">特写镜头，厨师在厨房中制作[菜品名称]，
+[食材]在锅中翻炒，油烟升腾，
+暖色调灯光，画面充满食欲感，
+镜头从锅中特写缓慢拉远展示整道菜
+音频：油锅滋滋声、锅铲碰撞声、轻快的背景音乐</pre></div>
+<h3 id="模板-5城市夜景">模板 5：城市夜景</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">城市夜景，高楼大厦的霓虹灯倒映在河面上，
+车流如织，光轨交错，
+镜头从高处航拍缓慢下降到水面，
+风格：赛博朋克、电影质感
+音频：城市环境音、远处的车流声、电子氛围音乐</pre></div>
+<h3 id="模板-6宠物日常">模板 6：宠物日常</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">一只[宠物品种]在[场景]中[具体动作]，
+毛发柔顺，眼神灵动，
+[光线描述]，
+镜头跟拍，景别为近景
+风格：温馨治愈
+音频：宠物的叫声/脚步声、轻柔的钢琴背景音乐</pre></div>
+<h3 id="模板-7节日祝福">模板 7：节日祝福</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">[节日名称]主题场景，[具体装饰元素]，
+[人物/卡通角色]在画面中央[动作]，
+喜庆的红色调，烟花绽放，
+镜头从近景缓慢拉远展示全景
+风格：喜庆、温馨
+音频：节日音乐、烟花爆炸声、欢呼声</pre></div>
+<h3 id="可灵进阶技巧">可灵进阶技巧</h3>
+<h4 id="物理属性强调">物理属性强调</h4>
+<div class="prompt-wrap"><pre class="prompt-block">Heavy rain falling in visible sheets
+Loose silk fabric rippling in the breeze
+Thick smoke slowly expanding</pre></div>
+<h4 id="详细描述主体">详细描述主体</h4>
+<p>发色、服装、姿势对一致性渲染很重要：</p>
+<div class="prompt-wrap"><pre class="prompt-block">A young woman with long black hair wearing a red silk cheongsam, 
+standing gracefully with hands clasped, gentle smile</pre></div>
+<h4 id="额外功能">额外功能</h4>
+<ul>
+<li><strong>负向提示词支持</strong>：可使用负面提示词精准控制画面</li>
+<li><strong>MasterShot功能</strong>：自动优化镜头语言</li>
+<li><strong>结构化提示格式</strong>：<code>[场景], [风格], [运动]</code></li>
+</ul>
+<h3 id="可灵-30-常见踩坑">可灵 3.0 常见踩坑</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>解决方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>动作太快/太慢</td>
+<td>可灵的节奏控制不够精确，多次生成选最好的</td>
+</tr>
+<tr>
+<td>人物面部崩坏</td>
+<td>避免面部特写，用中景</td>
+</tr>
+<tr>
+<td>复杂场景混乱</td>
+<td>简化场景描述，一次只做一件事</td>
+</tr>
+<tr>
+<td>长视频中间断</td>
+<td>分段生成，后期剪辑拼接</td>
+</tr>
+<tr>
+<td>音频不匹配</td>
+<td>明确描述音频内容，避免过于复杂的音效要求</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="二即梦seedance-20">二、即梦/Seedance 2.0</h2>
+<blockquote>
+字节跳动出品，2025年2月发布，全能参考能力被誉为"视频ChatGPT时刻"。创意性强，风格化表现优秀。
+</blockquote>
+<h3 id="版本信息">版本信息</h3>
+<ul>
+<li><strong>最新版本</strong>：Seedance 2.0</li>
+<li><strong>发布时间</strong>：2025年2月</li>
+<li><strong>核心特点</strong>：全能参考、原生音频、创意性强、风格化优秀</li>
+</ul>
+<h3 id="提示词结构">提示词结构</h3>
+<div class="prompt-wrap"><pre class="prompt-block">[风格]风格的短视频，
+画面内容：[具体场景和主体]，
+[色彩描述]，
+[运动描述]，[氛围]
+音频：[音效/音乐描述]</pre></div>
+<h3 id="模板-8风格化短片">模板 8：风格化短片</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">赛博朋克风格的短视频，
+画面内容：未来城市的街道，霓虹灯闪烁，飞行器在空中穿梭，
+高饱和度的霓虹色调，紫色和青色为主，
+镜头从街道水平跟拍到抬头仰望天空
+风格：科幻、未来感
+音频：电子合成器音乐、飞行器呼啸声、城市环境音</pre></div>
+<h3 id="模板-9创意转场">模板 9：创意转场</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">从沙漠场景无缝过渡到海底世界，
+过渡方式：沙粒逐渐变成水泡，颜色从暖黄色渐变为深蓝色，
+前半段：金色沙漠，烈日当空，骆驼商队缓缓前行，
+后半段：深蓝海底，珊瑚礁，热带鱼群游过
+音频：风沙声渐变为水流声、海豚叫声</pre></div>
+<h3 id="模板-10抽象艺术">模板 10：抽象艺术</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">抽象艺术风格，
+画面内容：彩色墨水在水中扩散，形成流动的图案，
+慢动作拍摄，色彩鲜艳，
+镜头环绕拍摄，展示360度变化
+风格：艺术、梦幻
+音频：空灵的氛围音乐、水滴声</pre></div>
+<h3 id="模板-11二次元动漫风格">模板 11：二次元/动漫风格</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">日系动漫风格，
+画面内容：[角色描述]在[场景]中[动作]，
+色彩明亮，线条清晰，
+镜头[运动方式]
+风格：日本动漫、新海诚风格
+音频：动漫风格背景音乐、角色语音</pre></div>
+<h3 id="模板-12复古胶片风格">模板 12：复古胶片风格</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">复古胶片风格，8mm胶片质感，
+画面内容：[场景描述]，
+颗粒感明显，色彩偏暖黄，
+镜头轻微晃动，模拟手持拍摄
+风格：怀旧、文艺
+音频：老式收音机音质、爵士乐背景</pre></div>
+<h3 id="模板-13时间流逝延时摄影">模板 13：时间流逝/延时摄影</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">延时摄影风格，
+画面内容：[场景，如：城市天空从日出到日落/花朵绽放]，
+[时间跨度]的快速变化，
+镜头固定，画面内容随时间变化
+风格：自然、壮观
+音频：加速的环境音、史诗感背景音乐</pre></div>
+<h3 id="即梦seedance-20-常见踩坑">即梦/Seedance 2.0 常见踩坑</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>解决方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>风格描述太笼统</td>
+<td>具体到某个艺术家/作品风格</td>
+</tr>
+<tr>
+<td>动作不连贯</td>
+<td>描述动作的起始和结束状态</td>
+</tr>
+<tr>
+<td>音频生成不稳定</td>
+<td>简化音频描述，或后期配音</td>
+</tr>
+<tr>
+<td>画面抖动</td>
+<td>添加"stable shot"或"tripod"描述</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="三veo-31google">三、Veo 3.1（Google）</h2>
+<blockquote>
+Google出品，2025年10月发布，物理真实感最强。支持原生音频生成，配合Flow创作工具使用效果更佳。
+</blockquote>
+<h3 id="版本信息">版本信息</h3>
+<ul>
+<li><strong>最新版本</strong>：Veo 3.1</li>
+<li><strong>发布时间</strong>：2025年10月</li>
+<li><strong>核心特点</strong>：原生音频、物理真实感强、Flow创作工具</li>
+</ul>
+<h3 id="提示词结构">提示词结构</h3>
+<div class="prompt-wrap"><pre class="prompt-block">A cinematic shot of [场景描述], [时间/天气],
+[动植物元素], [光线描述],
+captured with a [镜头类型] lens, shallow depth of field,
+[色彩风格] color grading
+Audio: [音效/音乐描述]</pre></div>
+<h3 id="google官方提示词结构">Google官方提示词结构</h3>
+<div class="prompt-wrap"><pre class="prompt-block">Subject → Context → Action → Style → Camera → Composition → Lighting → Audio</pre></div>
+<h3 id="模板-14自然风景">模板 14：自然风景</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">A cinematic shot of a mountain lake at sunrise, mist rising from the water,
+pine trees framing the scene, golden hour lighting,
+captured with a wide-angle lens, deep depth of field,
+warm natural color grading
+Audio: gentle water lapping, birds singing, distant wind through trees</pre></div>
+<h3 id="模板-15物理模拟慢动作">模板 15：物理模拟/慢动作</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">Slow motion capture of [物理现象，如：water splash / glass shattering],
+1000fps, macro lens detail,
+[环境描述], studio lighting with soft shadows,
+natural color grading
+Audio: slowed-down ambient sound, deep bass impact</pre></div>
+<h3 id="模板-16动物纪录片">模板 16：动物纪录片</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">A wildlife documentary shot of [动物名称] in [自然栖息地],
+[行为描述，如：hunting / playing / resting],
+golden hour lighting, telephoto lens with shallow depth of field,
+natural earthy color grading
+Audio: natural ambient sounds, [动物叫声]</pre></div>
+<h3 id="模板-17城市风光">模板 17：城市风光</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">An aerial shot of [城市名称] cityscape at [时间],
+[建筑/街道描述], [天气条件],
+drone shot, smooth camera movement,
+cinematic color grading with enhanced contrast
+Audio: city ambiance, distant traffic, wind at altitude</pre></div>
+<h3 id="模板-18微距细节特写">模板 18：微距/细节特写</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">Extreme close-up of [主体，如：dewdrop on leaf / coffee pouring],
+macro lens, shallow depth of field,
+[光线描述], [背景虚化描述],
+[色彩风格] color grading
+Audio: [相关环境音]</pre></div>
+<h3 id="模板-19室内场景">模板 19：室内场景</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">A warm indoor scene of [场景描述],
+[人物/物体描述], natural window lighting,
+35mm lens, medium depth of field,
+soft warm color grading
+Audio: [室内环境音，如：clock ticking / kettle boiling]</pre></div>
+<h3 id="veo-31-即用模板补充">Veo 3.1 即用模板补充</h3>
+<p><strong>产品广告：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">On a matte black tabletop, a ceramic pour-over coffee dripper in glossy white steams gently. 
+Slow dolly-in, macro detail on condensation. Three-point lighting with soft rim light, 
+minimal reflections. High-contrast, modern commercial look. 
+Ambient café hush and subtle kettle pour. She says, &#x27;Meet our morning ritual.&#x27; No subtitles.</pre></div>
+<p><strong>教育动画：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A clean animated chalkboard shows a simple solar eclipse diagram: Sun, Moon, Earth labeled. 
+Smooth push-in as arrows animate to show movement. Flat, high-contrast classroom style 
+with white lines on dark green. Soft chalk scratch and classroom ambience. 
+Voice says, &#x27;An eclipse happens when the Moon blocks the Sun.&#x27; No subtitles.</pre></div>
+<p><strong>蒙太奇（3拍）：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Fast three-beat montage: 1) close-up button press; 2) medium shot product in use; 
+3) wide shot satisfied user. Crisp snap sound for each beat, then a short swell. 
+High-key lighting, modern color grade. She says, &#x27;Done.&#x27; No subtitles.</pre></div>
+<h3 id="veo-31-使用技巧">Veo 3.1 使用技巧</h3>
+<ul>
+<li>每个提示词末尾加 <code>No subtitles</code> 避免不需要的字幕</li>
+<li>使用 <code>No dialogue</code> 或 <code>No subtitles</code> 精确控制音频</li>
+<li>时间戳提示词可控制视频节奏</li>
+<li>设置为单次生成（而非多选项）以节省每日配额</li>
+</ul>
+<h3 id="veo-31-常见踩坑">Veo 3.1 常见踩坑</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>解决方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>中文提示词效果差</td>
+<td>使用英文提示词，效果提升明显</td>
+</tr>
+<tr>
+<td>人物动作不自然</td>
+<td>优先用于风景/物理场景，避免复杂人物动作</td>
+</tr>
+<tr>
+<td>时长限制</td>
+<td>最长8秒，需要分段生成后剪辑</td>
+</tr>
+<tr>
+<td>音频过于简单</td>
+<td>在提示词中详细描述音频层次</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="四runway-gen-45">四、Runway Gen 4.5</h2>
+<blockquote>
+Runway出品，2025年12月发布，物理准确性大幅提升，在Elo排名中位列第一。适合专业广告和概念视频制作。
+</blockquote>
+<h3 id="版本信息">版本信息</h3>
+<ul>
+<li><strong>最新版本</strong>：Gen 4.5</li>
+<li><strong>发布时间</strong>：2025年12月</li>
+<li><strong>核心特点</strong>：物理准确性大幅提升、Elo排名第一、原生音频</li>
+</ul>
+<h3 id="提示词结构">提示词结构</h3>
+<div class="prompt-wrap"><pre class="prompt-block">[场景描述], [镜头类型], [运动描述],
+[光线描述], [色彩风格],
+[氛围/情绪]
+Audio: [音效描述]</pre></div>
+<h3 id="运动幅度描述">运动幅度描述</h3>
+<ul>
+<li><code>subtle camera drift</code> — 微小移动</li>
+<li><code>slow gentle movement</code> — 缓慢柔和</li>
+<li><code>dynamic motion</code> — 动态运动</li>
+</ul>
+<h3 id="图生视频只需描述运动">图生视频只需描述运动</h3>
+<div class="prompt-wrap"><pre class="prompt-block">gentle wind moving through the grass
+camera slowly zooms in</pre></div>
+<p>（不需要重复描述图片中已有的内容）</p>
+<h3 id="模板-20广告片头">模板 20：广告片头</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">Dramatic product reveal, [产品名称] emerging from shadows,
+slow dolly in from wide to medium close-up,
+dramatic rim lighting, particles floating in air,
+high contrast, rich shadows, [品牌色调]
+Audio: deep bass hit, cinematic score swell, product impact sound</pre></div>
+<h3 id="模板-21概念艺术">模板 21：概念艺术</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">Concept art style, [科幻/奇幻场景描述],
+sweeping camera movement revealing the environment,
+[光线描述], [色彩调性],
+epic scale, atmospheric perspective
+Audio: orchestral score, ambient environmental sounds</pre></div>
+<h3 id="模板-22时尚美妆">模板 22：时尚/美妆</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">Fashion editorial style, [模特描述] wearing [服装/妆容],
+smooth tracking shot, studio lighting with dramatic shadows,
+high fashion color grading, desaturated with selective color pops
+Audio: upbeat electronic music, camera shutter sounds</pre></div>
+<h3 id="模板-23食品广告">模板 23：食品广告</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">Food commercial, [食品名称] being [制作/展示方式],
+extreme close-up with macro details, steam/sauce/droplets,
+warm appetizing lighting, rich saturated colors
+Audio: sizzling sounds, pouring sounds, satisfying crunch</pre></div>
+<h3 id="模板-24科技产品">模板 24：科技产品</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">Tech product showcase, [产品名称] floating in minimalist space,
+slow orbit shot, clean white background with subtle shadows,
+futuristic lighting, cool blue and silver tones
+Audio: sleek electronic sound design, subtle whooshes</pre></div>
+<h3 id="模板-25情绪短片">模板 25：情绪短片</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">Emotional cinematic moment, [人物] in [场景],
+[情绪描述], slow motion,
+golden hour backlight, lens flare,
+warm desaturated color grading, film grain
+Audio: piano melody, ambient wind, subtle heartbeat</pre></div>
+<h3 id="模板-26动作运动">模板 26：动作/运动</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">Dynamic sports/action shot, [运动员/动作描述],
+high frame rate slow motion, tracking camera,
+dramatic lighting, high contrast,
+energetic color grading with enhanced saturation
+Audio: impact sounds, crowd cheering, dramatic music build</pre></div>
+<h3 id="runway-进阶技巧">Runway 进阶技巧</h3>
+<h4 id="导演风格复制">导演风格复制</h4>
+<p>可模拟 Wes Anderson、Christopher Nolan 等导演视觉语言。</p>
+<h4 id="镜头控制参数gen-3-alpha-turbo">镜头控制参数（Gen-3 Alpha Turbo）</h4>
+<ul>
+<li>支持 Dolly、Crane、Tracking、Focal Length 等精确控制</li>
+<li>可扩展视频：Gen-3 Alpha 最长40秒，Turbo最长34秒</li>
+<li>扩展时提示词应聚焦于：镜头、角色和场景运动</li>
+</ul>
+<h3 id="runway-gen-45-常见踩坑">Runway Gen 4.5 常见踩坑</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>解决方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>价格较高</td>
+<td>按秒计费，精简提示词控制时长</td>
+</tr>
+<tr>
+<td>中文支持弱</td>
+<td>使用英文提示词</td>
+</tr>
+<tr>
+<td>人物一致性</td>
+<td>使用reference image功能保持角色一致</td>
+</tr>
+<tr>
+<td>生成速度慢</td>
+<td>复杂场景需要耐心等待，可先生成低分辨率预览</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="五pika-25">五、Pika 2.5</h2>
+<blockquote>
+Pika出品，2025年2月发布，以Pikaffects特效和唇形同步功能著称。适合创意特效和口播视频。
+</blockquote>
+<h3 id="版本信息">版本信息</h3>
+<ul>
+<li><strong>最新版本</strong>：Pika 2.5</li>
+<li><strong>发布时间</strong>：2025年2月</li>
+<li><strong>核心特点</strong>：Pikaffects特效、唇形同步、创意转换</li>
+</ul>
+<h3 id="提示词结构">提示词结构</h3>
+<div class="prompt-wrap"><pre class="prompt-block">[场景/主体描述], [动作/变化描述],
+[风格/特效描述],
+[镜头运动]
+Audio: [音频描述，包括口播内容]</pre></div>
+<h3 id="四要素公式">四要素公式</h3>
+<p>Subject + Action + Style/Setting + Camera/Visual Detail</p>
+<h3 id="模板-27唇形同步口播">模板 27：唇形同步口播</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">A [人物描述] speaking directly to camera,
+wearing [服装], [背景环境],
+natural lighting, medium close-up
+Audio: &quot;[要说出的台词内容]&quot; in [语言] with [语气，如：enthusiastic/calm] tone</pre></div>
+<h3 id="模板-28pikaffects特效---膨胀缩小">模板 28：Pikaffects特效 - 膨胀/缩小</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">[主体，如：a cat / a car] gradually inflating like a balloon,
+starting from normal size, slowly expanding,
+[背景环境], whimsical style,
+static camera shot
+Audio: cartoon inflation sound effect, playful music</pre></div>
+<h3 id="模板-29pikaffects特效---爆炸解体">模板 29：Pikaffects特效 - 爆炸/解体</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">[主体] dramatically exploding into [碎片类型，如：confetti / pixels / flowers],
+slow motion, [背景环境],
+dramatic lighting, particle effects
+Audio: explosion sound, scattered debris, triumphant music</pre></div>
+<h3 id="模板-30风格转换">模板 30：风格转换</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">Transform [实拍/照片内容] into [目标风格，如：oil painting / watercolor / anime],
+maintaining the composition and movement,
+smooth transition from real to stylized
+Audio: [风格匹配的音乐]</pre></div>
+<h3 id="模板-31物体替换融合">模板 31：物体替换/融合</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">[物体A] morphing into [物体B],
+smooth seamless transition,
+[背景环境], [光线描述]
+Audio: transformation sound effect, magical shimmer</pre></div>
+<h3 id="模板-32表情情绪夸张">模板 32：表情/情绪夸张</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">[人物/角色] with exaggerated [表情，如：surprise / joy / shock],
+eyes widening, mouth opening, dramatic reaction,
+medium close-up, [背景]
+Audio: exaggerated sound effect matching the emotion</pre></div>
+<h3 id="模板-33创意广告特效">模板 33：创意广告特效</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">[产品名称] with magical aura, sparkles emanating from it,
+levitating and slowly rotating,
+dreamy background with bokeh lights,
+fairy-tale style lighting
+Audio: magical sound effects, uplifting music crescendo</pre></div>
+<h3 id="pika-创意工具提示词写法">Pika 创意工具提示词写法</h3>
+<div class="prompt-wrap"><pre class="prompt-block"># Pikadditions（添加元素）
+Add a blue robot standing behind the couch, arms folded.
+
+# Pikaswaps（替换元素）
+Replace the basketball with a glowing orb of fire.
+
+# Pikatwists（剧情转折）
+At the end, make the cat float into space slowly.</pre></div>
+<h3 id="按模型选择详细程度">按模型选择详细程度</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>适合场景</th>
+<th>提示词风格</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pika Turbo</td>
+<td>速度优先、草稿、表情包</td>
+<td>简短简单</td>
+</tr>
+<tr>
+<td>Pika 2.2</td>
+<td>平衡质量</td>
+<td>中等详细</td>
+</tr>
+<tr>
+<td>Pika Pro</td>
+<td>高分辨率、电影级</td>
+<td>详细分层</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="pika-25-常见踩坑">Pika 2.5 常见踩坑</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>解决方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>唇形不同步</td>
+<td>确保音频清晰，语速适中，避免背景噪音</td>
+</tr>
+<tr>
+<td>特效过度</td>
+<td>描述特效程度，如"slightly"或"subtly"</td>
+</tr>
+<tr>
+<td>画面分辨率低</td>
+<td>使用upscaler后期提升分辨率</td>
+</tr>
+<tr>
+<td>中文口播效果差</td>
+<td>英文口播效果更好，中文可后期配音</td>
+</tr>
+<tr>
+<td>角色一致性差</td>
+<td>使用reference image保持角色外观</td>
+</tr>
+<tr>
+<td>过于模糊</td>
+<td>避免 <code>Make something cool happen</code> 这类描述</td>
+</tr>
+<tr>
+<td>矛盾描述</td>
+<td>避免 <code>A peaceful war zone</code></td>
+</tr>
+<tr>
+<td>过度拥挤</td>
+<td>每次只描述1-2个核心元素</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="六minimax-hailuo-ai">六、Minimax / Hailuo AI</h2>
+<blockquote>
+Minimax出品，LLM底层架构，理解叙事因果关系。高速动作场景（武术、运动、追逐、爆炸）最强。
+</blockquote>
+<h3 id="核心优势">核心优势</h3>
+<ul>
+<li><strong>LLM底层架构</strong>：理解叙事因果关系，不只是标签叠加</li>
+<li><strong>高速动作</strong>：武术、运动、追逐、爆炸等动态场景最强</li>
+<li><strong>"智能"间隙填充</strong>：自动推断中间步骤（如"进车"会自动包含开门和弯腰）</li>
+</ul>
+<h3 id="提示词公式">提示词公式</h3>
+<div class="prompt-wrap"><pre class="prompt-block">场景设定（描述主体和环境）+ 镜头运动 + 附加细节（效果、动作）</pre></div>
+<h3 id="五大技巧">五大技巧</h3>
+<ol>
+<li><strong>探索运动</strong>：先从简单动作开始</li>
+</ol>
+<div class="prompt-wrap"><pre class="prompt-block">   Woman walks slowly towards the house</pre></div>
+<ol>
+<li><strong>探索表情</strong>：微表情提升故事感</li>
+</ol>
+<div class="prompt-wrap"><pre class="prompt-block">   Woman slowly opens her brown eyes and smiles softly</pre></div>
+<ol>
+<li><strong>组合元素</strong>：动作+表情+效果</li>
+</ol>
+<div class="prompt-wrap"><pre class="prompt-block">   Woman quickly turns around with a fearful expression</pre></div>
+<ol>
+<li><strong>添加镜头运动</strong>：关键词如 <code>pulls in</code>, <code>camera pans right to reveal...</code></li>
+</ol>
+<div class="prompt-wrap"><pre class="prompt-block">   Camera pans left and reveals a creepy monster in the dimly lit room</pre></div>
+<ol>
+<li><strong>使用叙事性提示词</strong>（非标签式）</li>
+</ol>
+<div class="prompt-wrap"><pre class="prompt-block">   ❌ Cyberpunk city, rain, neon, 4k, running.
+   ✅ A cyberpunk samurai sprints desperately through a rainy Neo-Tokyo market, 
+      knocking over stalls as neon lights reflect off the wet pavement.</pre></div>
+<h3 id="i2v图生视频黄金法则">I2V（图生视频）黄金法则</h3>
+<ul>
+<li><strong>不要描述图片中已有的内容</strong>，只描述变化</li>
+<li><strong>聚焦于"差量"（The Delta）</strong></li>
+</ul>
+<div class="prompt-wrap"><pre class="prompt-block">  # 图片：悬崖上站立的人
+  ✅ Her hair and clothes blow dramatically in the strong wind as she gazes out at the sunset.
+     The clouds move rapidly across the sky.
+  ❌ A woman standing on a cliff with mountains in the background</pre></div>
+<h3 id="动作形容词提升动态感的秘诀">动作形容词（提升动态感的秘诀）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类别</th>
+<th>高效词汇</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>动词</td>
+<td>accelerates, careens, cascades, erupts, glides, hurtles, meanders, plunges, surges, whirls</td>
+</tr>
+<tr>
+<td>副词</td>
+<td>aggressively, delicately, erratically, gracefully, violently, smoothly</td>
+</tr>
+</tbody>
+</table></div>
+<div class="prompt-wrap"><pre class="prompt-block">✅ The sports car aggressively accelerates, careening around the corner
+❌ drives fast</pre></div>
+<hr />
+<h2 id="七luma-dream-machine">七、Luma Dream Machine</h2>
+<blockquote>
+图生视频能力业界领先，生成速度最快，最易上手。支持风格迁移（Pixar、Lego、anime等）。
+</blockquote>
+<h3 id="核心优势">核心优势</h3>
+<ul>
+<li><strong>图生视频最佳</strong>：将静态图片动画化能力业界领先</li>
+<li><strong>最快生成速度</strong></li>
+<li><strong>最易上手</strong></li>
+<li><strong>风格迁移</strong>：可将上传图片转为Pixar、Lego、anime等风格</li>
+</ul>
+<h3 id="最佳场景">最佳场景</h3>
+<ul>
+<li>概念图/产品图动画化</li>
+<li>快速社交媒体内容</li>
+<li>初学者快速原型</li>
+</ul>
+<hr />
+<h2 id="八通用场景模板">八、通用场景模板</h2>
+<h3 id="模板-34社交媒体短视频-推荐可灵即梦">模板 34：社交媒体短视频 【推荐：可灵/即梦】</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">适合[平台名称]发布的[时长]秒短视频，
+主题：[内容主题]，
+画面：[具体画面描述]，
+风格：[风格描述]，
+节奏：[快节奏/慢节奏/卡点]，
+比例：9:16 竖版
+音频：[背景音乐风格]，[音效]</pre></div>
+<h3 id="模板-35电商产品视频-推荐可灵runway">模板 35：电商产品视频 【推荐：可灵/Runway】</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">[产品名称]的电商展示视频，
+产品[材质/外观描述]，
+[展示方式：旋转/使用场景/拆箱/对比]，
+背景[纯色/场景化]，
+光线[明亮/高级/温馨]，
+时长[5-15]秒
+音频：[产品相关音效]，[背景音乐]</pre></div>
+<h3 id="模板-36知识科普教程类-推荐可灵即梦">模板 36：知识科普/教程类 【推荐：可灵/即梦】</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">一个[科普/教程]类短视频的开场画面，
+[主讲人/动画角色]在[场景]中[讲解/演示]，
+画面风格[真人/动画/混合]，
+[板书/图表/实物展示]元素，
+氛围[专业/轻松/有趣]
+音频：[讲解语音]，[音效]</pre></div>
+<hr />
+<h2 id="九新手选模型决策树">九、新手选模型决策树</h2>
+<div class="prompt-wrap"><pre class="prompt-block">你要做什么视频？
+│
+├─ 中文场景/中国元素/人物
+│  └─ → 可灵 3.0（中文理解最好，4K画质）
+│
+├─ 创意/风格化/艺术短片
+│  └─ → 即梦/Seedance（全能参考，创意无限）
+│
+├─ 自然风景/物理模拟
+│  └─ → Veo 3.1（物理真实感最强）
+│
+├─ 电影级广告/概念视频
+│  └─ → Runway Gen 4.5（Elo排名第一）
+│
+├─ 特效/唇形同步/口播
+│  └─ → Pika 2.5（Pikaffects特效）
+│
+├─ 高速动作/运动/追逐
+│  └─ → Minimax/Hailuo（动作场景最强）
+│
+├─ 图片快速动画化
+│  └─ → Luma Dream Machine（图生视频最佳）
+│
+├─ 想免费试试
+│  └─ → 可灵/即梦（有免费额度）
+│
+├─ 想本地部署
+│  └─ → Wan2.1 + ComfyUI（免费开源，需24GB+显存）
+│
+└─ 不确定
+   └─ → 先用可灵试（中文友好+免费额度+4K）</pre></div>
+<hr />
+<h2 id="十音视频一体化最佳实践">十、音视频一体化最佳实践</h2>
+<p>2025-2026年，<strong>原生音频同步生成</strong>成为标配。以下是使用技巧：</p>
+<h3 id="音频描述要素">音频描述要素</h3>
+<div class="prompt-wrap"><pre class="prompt-block">1. 主要声音：人物语音/主要音效
+2. 环境音：背景环境声（风声/雨声/城市噪音）
+3. 音乐：背景音乐风格和情绪
+4. 特效音：特定动作的音效（脚步/碰撞/爆炸）</pre></div>
+<h3 id="各模型音频能力对比">各模型音频能力对比</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>音频生成</th>
+<th>唇形同步</th>
+<th>音效质量</th>
+<th>音乐生成</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>可灵 3.0</td>
+<td>✅ 原生</td>
+<td>⭐⭐⭐</td>
+<td>⭐⭐⭐⭐</td>
+<td>⭐⭐⭐</td>
+</tr>
+<tr>
+<td>Seedance 2.0</td>
+<td>✅ 原生</td>
+<td>⭐⭐⭐</td>
+<td>⭐⭐⭐</td>
+<td>⭐⭐⭐</td>
+</tr>
+<tr>
+<td>Veo 3.1</td>
+<td>✅ 原生</td>
+<td>⭐⭐⭐</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>⭐⭐⭐⭐</td>
+</tr>
+<tr>
+<td>Runway Gen 4.5</td>
+<td>✅ 原生</td>
+<td>⭐⭐⭐</td>
+<td>⭐⭐⭐⭐</td>
+<td>⭐⭐⭐</td>
+</tr>
+<tr>
+<td>Pika 2.5</td>
+<td>✅ 唇形同步</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>⭐⭐⭐</td>
+<td>⭐⭐</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="十一图生视频i2v分类模板库">十一、图生视频（I2V）分类模板库</h2>
+<h3 id="人像类">人像类</h3>
+<div class="prompt-wrap"><pre class="prompt-block">[主体动作]，[头发/衣物自然运动]，[表情变化]，[环境光线变化]</pre></div>
+<p>示例：<code>Subject turns head slowly toward camera with natural facial expressions, hair moving gently in soft breeze, subtle eye movement and micro-expressions, warm light shifting slightly</code></p>
+<h3 id="风景类">风景类</h3>
+<div class="prompt-wrap"><pre class="prompt-block">[自然元素运动]，[天气/光线变化]，[镜头运动]，[时间流逝效果]</pre></div>
+<p>示例：<code>Golden hour sunlight shifts gradually through the scene, long shadows slowly lengthen, gentle breeze moves through grass and trees, distant clouds drifting, camera slowly pans right revealing more of the landscape</code></p>
+<h3 id="产品类">产品类</h3>
+<div class="prompt-wrap"><pre class="prompt-block">[产品展示运动]，[光线变化]，[镜头运动]，[物理效果]</pre></div>
+<p>示例：<code>Product slowly rotates on turntable revealing all angles, studio lighting shifts to highlight different surfaces, smooth orbit shot at eye level, subtle reflections on glossy surface</code></p>
+<h3 id="肖像动画速查">肖像动画速查</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>效果</th>
+<th>提示词</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>微表情</td>
+<td><code>Subject breathes naturally with subtle chest rise and fall, slight micro-movements, blinking, lifelike presence</code></td>
+</tr>
+<tr>
+<td>转头</td>
+<td><code>Character turns head slowly toward camera, eyes shift focus, natural expression change</code></td>
+</tr>
+<tr>
+<td>风吹</td>
+<td><code>Hair sways softly in gentle breeze, fabric ripples naturally</code></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="自然运动速查">自然运动速查</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>效果</th>
+<th>提示词</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>水面</td>
+<td><code>Water surface ripples gently with natural wave motion, reflections shift and distort slightly</code></td>
+</tr>
+<tr>
+<td>火焰</td>
+<td><code>Flames flicker and dance with organic movement, warm light shifts across surrounding surfaces, smoke rises gently</code></td>
+</tr>
+<tr>
+<td>云层</td>
+<td><code>Clouds drift slowly across the sky, shifting and morphing naturally, timelapse-style atmospheric motion</code></td>
+</tr>
+<tr>
+<td>树叶</td>
+<td><code>Leaves rustle gently in the breeze, branches sway with natural weight, dappled light shifts through canopy</code></td>
+</tr>
+<tr>
+<td>雪花</td>
+<td><code>Gentle snowfall with individual flakes visible, accumulating subtly on surfaces while creating depth</code></td>
+</tr>
+<tr>
+<td>雾气</td>
+<td><code>Fog rolls in slowly across the landscape, partially obscuring distant elements</code></td>
+</tr>
+<tr>
+<td>萤火虫</td>
+<td><code>Fireflies or light particles float gently through the scene, creating magical ambiance with soft glowing effects</code></td>
+</tr>
+<tr>
+<td>蒸汽</td>
+<td><code>Steam rises slowly from hot surfaces in wispy, translucent patterns, dissipating naturally</code></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="产品商业速查">产品商业速查</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>效果</th>
+<th>提示词</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>360展示</td>
+<td><code>Smooth 360-degree orbit shot around product, rotating slowly, studio lighting, crisp shadows, commercial product photography style, 4K</code></td>
+</tr>
+<tr>
+<td>包装打开</td>
+<td><code>Product packaging unfolds or opens naturally with realistic physics and smooth animation timing</code></td>
+</tr>
+<tr>
+<td>人群互动</td>
+<td><code>Lifestyle context with natural human interaction, hands reaching for product in realistic manner</code></td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="十二视频提示词万能公式">十二、视频提示词万能公式</h2>
+<p>不管用哪个模型，按这个结构写基本不会翻车：</p>
+<div class="prompt-wrap"><pre class="prompt-block">1. 主体：谁/什么在画面里？
+2. 动作：在做什么？
+3. 场景：在哪里？什么环境？
+4. 光线：什么时间？什么光？
+5. 镜头：怎么看？机位怎么动？
+6. 氛围：什么感觉？什么情绪？
+7. 音频：什么声音？什么音乐？</pre></div>
+<p>缺一个，效果就可能偏。七个都写了，基本稳。</p>
+<h3 id="四要素公式通用速记">四要素公式（通用速记）</h3>
+<div class="prompt-wrap"><pre class="prompt-block">[镜头运动与构图] + [主体与动作] + [环境与光线] + [风格与氛围]</pre></div>
+<hr />
+<h2 id="十三视频后期增强工作流">十三、视频后期增强工作流</h2>
+<h3 id="131-ai视频超分辨率">13.1 AI视频超分辨率</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Topaz Video AI</strong>（推荐）</td>
+<td>业界标准，超分+去噪+帧率提升+稳定化</td>
+</tr>
+<tr>
+<td><strong>DaVinci Resolve Studio</strong></td>
+<td>内置Super Scale，适合已有DaVinci工作流</td>
+</tr>
+<tr>
+<td><strong>GoEnhance AI</strong></td>
+<td>Web端，简单易用</td>
+</tr>
+<tr>
+<td><strong>Topaz Astra</strong></td>
+<td>新一代AI视频超分（2025）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>推荐工作流：</strong></p>
+<ol>
+<li>先用AI视频工具生成720p原始素材</li>
+<li>用Topaz Video进行2x超分（→1080p）或4x超分（→4K）</li>
+<li>社交媒体用1080p足够，广播/企业用4K</li>
+</ol>
+<blockquote>
+<strong>LTX Studio已内置Topaz</strong>：支持直接在平台内超分，控制FPS、编码器、质量。
+</blockquote>
+<h3 id="132-ai视频帧率提升">13.2 AI视频帧率提升</h3>
+<p><strong>RIFE（Real-Time Intermediate Flow Estimation）</strong></p>
+<ul>
+<li>开源帧率插值算法</li>
+<li>可将AI生成的低帧率视频（如8fps）提升至24/30/60fps</li>
+<li>ComfyUI中有对应节点</li>
+</ul>
+<p><strong>工作流：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">原始AI视频(8fps, 480p) 
+  → RIFE插帧(→24fps) 
+  → Topaz超分(→1080p/4K)
+  → 最终输出</pre></div>
+<h3 id="133-ai视频风格迁移">13.3 AI视频风格迁移</h3>
+<p><strong>ComfyUI + ControlNet 工作流：</strong></p>
+<ol>
+<li>加载原始视频</li>
+<li>使用Depth/Canny/OpenPose提取控制信号</li>
+<li>使用风格模型（如SDXL/Flux）进行逐帧风格化</li>
+<li>使用AnimateDiff保证时间一致性</li>
+</ol>
+<p><strong>专用工具：</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Runway Gen-1</td>
+<td>视频到视频风格转换</td>
+</tr>
+<tr>
+<td>Pika Style</td>
+<td>风格化滤镜</td>
+</tr>
+<tr>
+<td>Kling Effects</td>
+<td>内建特效模板</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="134-完整后期流水线">13.4 完整后期流水线</h3>
+<div class="prompt-wrap"><pre class="prompt-block">1. AI视频生成（可灵/即梦/Runway等）
+     ↓
+2. 帧率提升（RIFE插帧至24-30fps）
+     ↓
+3. 超分辨率（Topaz → 1080p/4K）
+     ↓
+4. 视频剪辑（Filmora/DaVinci/Premiere）
+     ↓
+5. AI配音/音效（ElevenLabs/HeyGen）
+     ↓
+6. 调色与最终输出</pre></div>
+<hr />
+<h2 id="十四ai配音-数字人-音效工具">十四、AI配音 / 数字人 / 音效工具</h2>
+<h3 id="141-ai配音翻译">14.1 AI配音/翻译</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>核心能力</th>
+<th>语言数</th>
+<th>特色</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>HeyGen</strong></td>
+<td>视频翻译+配音+口型同步</td>
+<td>175+</td>
+<td>口型同步最准确，声音克隆</td>
+</tr>
+<tr>
+<td><strong>ElevenLabs</strong></td>
+<td>语音克隆+合成</td>
+<td>30+</td>
+<td>语音质量最高，情感控制最强</td>
+</tr>
+<tr>
+<td><strong>Synthesia</strong></td>
+<td>数字人视频+配音</td>
+<td>140+</td>
+<td>团队协作友好，快速出片</td>
+</tr>
+<tr>
+<td><strong>Fish Audio</strong></td>
+<td>语音克隆引擎</td>
+<td>多语言</td>
+<td>表现力最强，精细情感控制</td>
+</tr>
+<tr>
+<td><strong>Descript (Overdub)</strong></td>
+<td>编辑器内嵌语音克隆</td>
+<td>英语为主</td>
+<td>文字编辑=音频编辑</td>
+</tr>
+<tr>
+<td><strong>VEED</strong></td>
+<td>浏览器视频编辑+AI语音</td>
+<td>多语言</td>
+<td>最轻量级</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="142-ai数字人虚拟形象">14.2 AI数字人/虚拟形象</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>用途</th>
+<th>特色</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>HeyGen</strong></td>
+<td>超写实数字人</td>
+<td>从照片/视频创建虚拟形象</td>
+</tr>
+<tr>
+<td><strong>Synthesia</strong></td>
+<td>企业级数字人</td>
+<td>230+预置形象，团队友好</td>
+</tr>
+<tr>
+<td><strong>D-ID</strong></td>
+<td>照片驱动数字人</td>
+<td>简单快速</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="143-ai音效生成">14.3 AI音效生成</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ElevenLabs Sound Effects</strong></td>
+<td>文字描述生成音效</td>
+</tr>
+<tr>
+<td><strong>Stable Audio</strong></td>
+<td>AI生成背景音乐和音效</td>
+</tr>
+<tr>
+<td><strong>Suno AI</strong></td>
+<td>AI生成完整歌曲</td>
+</tr>
+<tr>
+<td><strong>Udio</strong></td>
+<td>AI音乐生成</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="十五开源本地部署方案">十五、开源/本地部署方案</h2>
+<h3 id="comfyui-wan21推荐">ComfyUI + Wan2.1（推荐）</h3>
+<h4 id="模型规格">模型规格</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>版本</th>
+<th>参数量</th>
+<th>显存需求</th>
+<th>分辨率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wan2.1-T2V-14B</td>
+<td>14B</td>
+<td>24GB+</td>
+<td>480p</td>
+</tr>
+<tr>
+<td>Wan2.1-I2V-14B-480P</td>
+<td>14B</td>
+<td>24GB+</td>
+<td>480p</td>
+</tr>
+<tr>
+<td>Wan2.1-I2V-14B-720P</td>
+<td>14B</td>
+<td>24GB+</td>
+<td>720p</td>
+</tr>
+<tr>
+<td>Wan2.1-T2V-1.3B</td>
+<td>1.3B</td>
+<td>8GB+</td>
+<td>480p</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="关键节点">关键节点</h4>
+<ul>
+<li><strong>Kijai WanVideoWrapper</strong>：<code>github.com/kijai/ComfyUI-WanVideoWrapper</code>（⚠️ 需要梯子访问 GitHub）</li>
+<li>支持文生视频（T2V）和图生视频（I2V）</li>
+<li>支持首尾帧控制</li>
+</ul>
+<h4 id="其他开源模型">其他开源模型</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>LTX Video</strong></td>
+<td>高质量扩散式视频生成，运动质量优秀</td>
+</tr>
+<tr>
+<td><strong>Mochi 1</strong></td>
+<td>开源SOTA，运动质量与提示词遵循度高</td>
+</tr>
+<tr>
+<td><strong>Open-Sora</strong></td>
+<td>开源Sora复现，用户友好</td>
+</tr>
+<tr>
+<td><strong>AnimateDiff</strong></td>
+<td>基于SD的动画插件，ComfyUI生态成熟</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="十六混合工作流专业级">十六、混合工作流（专业级）</h2>
+<h3 id="完整制作流水线">完整制作流水线</h3>
+<div class="prompt-wrap"><pre class="prompt-block">1. 概念开发：Luma Dream Machine（快速可视化概念图）
+     ↓
+2. 预可视化：Runway（规划具体镜头，精确相机控制）
+     ↓
+3. 正式生产：可灵 3.0 / Veo 3.1（真实物理+音频+长视频）
+     ↓
+4. 风格化处理：Pika（艺术后期/音乐视频段落）
+     ↓
+5. 后期增强：RIFE插帧 → Topaz超分
+     ↓
+6. 配音/翻译：ElevenLabs + HeyGen
+     ↓
+7. 最终剪辑：DaVinci Resolve / Premiere</pre></div>
+<hr />
+<h2 id="十七一致性保持技巧">十七、一致性保持技巧</h2>
+<ol>
+<li><strong>色彩语言统一</strong>：每个片段使用相同的色彩和光线描述</li>
+<li><strong>参考图锚定</strong>：使用图生视频（I2V）比纯文字转视频一致性更好</li>
+<li><strong>风格关键词锁定</strong>：在所有提示词中保持相同的风格描述</li>
+<li><strong>Seed值控制</strong>（部分工具支持）：固定随机种子保证输出可复现</li>
+<li><strong>角色描述模板化</strong>：为每个角色建立固定的描述模板，所有镜头复用</li>
+</ol>
+<hr />
+<h2 id="十八提示词迭代策略">十八、提示词迭代策略</h2>
+<h3 id="ab测试法">A/B测试法</h3>
+<div class="prompt-wrap"><pre class="prompt-block">版本A：golden-hour light（金色时刻光线）
+版本B：overcast blue hour, soft fill（阴天蓝色时刻，柔和补光）
+→ 生成后比较，保留更好的方向继续迭代</pre></div>
+<h3 id="渐进式细化">渐进式细化</h3>
+<ol>
+<li><strong>第一轮</strong>：基本场景和动作 → 确认整体方向</li>
+<li><strong>第二轮</strong>：添加镜头运动和光线 → 提升电影感</li>
+<li><strong>第三轮</strong>：添加物理细节和风格 → 精打细磨</li>
+<li><strong>第四轮</strong>：微调用词（动词/形容词替换）→ 最终优化</li>
+</ol>
+<h3 id="保存并复用">保存并复用</h3>
+<ul>
+<li>建立个人提示词库</li>
+<li>按场景类型分类（人物/风景/产品/抽象）</li>
+<li>记录每个工具的成功提示词和参数</li>
+<li>标注工具名称和版本号</li>
+</ul>
+<hr />
+<h2 id="十九常见错误与避坑指南通用">十九、常见错误与避坑指南（通用）</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>错误</th>
+<th>正确做法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>同时请求多种运动（推拉+摇移+主体运动+环境变化）</td>
+<td><strong>每次只做1-2种运动</strong></td>
+</tr>
+<tr>
+<td>使用标签式提示词（<code>city, rain, neon, 4k</code>）</td>
+<td><strong>使用叙事性句子</strong></td>
+</tr>
+<tr>
+<td>I2V中描述图片已有的内容</td>
+<td><strong>只描述运动和变化</strong></td>
+</tr>
+<tr>
+<td>过于模糊的提示词</td>
+<td><strong>具体描述每个要素</strong></td>
+</tr>
+<tr>
+<td>忽略镜头语言</td>
+<td><strong>始终包含镜头运动和构图</strong></td>
+</tr>
+<tr>
+<td>手指/手部特写</td>
+<td><strong>避免手部特写镜头</strong></td>
+</tr>
+<tr>
+<td>视频中包含文字/字母</td>
+<td><strong>避免需要文字渲染的场景</strong></td>
+</tr>
+<tr>
+<td>超过10秒的单次生成</td>
+<td><strong>分段生成，后期拼接</strong></td>
+</tr>
+<tr>
+<td>忽略物理合理性</td>
+<td><strong>描述重力、摩擦、反弹等物理属性</strong></td>
+</tr>
+<tr>
+<td>期望一次出完美结果</td>
+<td><strong>迭代优化：修改提示词→重新生成→A/B比较</strong></td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="最后的建议">最后的建议</h2>
+<blockquote>
+<strong>AI视频现在还是"抽卡"模式</strong> —— 同一个提示词生成多次，结果可能差异很大。建议：
+
+1. 同一个提示词生成3-5次，选最好的那个
+2. 不要期望一次就出完美结果
+3. 善用reference image保持角色/风格一致性
+4. 复杂视频分段生成，后期剪辑拼接
+5. 善用各模型的免费额度测试效果
+6. <strong>音频描述很重要</strong>，别忘了写Audio部分
+7. 善用A/B测试和渐进式细化策略优化提示词
+8. 建立个人提示词库，分类管理成功案例
+</blockquote>
+<hr />
+<blockquote>
+<strong>温馨提示：</strong> 本手册信息基于2025-2026年公开资料整理，模型功能和定价可能随时更新，请以官方最新信息为准。
+</blockquote>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 03-AI视频</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="AI语音配音-FishAudio-EdgeTTS入门.html" class="foot-link foot-prev" title="AI语音配音-FishAudio-EdgeTTS入门">← 上一篇</a>
+<a href="短视频口播脚本模板-30到60秒直接开写.html" class="foot-link foot-next" title="短视频口播脚本模板-30到60秒直接开写">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="AI文生视频-可灵即梦入门.html"><span>上一篇</span><strong>AI 文生视频入门</strong></a><a class="next" href="短视频口播脚本模板-30到60秒直接开写.html"><span>下一篇</span><strong>短视频口播脚本模板</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#2025-2026最大趋势音视频一体化">2025-2026最大趋势：音视频一体化</a><a class="toc-h2" href="#模型速查对比表">模型速查对比表</a><a class="toc-h2" href="#镜头语言速查表">镜头语言速查表</a><a class="toc-h3" href="#机位运动">机位运动</a><a class="toc-h3" href="#景别">景别</a><a class="toc-h3" href="#光线">光线</a><a class="toc-h3" href="#景深">景深</a><a class="toc-h2" href="#一可灵-30kling">一、可灵 3.0（Kling）</a><a class="toc-h3" href="#版本信息">版本信息</a><a class="toc-h3" href="#提示词结构">提示词结构</a><a class="toc-h3" href="#六要素公式可灵推荐">六要素公式（可灵推荐）</a><a class="toc-h3" href="#模板-1中式场景">模板 1：中式场景</a><a class="toc-h3" href="#模板-2产品展示">模板 2：产品展示</a><a class="toc-h3" href="#模板-3人物动作">模板 3：人物动作</a><a class="toc-h3" href="#模板-4美食制作">模板 4：美食制作</a><a class="toc-h3" href="#模板-5城市夜景">模板 5：城市夜景</a><a class="toc-h3" href="#模板-6宠物日常">模板 6：宠物日常</a><a class="toc-h3" href="#模板-7节日祝福">模板 7：节日祝福</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">03 AI视频</a><a class="" href="AI文生视频-可灵即梦入门.html">AI 文生视频入门</a><a class="current" href="AI视频生成提示词手册.html">AI 视频生成提示词手册</a><a class="" href="短视频口播脚本模板-30到60秒直接开写.html">短视频口播脚本模板</a><a class="" href="短视频分镜模板-从脚本到镜头安排.html">短视频分镜模板</a><a class="" href="剪映-短视频剪辑与字幕包装-最常用.html">剪映剪辑与字幕包装</a><a class="" href="AI语音配音-FishAudio-EdgeTTS入门.html">AI 语音配音</a><a class="" href="AI微短剧与漫剧-2026最火AI赚钱方向.html">AI 微短剧与漫剧</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>

@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="让 AI 帮你清洗、解释和总结数据。">
+  <title>数据分析提示词手册 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a href="../05-AI编程/index.html"><span>05</span><strong>AI编程</strong></a>
+    <a class="active" href="index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">06-AI办公</a><span>/</span><span>数据分析提示词手册</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">06 / AI办公</p>
+        <h1>数据分析提示词手册</h1>
+        <p class="lead">让 AI 帮你清洗、解释和总结数据。</p>
+      </div>
+      
+      <main class="content-wrap">
+
+
+
+<blockquote>
+<strong>你不需要会VLOOKUP、数据透视表、Python。</strong> 只要把数据丢给AI，用这份手册的模板告诉它你想分析什么，它就能帮你出结果。
+</blockquote>
+<hr />
+<h2 id="适用模型推荐">适用模型推荐</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>任务</th>
+<th>首选模型</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Excel数据处理</td>
+<td>Qwen3.5 / DeepSeek V4</td>
+<td>可执行代码、中文好</td>
+</tr>
+<tr>
+<td>数据可视化</td>
+<td>通义千问</td>
+<td>支持直接生成图表</td>
+</tr>
+<tr>
+<td>SQL查询编写</td>
+<td>DeepSeek V4 / GPT-5.5</td>
+<td>推理强、格式规范</td>
+</tr>
+<tr>
+<td>统计分析</td>
+<td>DeepSeek V4-Pro</td>
+<td>推理深度好</td>
+</tr>
+<tr>
+<td>数据报告撰写</td>
+<td>豆包 2.0 / DeepSeek V4</td>
+<td>写作自然</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="一excel数据处理">一、Excel数据处理</h2>
+<blockquote>
+💡 <strong>以下模板默认用 Excel 操作，不需要写代码。</strong> 如果你已经会 Python，看本手册末尾的"代码版补充"。
+</blockquote>
+<h3 id="模板-1数据清洗不写代码版">模板 1：数据清洗（不写代码版）</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">你是一位资深 Excel 数据分析师。我有一份 Excel 数据需要清洗，请帮我整理。
+
+数据描述：
+- 列名（按顺序列出）：[列1, 列2, 列3...]
+- 数据量：[行数]
+- 已知问题：[如：有空行/格式不统一/有重复/日期格式混乱]
+
+请按下面要求输出：
+1. 给出清洗这份数据的完整步骤，每一步都用 Excel 原生功能（数据→分列、查找替换、删除重复项、TRIM、TEXT 等）
+2. 每一步告诉我：在哪个菜单点哪个按钮、要选哪一列、按什么顺序做
+3. 如果某些清洗必须用公式，给出可直接复制粘贴的公式
+4. 最后总结清洗后的数据应该是什么样（多少行、几列、哪些字段格式应该统一成什么）
+
+不要做的事：
+- 不要让我跑 Python 脚本（我不会运行）
+- 不要假设我装了 Power Query 或专业工具
+- 不要给&quot;建议你联系 IT&quot;这种废话
+- 不要凭空虚构&quot;行业最佳实践&quot;，只说我自己能动手做的步骤
+
+如果数据复杂到 Excel 处理不了，请直接告诉我&quot;这种情况建议用 Power Query 或 Python，原因是 XX&quot;。</pre></div>
+<h3 id="模板-2数据汇总透视分析">模板 2：数据汇总/透视分析</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">你是一位资深 Excel 数据分析师。我有以下数据，请帮我做透视分析。
+
+[粘贴数据前 10-20 行，或贴一张表头截图]
+
+我要分析的问题：
+- [具体问题 1，如：哪个产品类目销售额最高]
+- [具体问题 2，如：每月增长率是多少]
+- [具体问题 3，如：哪些客户连续 3 个月没下单]
+
+请按下面要求输出：
+1. 先告诉我数据透视表怎么搭：行/列/值/筛选 各放什么字段
+2. 给出 3-5 个关键发现（不是&quot;整体表现良好&quot;，要具体到数字和百分比）
+3. 标出至少 1 个&quot;反常&quot;的数字，并猜测可能原因
+4. 最后用「发现 / 证据 / 建议下一步」三列表格整理结论
+
+不要做的事：
+- 不要凭空虚构数据里没有的信息
+- 不要写&quot;整体增长平稳&quot;这种正确但无用的话
+- 如果数据样本太小（&lt;50 条），请明确说&quot;这个量级看不出规律，建议补到 N 条以上再分析&quot;
+- 不要在没看到数据的情况下硬给结论</pre></div>
+<h3 id="模板-3excel公式生成">模板 3：Excel公式生成</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">你是一位 Excel 公式专家。请帮我写一个公式。
+
+数据位置：[如：A列是日期（YYYY-MM-DD 格式），B列是金额（数值），C列是类别（文本）]
+要做的事情：[具体描述，例如：&quot;统计 2024 年 3 月所有&#x27;餐饮&#x27;类别的金额合计&quot;]
+
+请按下面要求输出：
+1. 给我可直接复制粘贴的 Excel 公式（在新版 Excel 365 用最新函数，旧版 Excel 给兼容写法）
+2. 公式每一部分是什么意思
+3. 如果需要数组公式或嵌套，标出嵌套层级
+4. 给一个测试例子：用什么数据，应该返回什么结果
+
+不要做的事：
+- 不要给伪代码或&quot;思路&quot;，只给可直接用的公式
+- 如果有更简单的方法（如数据透视表），主动提一下
+- 不要默认我会 VLOOKUP/INDEX-MATCH 等高级函数，需要时解释一下</pre></div>
+<hr />
+<h2 id="二sql查询">二、SQL查询</h2>
+<h3 id="模板-4sql查询编写">模板 4：SQL查询编写</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">我的数据库有以下表：
+
+表1：[表名]（字段1, 字段2, 字段3...）
+表2：[表名]（字段1, 字段2, 字段3...）
+
+请帮我写SQL查询：
+- 需求：[具体描述你要查什么]
+- 数据库类型：[MySQL/PostgreSQL/SQLite]
+
+请给出：
+1. 完整的SQL语句
+2. 解释每一部分在做什么
+3. 如果有性能优化建议，也告诉我</pre></div>
+<hr />
+<h2 id="三数据可视化">三、数据可视化</h2>
+<h3 id="模板-5图表选择与生成">模板 5：图表选择与生成</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">我有以下数据，需要可视化：
+
+数据描述：[数据内容]
+数据量：[数据点数量]
+
+请帮我：
+1. 推荐最适合的图表类型（并说明为什么）
+2. 用Python matplotlib/plotly生成图表的代码
+3. 图表要包含：标题、轴标签、图例、合适的颜色
+4. 输出为[图片/HTML/交互式图表]</pre></div>
+<hr />
+<h2 id="四数据报告">四、数据报告</h2>
+<h3 id="模板-6数据分析报告">模板 6：数据分析报告</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请根据以下数据写一份分析报告：
+
+数据概要：
+[粘贴数据或描述数据内容]
+
+报告要求：
+1. 数据概览（总量、均值、中位数、标准差）
+2. 趋势分析（有没有明显的变化趋势）
+3. 异常值检测（有没有不正常的数据点）
+4. 关键发现（至少3点，用数据说话）
+5. 建议和下一步动作
+
+输出格式：[Word格式的报告/Markdown表格/幻灯片大纲]</pre></div>
+<h3 id="模板-7竞品数据分析">模板 7：竞品数据分析</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请帮我分析以下竞品数据：
+
+[粘贴竞品数据或描述]
+
+请分析：
+1. 各竞品的核心指标对比
+2. 我们的优势和劣势
+3. 市场机会在哪里
+4. 建议的策略方向
+
+输出：用表格对比，然后给出文字分析。</pre></div>
+<hr />
+<h2 id="五常用数据场景">五、常用数据场景</h2>
+<h3 id="模板-8销售数据分析">模板 8：销售数据分析</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">我有[时间段]的销售数据：
+
+数据字段：日期、产品名、销售额、数量、客户地区
+
+请帮我分析：
+1. [时间段]销售趋势
+2. Top 10 畅销产品
+3. 各地区销售占比
+4. 环比/同比变化
+5. 异常波动（如果有）
+6. 可视化建议</pre></div>
+<h3 id="模板-9用户客户数据分析">模板 9：用户/客户数据分析</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">我有用户数据：
+
+数据字段：用户ID、注册时间、最近活跃时间、消费金额、消费次数
+
+请帮我分析：
+1. 用户活跃度分布
+2. 用户生命周期阶段
+3. 高价值用户特征
+4. 流失风险用户识别
+5. 运营建议</pre></div>
+<h3 id="模板-10问卷数据分析">模板 10：问卷数据分析</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">我有一份问卷数据：
+
+问卷主题：[主题]
+题目数量：[N]题
+回收数量：[N]份
+
+请帮我：
+1. 各题目的选项分布（频数和百分比）
+2. 交叉分析（不同人群的回答差异）
+3. 关键发现
+4. 可视化图表建议
+5. 结论摘要</pre></div>
+<hr />
+<h2 id="六python数据分析入门">六、Python数据分析入门</h2>
+<h3 id="模板-11让ai写python数据分析代码">模板 11：让AI写Python数据分析代码</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请帮我写一段Python代码来分析数据：
+
+数据文件：[CSV/Excel文件路径]
+分析需求：[具体描述]
+
+请用pandas实现，代码要求：
+1. 加载数据
+2. 数据概览（describe、info）
+3. [具体分析步骤]
+4. 可视化（matplotlib/seaborn）
+5. 输出结果
+
+每一步加注释，解释在做什么。</pre></div>
+<hr />
+<blockquote>
+<strong>最后提醒：</strong> AI分析数据很方便，但有两点要注意：1）敏感数据不要直接粘贴给AI（可以用脱敏数据或本地模型）；2）AI的统计分析不一定100%准确，重要决策要交叉验证。
+</blockquote>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 06-AI办公</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="会议纪要整理模板-录音速记变行动清单.html" class="foot-link foot-prev" title="会议纪要整理模板-录音速记变行动清单">← 上一篇</a>
+<a href="ExcelCopilot或表格AI-表格公式与数据清洗-办公提效明显.html" class="foot-link foot-next" title="ExcelCopilot或表格AI-表格公式与数据清洗-办公提效明显">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="会议纪要整理模板-录音速记变行动清单.html"><span>上一篇</span><strong>会议纪要整理模板</strong></a><a class="next" href="ExcelCopilot或表格AI-表格公式与数据清洗-办公提效明显.html"><span>下一篇</span><strong>Excel Copilot 与表格 AI</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#适用模型推荐">适用模型推荐</a><a class="toc-h2" href="#一excel数据处理">一、Excel数据处理</a><a class="toc-h3" href="#模板-1数据清洗不写代码版">模板 1：数据清洗（不写代码版）</a><a class="toc-h3" href="#模板-2数据汇总透视分析">模板 2：数据汇总/透视分析</a><a class="toc-h3" href="#模板-3excel公式生成">模板 3：Excel公式生成</a><a class="toc-h2" href="#二sql查询">二、SQL查询</a><a class="toc-h3" href="#模板-4sql查询编写">模板 4：SQL查询编写</a><a class="toc-h2" href="#三数据可视化">三、数据可视化</a><a class="toc-h3" href="#模板-5图表选择与生成">模板 5：图表选择与生成</a><a class="toc-h2" href="#四数据报告">四、数据报告</a><a class="toc-h3" href="#模板-6数据分析报告">模板 6：数据分析报告</a><a class="toc-h3" href="#模板-7竞品数据分析">模板 7：竞品数据分析</a><a class="toc-h2" href="#五常用数据场景">五、常用数据场景</a><a class="toc-h3" href="#模板-8销售数据分析">模板 8：销售数据分析</a><a class="toc-h3" href="#模板-9用户客户数据分析">模板 9：用户/客户数据分析</a><a class="toc-h3" href="#模板-10问卷数据分析">模板 10：问卷数据分析</a><a class="toc-h2" href="#六python数据分析入门">六、Python数据分析入门</a><a class="toc-h3" href="#模板-11让ai写python数据分析代码">模板 11：让AI写Python数据分析代码</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">06 AI办公</a><a class="" href="AI提效日程表-一天中哪些环节可以用AI.html">AI 提效日程表</a><a class="" href="周报总结模板-把零散工作整理成清楚汇报.html">周报总结模板</a><a class="" href="会议纪要整理模板-录音速记变行动清单.html">会议纪要整理模板</a><a class="current" href="数据分析提示词手册.html">数据分析提示词手册</a><a class="" href="ExcelCopilot或表格AI-表格公式与数据清洗-办公提效明显.html">Excel Copilot 与表格 AI</a><a class="" href="一鱼多吃-AI帮你把一篇内容变成10个平台素材.html">一鱼多吃内容复用</a><a class="" href="AI生活实用工具箱-抠图-修图-翻译-PDF.html">AI 生活实用工具箱</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>

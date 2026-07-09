@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="判断你的电脑能跑哪些本地 AI 工具。">
+  <title>硬件要求总表 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../../index.html">首页</a>
+    <a href="../../index.html#modules">模块</a>
+    <a href="../../内容声明.html">内容声明</a>
+    <a href="../../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a href="../../05-AI编程/index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a class="active" href="../index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../../index.html">首页</a><span>/</span><a href="../index.html">11-便捷部署与本地工具</a><span>/</span><span>硬件要求总表</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">11 / 便捷部署与本地工具</p>
+        <h1>硬件要求总表</h1>
+        <p class="lead">判断你的电脑能跑哪些本地 AI 工具。</p>
+      </div>
+      <div class="notice-card"><strong>使用提醒</strong><p>本页内容用于学习和实践参考。涉及平台规则、账号安全、版权、隐私、费用或商业结果的部分，请以官方说明和你的实际情况为准。</p></div>
+      <main class="content-wrap">
+
+
+
+<blockquote>
+别急着下载，花 2 分钟对照一下你的电脑配置，能省掉后面 2 小时的折腾。
+</blockquote>
+<hr />
+<h2 id="快速自测你的电脑属于哪一档">快速自测：你的电脑属于哪一档？</h2>
+<p><strong>不知道怎么看你电脑配置？</strong></p>
+<ul>
+<li>Windows：右键"此电脑"→"属性"，看"处理器"和"已安装的内存(RAM)"</li>
+<li>Mac：左上角苹果图标→"关于本机"，看"芯片"和"内存"</li>
+</ul>
+<hr />
+<h2 id="各工具硬件要求明细">各工具硬件要求明细</h2>
+<h3 id="1-lm-studio本地跑大模型">1. LM Studio（本地跑大模型）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你的配置</th>
+<th>能做什么</th>
+<th>不能做什么</th>
+<th>推荐模型大小</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8GB 内存，无独显</td>
+<td>跑 1B-3B 小模型，聊天速度勉强可接受</td>
+<td>7B 以上模型会很慢，打字要等好几秒</td>
+<td>Phi-3-mini (2.3GB)</td>
+</tr>
+<tr>
+<td>16GB 内存，无独显</td>
+<td>跑 7B-8B 模型，速度尚可</td>
+<td>14B 以上会很吃力</td>
+<td>Qwen2.5-7B (4.5GB)</td>
+</tr>
+<tr>
+<td>16GB 内存，6GB 显存</td>
+<td>跑 7B-8B 模型流畅，14B 勉强</td>
+<td>70B 大模型跑不动</td>
+<td>DeepSeek-R1-Distill-7B</td>
+</tr>
+<tr>
+<td>32GB 内存，12GB+ 显存</td>
+<td>大部分开源模型都能跑</td>
+<td>70B+ 超大模型需降低量化</td>
+<td>Qwen2.5-14B/32B</td>
+</tr>
+<tr>
+<td>Mac M 系列 16GB+</td>
+<td>跑 7B-14B 流畅（统一内存优势）</td>
+<td>70B 大模型需至少 32GB</td>
+<td>Llama-3.1-8B</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<strong>关键理解：</strong> 模型大小 ≈ 内存需求。一个 7B 的 Q4 量化模型大约占用 4-5GB 内存。所以 8GB 内存的电脑跑 7B 模型，系统本身还要占内存，基本是"刚好够但很吃力"。
+</blockquote>
+<hr />
+<h3 id="2-comfyuiai-出图">2. ComfyUI（AI 出图）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你的配置</th>
+<th>能做什么</th>
+<th>不能做什么</th>
+<th>适合工作流</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8GB 内存，无独显</td>
+<td>几乎用不了，CPU 模式出一张图 10-30 分钟</td>
+<td>基本不适合</td>
+<td>❌ 不推荐</td>
+</tr>
+<tr>
+<td>16GB 内存，4GB 显存</td>
+<td>SD 1.5 基础出图，512×512 分辨率</td>
+<td>SDXL、Flux 跑不动</td>
+<td>入门文本生图</td>
+</tr>
+<tr>
+<td>16GB 内存，6GB 显存</td>
+<td>SD 1.5 流畅，SDXL 勉强能跑，Flux Schnell FP8</td>
+<td>Flux Dev 完整版跑不动</td>
+<td>SDXL + LoRA</td>
+</tr>
+<tr>
+<td>32GB 内存，8GB 显存</td>
+<td>SDXL 流畅，Flux Dev FP8 可跑</td>
+<td>Flux Dev 完整版吃力</td>
+<td>SDXL/Flux FP8</td>
+</tr>
+<tr>
+<td>32GB 内存，12GB+ 显存</td>
+<td>基本都能跑：Flux Dev、SDXL、复杂工作流</td>
+<td>视频生成需要更多显存</td>
+<td>Flux Dev 完整版</td>
+</tr>
+<tr>
+<td>32GB 内存，24GB 显存</td>
+<td>横着走：视频生成、批量出图都没问题</td>
+<td>无</td>
+<td>所有工作流通吃</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<strong>关键理解：</strong> AI 出图吃的是<strong>显存</strong>，不是普通内存。NVIDIA 显卡 6GB 显存是门槛线。AMD 显卡在 ComfyUI 上兼容性不如 NVIDIA，要多折腾。
+</blockquote>
+<hr />
+<h3 id="3-ollama命令行本地模型">3. Ollama（命令行本地模型）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你的配置</th>
+<th>能做什么</th>
+<th>不能做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8GB 内存，无独显</td>
+<td>跑 1B-3B 小模型</td>
+<td>7B 以上需要 16GB+ 内存</td>
+</tr>
+<tr>
+<td>16GB 内存</td>
+<td>跑 7B-8B 模型流畅</td>
+<td>14B 以上吃力</td>
+</tr>
+<tr>
+<td>16GB 内存，6GB 显存</td>
+<td>跑 7B-14B 模型流畅</td>
+<td>70B 需要大显存</td>
+</tr>
+<tr>
+<td>32GB 内存，12GB+ 显存</td>
+<td>大部分模型都能跑</td>
+<td>70B 需要 24GB+ 显存或降量化</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<strong>Ollama 和 LM Studio 的区别：</strong> Ollama 是命令行工具，没有图形界面，但更省资源、更方便做自动化。如果你喜欢点鼠标，选 LM Studio；如果你想做开发或自动化，选 Ollama。
+</blockquote>
+<hr />
+<h3 id="4-difyai-应用搭建平台">4. Dify（AI 应用搭建平台）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你的配置</th>
+<th>能做什么</th>
+<th>不能做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8GB 内存</td>
+<td>非常勉强，Docker 自己就吃掉 2-4GB</td>
+<td>基本跑不起来，别折腾</td>
+</tr>
+<tr>
+<td>16GB 内存</td>
+<td>Docker 跑 Dify 基本够用</td>
+<td>同时跑多个容器会吃力</td>
+</tr>
+<tr>
+<td>32GB 内存</td>
+<td>完全够用，还能同时跑 Ollama</td>
+<td>无</td>
+</tr>
+<tr>
+<td>任何配置</td>
+<td><strong>需要 API Key</strong>（接在线模型才能用）</td>
+<td>Dify 本身不提供 AI 能力，它是"调度器"</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<strong>关键理解：</strong> Dify 是一个"调度中心"，它自己不运行 AI 模型。你需要配合在线 API（ChatGPT/Claude 的 Key）或本地 Ollama 一起用。Dify 通过 Docker 运行，会同时启动 5-8 个容器，所以内存是硬需求。
+</blockquote>
+<hr />
+<h3 id="5-n8nai-自动化工作流">5. n8n（AI 自动化工作流）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你的配置</th>
+<th>能做什么</th>
+<th>不能做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8GB 内存</td>
+<td>Docker 勉强跑起来，做简单流程</td>
+<td>复杂流程会卡</td>
+</tr>
+<tr>
+<td>16GB 内存</td>
+<td>Docker 流畅运行，接各种 API</td>
+<td>配合本地 Ollama 可能吃力</td>
+</tr>
+<tr>
+<td>32GB 内存</td>
+<td>充裕，同时跑 n8n + Ollama + 数据库</td>
+<td>无</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<strong>关键理解：</strong> n8n AI Starter Kit 会同时启动 n8n、Ollama、Qdrant（向量数据库）、PostgreSQL，所以实际内存需求比单独装 n8n 高。
+</blockquote>
+<hr />
+<h3 id="6-iopaintai-去水印修复">6. IOPaint（AI 去水印/修复）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你的配置</th>
+<th>能做什么</th>
+<th>不能做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8GB 内存，无独显</td>
+<td>LaMa 模型去水印，CPU 几秒搞定</td>
+<td>SD Inpainting 模型需要 GPU</td>
+</tr>
+<tr>
+<td>16GB 内存，6GB 显存</td>
+<td>所有模型都能用</td>
+<td>无</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<strong>好消息：</strong> IOPaint 是对配置最友好的工具之一。LaMa 去水印模型在 CPU 上就跑得很快。只有用 SD 系列做大面积修复时才需要 GPU。
+</blockquote>
+<hr />
+<h3 id="7-facefusionai-换脸">7. FaceFusion（AI 换脸）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你的配置</th>
+<th>能做什么</th>
+<th>不能做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8GB 内存，无独显</td>
+<td>图片换脸（CPU 模式，一张图 30 秒-2 分钟）</td>
+<td>视频换脸很慢，实时摄像头基本不可能</td>
+</tr>
+<tr>
+<td>16GB 内存，4GB 显存</td>
+<td>图片换脸流畅，短视频换脸可接受</td>
+<td>长视频需耐心</td>
+</tr>
+<tr>
+<td>16GB 内存，6GB+ 显存</td>
+<td>视频换脸流畅，摄像头实时换脸</td>
+<td>无</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<strong>FaceFusion 支持多种显卡加速：</strong> NVIDIA（CUDA）、AMD（MIGraphX）、Intel（OpenVINO）。没有 NVIDIA 显卡也能用，只是慢。
+</blockquote>
+<hr />
+<h2 id="一句话总结">一句话总结</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>配置档位</th>
+<th>一句话</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8GB 内存，无独显</td>
+<td>能跑小模型 + IOPaint 去水印，出图和换脸很吃力</td>
+</tr>
+<tr>
+<td>16GB 内存，6GB 独显</td>
+<td><strong>性价比甜点</strong>：本地模型、出图、换脸都能用</td>
+</tr>
+<tr>
+<td>32GB 内存，12GB 独显</td>
+<td>基本通吃，只有超大模型要折腾</td>
+</tr>
+<tr>
+<td>Mac M 系列 16GB+</td>
+<td>跑模型有天然优势（统一内存），出图不如 NVIDIA</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="不确定该不该装">不确定该不该装？</h2>
+<p>先记住一条原则：<strong>不需要全部装！按你想做的事情选工具。</strong></p>
+<ul>
+<li>想本地聊天 → LM Studio 或 Ollama（二选一）</li>
+<li>想 AI 出图 → ComfyUI</li>
+<li>想去水印 → IOPaint</li>
+<li>想换脸 → FaceFusion</li>
+<li>想搭 AI 应用 → Dify</li>
+<li>想做自动化 → n8n</li>
+</ul>
+<blockquote>
+📅 本文档最后更新：2026年5月
+</blockquote>
+</main>
+
+<nav class="footer-nav">
+<a href="../index.html" class="foot-link foot-module">⬅ 返回 11-便捷部署与本地工具</a>
+<a href="../../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="../../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="安装前准备清单-装之前先对号入座.html"><span>上一篇</span><strong>安装前准备清单</strong></a><a class="next" href="常见安装报错手册-遇到问题先看这里.html"><span>下一篇</span><strong>常见安装报错手册</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#快速自测你的电脑属于哪一档">快速自测：你的电脑属于哪一档？</a><a class="toc-h2" href="#各工具硬件要求明细">各工具硬件要求明细</a><a class="toc-h3" href="#1-lm-studio本地跑大模型">1. LM Studio（本地跑大模型）</a><a class="toc-h3" href="#2-comfyuiai-出图">2. ComfyUI（AI 出图）</a><a class="toc-h3" href="#3-ollama命令行本地模型">3. Ollama（命令行本地模型）</a><a class="toc-h3" href="#4-difyai-应用搭建平台">4. Dify（AI 应用搭建平台）</a><a class="toc-h3" href="#5-n8nai-自动化工作流">5. n8n（AI 自动化工作流）</a><a class="toc-h3" href="#6-iopaintai-去水印修复">6. IOPaint（AI 去水印/修复）</a><a class="toc-h3" href="#7-facefusionai-换脸">7. FaceFusion（AI 换脸）</a><a class="toc-h2" href="#一句话总结">一句话总结</a><a class="toc-h2" href="#不确定该不该装">不确定该不该装？</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="../index.html">11 便捷部署与本地工具</a><a class="" href="安装前准备清单-装之前先对号入座.html">安装前准备清单</a><a class="current" href="硬件要求总表-你的电脑能不能跑.html">硬件要求总表</a><a class="" href="常见安装报错手册-遇到问题先看这里.html">常见安装报错手册</a><a class="" href="../02-一键部署（推荐）/LM Studio本地模型指南.html">LM Studio 本地模型指南</a><a class="" href="../05-工具选型与中转方案/AI工具速查表-有梯子没梯子都能用.html">AI 工具速查表</a><a class="" href="../05-工具选型与中转方案/AI工具横向对比与选型指南.html">AI 工具横向对比与选型</a><a class="" href="../06-官方资源与下载/官方资源链接汇总-所有工具源头都在这里.html">官方资源链接汇总</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../../assets/js/main.js"></script>
+<script src="../../assets/js/search.js"></script>
+<script src="../../assets/js/copy.js"></script>
+</body>
+</html>

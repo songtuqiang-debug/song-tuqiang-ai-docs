@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="国产模型常用提示词和适配方式。">
+  <title>DeepSeek 与国产模型提示词 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../../index.html">首页</a>
+    <a href="../../index.html#modules">模块</a>
+    <a href="../../内容声明.html">内容声明</a>
+    <a href="../../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a href="../../05-AI编程/index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a class="active" href="../index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../../index.html">首页</a><span>/</span><a href="../index.html">10-模型与提示词库</a><span>/</span><span>DeepSeek 与国产模型提示词</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">10 / 模型与提示词库</p>
+        <h1>DeepSeek 与国产模型提示词</h1>
+        <p class="lead">国产模型常用提示词和适配方式。</p>
+      </div>
+      
+      <main class="content-wrap">
+
+
+
+<blockquote>
+<strong>⚠️ 2026年5月更新：</strong> 国产模型迭代极快，这份手册基于2026年4-5月的最新信息。DeepSeek已到V4，豆包到2.0，通义千问到Qwen3.5，文心到ERNIE 4.5，智谱到GLM-5.1。
+</blockquote>
+<hr />
+<h2 id="模型速查对比表2026年5月最新">模型速查对比表（2026年5月最新）</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>最新版本</th>
+<th>发布时间</th>
+<th>公司</th>
+<th>擅长场景</th>
+<th>长文本</th>
+<th>免费</th>
+<th>特色</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>DeepSeek V4</strong></td>
+<td>V4 Preview</td>
+<td>2026.4</td>
+<td>深度求索</td>
+<td>推理、编程、分析</td>
+<td>128K</td>
+<td>✅</td>
+<td>MoE架构，V4-Pro成本仅$3.48/百万token</td>
+</tr>
+<tr>
+<td><strong>豆包 2.0</strong></td>
+<td>Seed-2.0</td>
+<td>2026.2</td>
+<td>字节跳动</td>
+<td>日常对话、创意写作、Agent</td>
+<td>128K</td>
+<td>✅</td>
+<td>万亿参数，多模态Agent，日均Token调用63万亿</td>
+</tr>
+<tr>
+<td><strong>通义千问</strong></td>
+<td>Qwen3.5</td>
+<td>2026.2</td>
+<td>阿里巴巴</td>
+<td>办公、数据分析、多模态</td>
+<td>256K-1M</td>
+<td>✅</td>
+<td>397B MoE，原生多模态，215项音视频SOTA</td>
+</tr>
+<tr>
+<td><strong>文心一言</strong></td>
+<td>ERNIE 4.5</td>
+<td>2025.6</td>
+<td>百度</td>
+<td>中文创作、百度生态</td>
+<td>128K</td>
+<td>✅</td>
+<td>424B MoE开源，Apache 2.0商用</td>
+</tr>
+<tr>
+<td><strong>智谱清言</strong></td>
+<td>GLM-5.1</td>
+<td>2026.3</td>
+<td>智谱AI</td>
+<td>学术、编码、Agent</td>
+<td>200K</td>
+<td>✅</td>
+<td>SWE-bench 77.8分开源SOTA</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+📅 截至 2026 年 5 月整理，具体能力以各模型官网当前页面为准。
+</blockquote>
+<p><strong>一句话选模型：</strong></p>
+<ul>
+<li>不知道用什么 → DeepSeek V4（免费、全能、推理强）</li>
+<li>日常聊天/写文案 → 豆包 2.0</li>
+<li>处理超长文档 → DeepSeek V4（128K上下文够用）</li>
+<li>办公/数据分析/多模态 → Qwen3.5</li>
+<li>编码/学术 → GLM-5.1 或 DeepSeek V4</li>
+</ul>
+<hr />
+<h2 id="一deepseek-v4">一、DeepSeek V4</h2>
+<blockquote>
+DeepSeek V4 于2026年4月发布预览版，采用 MoE 架构。V4-Pro 成本仅 $3.48/百万token，性价比极高。继承了 V3 的推理能力和 R1 的深度思考特性。
+</blockquote>
+<h3 id="提示词技巧">提示词技巧</h3>
+<ol>
+<li><strong>System Prompt 遵从度很高</strong>——善用系统提示词设定角色和输出格式</li>
+<li><strong>Few-shot 示例效果好</strong>——给2-3个示例，输出质量明显提升</li>
+<li><strong>长文本用 V4，深度推理用 V4-Pro</strong></li>
+<li><strong>中文是一线水平</strong>——不需要翻译成英文</li>
+<li><strong>提出明确要求</strong>——避免模糊指令，给定具体的技术栈、版本、功能细节和约束条件</li>
+<li><strong>反向PUA（杠精训练法）</strong>——DeepSeek有完整的思考链逻辑，用反向提示词激发更深层次的思考（如"你觉得你这个回答有什么问题？""如果有人反驳这个观点，他们会怎么说？"）</li>
+<li><strong>善于模仿</strong>——DeepSeek的模仿能力是核心优势之一，给它一个范文/风格参考让它模仿输出</li>
+<li><strong>迭代优化</strong>——不要期望一次提问得到完美答案，通过多轮对话逐步细化需求</li>
+</ol>
+<h3 id="模板-1深度分析推理">模板 1：深度分析/推理</h3>
+<p><strong>直接复制到对话框：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请从资深职业规划分析师的视角，用结构化的方式帮我深度分析以下问题：
+
+问题：[具体问题描述]
+背景信息：[相关背景]
+
+请按以下结构回答：
+1. 核心矛盾/关键问题是什么
+2. 影响因素分析（至少3个维度）
+3. 不同方案的优劣对比
+4. 你的建议和理由</pre></div>
+<details>
+<summary>💡 高级用法：用 System Prompt 模式</summary>
+<p>如果你用的工具支持 System Prompt（如 OpenAI Playground、自建应用、API 调用），可以把角色设定放到系统提示词里：</p>
+<p><strong>系统提示词：</strong> <code>请从资深[领域]分析师的视角，用结构化的方式分析问题。</code></p>
+<p><strong>用户提示词：</strong> 只保留问题描述和输出格式要求部分。</p>
+</details>
+<h4 id="示例你这样填">示例：你这样填</h4>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请从资深职业规划分析师的视角，用结构化的方式帮我深度分析以下问题：
+
+问题：我要不要辞职转行做新媒体运营？
+背景信息：我今年28岁，在一家传统制造业公司做行政，月薪7000，工作稳定但没成长空间。我业余运营了一个小红书账号，3个月涨了2000粉，对新媒体很感兴趣，但没有正式从业经验。坐标二线城市，有房贷月供3500。
+
+请按以下结构回答：
+1. 核心矛盾/关键问题是什么
+2. 影响因素分析（至少3个维度）
+3. 不同方案的优劣对比
+4. 你的建议和理由</pre></div>
+<h4 id="ai-给你的输出">AI 给你的输出</h4>
+<blockquote>
+<strong>1. 核心矛盾/关键问题</strong>
+
+你面临的核心矛盾是：<strong>稳定收入保障 vs 职业成长空间</strong>。当前工作能覆盖房贷和基本生活，但长期看缺乏上升通道；新媒体方向有兴趣和初步验证，但从零转行存在收入断档风险。
+
+<strong>2. 影响因素分析</strong>
+
+| 维度 | 现状评估 | 风险点 |
+|------|---------|--------|
+| 经济压力 | 房贷3500占收入50%，储蓄缓冲有限 | 转行初期收入可能低于7000 |
+| 能力验证 | 3个月2000粉说明有基础内容感觉 | 业余运营≠全职工作强度 |
+| 市场需求 | 二线城市新媒体岗位增长中 | 竞争激烈，初级岗位薪资5-8K |
+| 年龄窗口 | 28岁转行时间成本可控 | 30岁后试错空间收窄 |
+
+<strong>3. 方案对比</strong>
+
+| 方案 | 优势 | 劣势 |
+|------|------|------|
+| A. 裸辞全职转行 | 全身心投入，成长快 | 收入断档，房贷压力大 |
+| B. 骑驴找马（在职求职） | 收入不断，风险低 | 精力分散，可能拖很久 |
+| C. 先副业做到月入5000再辞 | 有验证、有缓冲 | 需要3-6个月，比较累 |
+
+<strong>4. 建议</strong>
+
+推荐方案C：设定一个明确的"转行触发条件"——当你的副业收入连续2个月超过5000元时再提离职。理由：
+- 用实际收入验证你的新媒体能力，而不是靠感觉
+- 房贷压力下裸辞风险太高，一旦3个月没找到合适工作会非常被动
+- 给自己设一个6个月的期限，到期没达标就调整方向，避免无限拖延
+</blockquote>
+<h3 id="模板-2写作文案">模板 2：写作/文案</h3>
+<p><strong>直接复制到对话框：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请以[具体角色，如：资深公众号编辑]的视角，用[风格描述，如：轻松幽默]的风格帮我写一篇[类型]：
+
+主题：[主题]
+目标读者：[读者画像]
+字数：[字数要求]
+核心观点：[你想表达什么]
+
+额外要求：[具体要求]</pre></div>
+<details>
+<summary>💡 高级用法：用 System Prompt 模式</summary>
+<p>如果你用的工具支持 System Prompt（如 OpenAI Playground、自建应用、API 调用），可以把角色和风格设定放到系统提示词里：</p>
+<p><strong>系统提示词：</strong> <code>请以[具体角色]的视角回答。写作风格是[风格描述]。</code></p>
+<p><strong>用户提示词：</strong> 只保留主题、读者、字数等具体要求部分。</p>
+</details>
+<h3 id="模板-3代码技术">模板 3：代码/技术</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请帮我[写/优化/调试]以下代码：
+
+编程语言：[语言]
+功能描述：[这段代码要做什么]
+现有代码（如有）：</pre></div>
+<p>[粘贴代码]</p>
+<div class="prompt-wrap"><pre class="prompt-block">
+要求：[性能/可读性/安全性等要求]</pre></div>
+<h3 id="模板-4deepseek-万能通用模板">模板 4：DeepSeek 万能通用模板</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">角色视角：请从[具体身份，如：资深产品经理]的角度回答
+任务：请帮我[具体任务描述]
+背景：[提供相关上下文信息]
+要求：
+1. [具体要求1]
+2. [具体要求2]
+3. [格式要求]
+输出格式：[表格/列表/文章/代码等]</pre></div>
+<h3 id="模板-5元提示词让deepseek帮你生成提示词">模板 5：元提示词（让DeepSeek帮你生成提示词）</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请从大模型提示词生成专家的角度，根据用户需求生成适合的提示词。
+要求：
+1. 提示词要包含角色设定
+2. 明确任务目标
+3. 指定输出格式
+4. 设定约束条件</pre></div>
+<h3 id="deepseek-常用场景速查">DeepSeek 常用场景速查</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>场景</th>
+<th>提示词要点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>新闻摘要</td>
+<td>请帮我总结今天的热点新闻</td>
+</tr>
+<tr>
+<td>对比表格</td>
+<td>请将……内容整理成对比表格</td>
+</tr>
+<tr>
+<td>思维导图</td>
+<td>请以文字形式展示……的思维导图</td>
+</tr>
+<tr>
+<td>数据分析</td>
+<td>请对以下数据进行分析，找出关键趋势</td>
+</tr>
+<tr>
+<td>代码审查</td>
+<td>请审查以下代码，指出潜在问题和优化建议</td>
+</tr>
+<tr>
+<td>论文润色</td>
+<td>请帮我润色以下学术论文段落，保持学术性</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="deepseek-提示词迭代方法论">DeepSeek 提示词迭代方法论</h3>
+<p>核心原则：<strong>提示词要像搜索引擎的关键词一样不断迭代。</strong> 不会换关键词就搜不到好东西，不会迭代提示词AI也给不出深层次的洞察。</p>
+<h3 id="deepseek-冷门好用技巧">DeepSeek 冷门好用技巧</h3>
+<ul>
+<li><strong>逆向思维提示</strong>：让AI先列出可能的失败原因，再给方案</li>
+<li><strong>多角色辩论</strong>：让AI扮演不同立场的专家进行辩论</li>
+<li><strong>苏格拉底式提问</strong>：让AI通过不断提问来引导你思考</li>
+<li><strong>版本对比</strong>：让AI同时给出3个不同风格的版本供选择</li>
+</ul>
+<h3 id="deepseek-r1-推理模型专属技巧">DeepSeek R1 推理模型专属技巧</h3>
+<p>R1 是推理模型，和普通模型用法有区别：</p>
+<ol>
+<li><strong>提出明确要求</strong>，不要模糊指令</li>
+</ol>
+<ul>
+<li>❌ "写个PS滤镜脚本"</li>
+<li>✅ "帮我用JavaScript（JSX）编写一个Photoshop 2020兼容的滤镜脚本，要求支持图层操作，输出为.jsx文件格式"</li>
+<li>明确的技术约束能让 R1 更好发挥推理能力</li>
+</ul>
+<ol>
+<li><strong>不要用传统角色扮演提示词</strong></li>
+</ol>
+<ul>
+<li>❌ "你是一个资深的Python开发者……"</li>
+<li>✅ 直接描述任务需求，让 R1 自己推理最佳方案</li>
+<li>R1 的推理能力不依赖角色设定，反而可能被限制</li>
+</ul>
+<ol>
+<li><strong>复杂任务分步骤描述</strong></li>
+</ol>
+<ul>
+<li>将复杂需求拆解为多个清晰的步骤</li>
+<li>每个步骤给出明确的输入输出要求</li>
+</ul>
+<ol>
+<li><strong>利用思维链优势</strong></li>
+</ol>
+<ul>
+<li>R1 会自动展示思考过程</li>
+<li>给它足够的"思考空间"，不要限制输出长度</li>
+<li>鼓励它"一步步分析"</li>
+</ul>
+<h3 id="deepseek-常见踩坑">DeepSeek 常见踩坑</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>解决方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>回答太学术化</td>
+<td>加"用大白话说""像朋友聊天一样"</td>
+</tr>
+<tr>
+<td>上下文丢失</td>
+<td>超长对话关键信息重复提</td>
+</tr>
+<tr>
+<td>格式不稳定</td>
+<td>明确指定输出格式（表格/列表/JSON）</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="二豆包-20doubao-seed-20">二、豆包 2.0（Doubao-Seed-2.0）</h2>
+<blockquote>
+字节跳动于2026年2月发布，参数规模1万亿，多模态Agent模型。Pro/Lite/Mini三款尺寸+专用Code模型。日均Token调用量超63万亿。
+</blockquote>
+<h3 id="提示词技巧">提示词技巧</h3>
+<ol>
+<li><strong>像聊天一样说就行</strong>——豆包最擅长理解自然口语</li>
+<li><strong>角色扮演效果好</strong>——给它一个具体角色，输出更贴合</li>
+<li><strong>Agent能力</strong>——可以调用工具、执行多步骤任务</li>
+<li><strong>创意写作是强项</strong>——文案、故事、对话类任务表现突出</li>
+<li><strong>智能体创建</strong>——可自定义AI角色（英语老师、面试官、文案写手等）</li>
+<li><strong>口语练习</strong>——支持AI语音交互，可定制口语陪练、考试模拟</li>
+<li><strong>图片生成免费</strong>——无限量供应，完全免费</li>
+<li><strong>图生视频</strong>——每天登录后有10次免费机会</li>
+</ol>
+<h3 id="模板-6创意文案">模板 6：创意文案</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">帮我写一段[类型]文案：
+
+产品/主题：[描述]
+目标平台：[小红书/朋友圈/抖音/公众号]
+目标人群：[人群画像]
+想传达的感觉：[情绪/调性]
+字数：[字数要求]
+
+给我3个不同风格的版本让我选。</pre></div>
+<h3 id="模板-7角色扮演模拟对话">模板 7：角色扮演/模拟对话</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请你扮演[角色描述]。
+
+角色设定：
+- 身份：[具体身份]
+- 性格：[性格特点]
+- 说话风格：[语言风格]
+
+场景：[具体场景描述]
+
+我来扮演[你的角色]，我们开始对话。</pre></div>
+<h3 id="模板-8内容改写润色">模板 8：内容改写/润色</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请帮我改写以下内容：
+
+原文：[粘贴原文]
+
+改写要求：
+- 风格：[更口语化/更正式/更有趣/更简洁]
+- 保持[哪些内容不能改]
+- 字数[增加/减少/保持]到[目标字数]</pre></div>
+<h3 id="模板-9口语练习">模板 9：口语练习</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">你是一位专业的[语言]老师，请用[难度级别]和我对话，当我犯错时请纠正我。
+
+场景：[日常对话/考试模拟/商务会话]
+话题：[具体话题]</pre></div>
+<h3 id="模板-10ai模拟面试">模板 10：AI模拟面试</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请你扮演一位[公司类型]的[岗位]面试官。
+
+面试信息：
+- 目标岗位：[岗位名称]
+- 面试轮次：[初筛/技术面/终面]
+- 重点考察：[技术能力/项目经验/综合素质]
+
+请逐个提出面试问题，等我回答后再给评价和改进建议。</pre></div>
+<h3 id="豆包生态实用技巧">豆包生态实用技巧</h3>
+<ul>
+<li><strong>智能体创建</strong>：豆包APP → "我的" → 进入"智能体" → 设置角色、知识范围、对话风格</li>
+<li><strong>组合工作流</strong>：豆包生成图片 + 即梦生成视频 + 剪映编辑</li>
+<li><strong>手机助手</strong>：可跨平台比价、下单，直连小红书生成旅行攻略</li>
+</ul>
+<hr />
+<h2 id="三通义千问-qwen35">三、通义千问 Qwen3.5</h2>
+<blockquote>
+阿里巴巴于2026年2月发布，旗舰MoE模型397B-A17B，原生多模态，支持256K→1M上下文。Qwen3.5-Omni在215项音视频基准达到SOTA。
+</blockquote>
+<h3 id="提示词技巧">提示词技巧</h3>
+<ol>
+<li><strong>联网搜索是杀手锏</strong>——需要最新信息时直接用</li>
+<li><strong>代码执行能力强</strong>——数据计算、图表生成可以直接跑</li>
+<li><strong>多模态能力强</strong>——音视频理解达到SOTA</li>
+<li><strong>结构化输出稳定</strong>——JSON、表格输出格式稳定</li>
+<li><strong>AI生图/生视频</strong>——自带模板，支持自由发挥创作</li>
+<li><strong>文档分析</strong>——上传PDF/图片进行智能分析</li>
+</ol>
+<h3 id="模板-11联网调研">模板 11：联网调研</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请帮我调研以下主题的最新信息：
+
+主题：[具体主题]
+
+请搜索并整理：
+1. 最新的行业趋势和数据
+2. 主要玩家/产品/方案
+3. 关键变化和机会点
+4. 信息来源请标注
+
+要求信息尽量新（2025年以后的）。</pre></div>
+<h3 id="模板-12数据分析报告">模板 12：数据分析报告</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">我有以下数据，请帮我分析：
+
+[粘贴数据或上传文件]
+
+请帮我做：
+1. 数据概览（总量、均值、趋势）
+2. 关键发现（至少3点）
+3. 异常值或值得注意的点
+4. 可视化建议
+5. 简要结论和建议</pre></div>
+<h4 id="示例你这样填">示例：你这样填</h4>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">我有以下数据，请帮我分析：
+
+我们奶茶店2025年下半年的月度销售数据：
+| 月份 | 销售额（万元） | 订单数 | 客单价（元） |
+|------|--------------|--------|------------|
+| 7月  | 12.3         | 4100   | 30         |
+| 8月  | 15.8         | 5270   | 30         |
+| 9月  | 11.2         | 3730   | 30         |
+| 10月 | 13.5         | 4050   | 33         |
+| 11月 | 9.8          | 2800   | 35         |
+| 12月 | 14.6         | 3650   | 40         |
+
+请帮我做：
+1. 数据概览（总量、均值、趋势）
+2. 关键发现（至少3点）
+3. 异常值或值得注意的点
+4. 可视化建议
+5. 简要结论和建议</pre></div>
+<h4 id="ai-给你的输出">AI 给你的输出</h4>
+<blockquote>
+<strong>1. 数据概览</strong>
+
+- 半年总销售额：77.2万元
+- 月均销售额：12.87万元
+- 月均订单数：3933单
+- 客单价区间：30-40元，呈上升趋势
+- 整体趋势：销售额波动较大，无明显单向趋势
+
+<strong>2. 关键发现</strong>
+
+- <strong>8月是销售高峰</strong>：15.8万元，比均值高出23%，可能与暑期消费旺季有关
+- <strong>客单价持续提升</strong>：从7月的30元涨到12月的40元（+33%），说明提价策略或新品策略有效
+- <strong>11月出现低谷</strong>：订单数仅2800单（半年最低），但客单价35元并不低，可能是天气转冷导致到店客流减少
+- <strong>订单数下降但收入稳住</strong>：10-12月订单数整体下滑，但客单价提升弥补了部分损失
+
+<strong>3. 异常值/值得注意</strong>
+
+- 11月订单数骤降（比10月少31%），需排查是否有外部因素（修路、竞品开业等）
+- 12月销售额反弹但订单数未恢复，完全靠客单价拉动，这种模式可持续性存疑
+
+<strong>4. 可视化建议</strong>
+
+- 用双轴折线图：左轴销售额，右轴客单价，直观看到"量跌价升"的趋势
+- 用柱状图对比每月订单数，标注11月异常值
+
+<strong>5. 结论和建议</strong>
+
+你的店正在经历"客流下降、客单价上升"的转型期。短期内客单价提升弥补了客流损失，但长期需要关注：
+- 拉新获客：11月客流骤降的原因要找到并解决
+- 冬季产品：考虑增加热饮品类，对冲季节性下滑
+- 复购激励：客单价已到40元，继续提价空间有限，重点应转向提升复购频次
+</blockquote>
+<h3 id="模板-13办公文档">模板 13：办公文档</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请帮我写一份[类型，如：会议纪要/工作周报/项目提案/邮件]：
+
+背景信息：[相关背景]
+关键内容：[要包含的要点]
+格式要求：[格式描述]
+语气：[正式/半正式/轻松]</pre></div>
+<hr />
+<h2 id="四文心一言-ernie-45">四、文心一言 ERNIE 4.5</h2>
+<blockquote>
+百度于2025年6月开源ERNIE 4.5，MoE架构，最大424B参数（47B激活），23个模型变体全部开源，Apache 2.0商用授权。
+</blockquote>
+<h3 id="提示词技巧">提示词技巧</h3>
+<ol>
+<li><strong>中文创作是强项</strong>——语言地道自然，适合各种文体</li>
+<li><strong>公文格式规范</strong>——适合体制内公文写作场景</li>
+</ol>
+<h3 id="模板-14中文创作">模板 14：中文创作</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请帮我创作一篇[类型]：
+
+主题：[主题]
+风格：[风格描述]
+字数：[字数要求]
+目标读者：[读者描述]
+
+写作要求：
+- 语言地道、自然，不要翻译腔
+- [具体要求]
+
+请先给出大纲，确认后再写全文。</pre></div>
+<h3 id="模板-15体制内公文模板">模板 15：体制内公文模板</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请帮我撰写[通知/请示/报告/总结/方案]：
+
+文种：[具体文种]
+主题：[具体主题]
+关键信息：[核心内容要点]
+主送单位：[收文单位]
+发文单位：[落款单位]
+
+要求：
+1. 符合党政机关公文格式规范
+2. 用语规范、表述准确
+3. 层次清晰、逻辑严密</pre></div>
+<hr />
+<h2 id="五智谱清言-glm-51">五、智谱清言 GLM-5.1</h2>
+<blockquote>
+智谱AI于2026年3月发布GLM-5.1，Coding Plan全部用户开放。GLM-5（2026.2发布）744B参数/40B激活，SWE-bench 77.8分开源SOTA，被称为"a16z最好的开源模型"。
+</blockquote>
+<h3 id="模板-16agent工具调用">模板 16：Agent/工具调用</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请帮我完成以下任务，需要用到[搜索/计算/代码执行/绘图]：
+
+任务：[具体任务描述]
+
+步骤：
+1. 先[搜索/查询]相关信息
+2. 然后[分析/计算/处理]
+3. 最后[输出结果格式]
+
+如果某个步骤需要更多信息，请告诉我。</pre></div>
+<hr />
+<h2 id="六ai绘画与视频生成工具提示词">六、AI绘画与视频生成工具提示词</h2>
+<blockquote>
+本节聚焦国产AI绘画/视频工具的提示词技巧，覆盖即梦AI、通义万相、文心一格等。
+</blockquote>
+<h3 id="通用ai绘画提示词公式">通用AI绘画提示词公式</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">[主体描述] + [风格/画风] + [构图/视角] + [光线/色调] + [细节/质感] + [画质要求]</pre></div>
+<h3 id="即梦aiseedance提示词">即梦AI（Seedance）提示词</h3>
+<p><strong>核心优势：</strong> 支持文字+图片+视频+音频混合输入，生成4-15秒高清视频，分镜能力强（特写、远景、近景可在15秒内出多个分镜）。</p>
+<p><strong>中文海报</strong>：支持一键中文海报功能，可通过文字直接修改图片细节（如"将背景改为办公室场景，保持人物不变"）</p>
+<p><strong>图生视频提示词</strong>：</p>
+<ul>
+<li>运动轨迹："人物从左向右走动"</li>
+<li>镜头变化："镜头缓慢推进，聚焦面部"</li>
+<li>氛围变化："光线逐渐变暖"</li>
+</ul>
+<p><strong>Seedance 2.0 视频提示词模板</strong>：</p>
+<ul>
+<li><strong>镜头语言</strong>：特写、中景、远景、全景切换</li>
+<li><strong>运动描述</strong>：推进、拉远、平移、环绕、升降</li>
+<li><strong>情绪氛围</strong>：温馨、紧张、神秘、欢快</li>
+<li><strong>时间线</strong>：同一场景不同时间段的变化</li>
+</ul>
+<p><strong>通用视频提示词结构</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">[主体]在[场景]中[动作]，[镜头运动]，[光线/色调]，[画质要求]</pre></div>
+<h3 id="通义万相提示词模板">通义万相提示词模板</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">一位[人物描述]，穿着[服装描述]，在[场景描述]中[动作描述]。
+画面风格：[风格关键词]
+光影效果：[光线描述]
+画面质量：超高清，细节丰富</pre></div>
+<h4 id="示例你这样填">示例：你这样填</h4>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">一位年轻女性，穿着米白色棉麻围裙和浅蓝色条纹衬衫，在阳光明媚的厨房里煎鸡蛋做早餐。
+画面风格：日系生活摄影，温馨治愈
+光影效果：清晨侧光从窗户洒入，暖黄色调
+画面质量：超高清，细节丰富</pre></div>
+<h4 id="ai-给你的输出可直接复制给即梦通义万相">AI 给你的输出（可直接复制给即梦/通义万相）</h4>
+<blockquote>
+一位25岁左右的亚洲女性，黑色长发随意扎成低马尾，身穿米白色棉麻围裙搭配浅蓝色细条纹衬衫，袖口挽至手肘。她站在原木色调的开放式厨房中，左手握住平底锅手柄，右手拿着木铲轻轻翻动煎蛋，嘴角带着微笑。
+
+厨房台面上摆放着一杯冒着热气的咖啡、切好的牛油果片和一个白色陶瓷盘。背景是浅绿色墙面和悬挂的铜质厨具。
+
+画面风格：日系生活摄影，胶片质感，温馨治愈氛围
+构图：中景偏特写，三分法构图，人物偏左
+光影：清晨7点的自然侧光从右侧落地窗洒入，形成柔和的明暗对比，暖黄色调为主，局部有光斑
+画质：超高清8K，浅景深，背景轻微虚化，皮肤质感自然细腻
+</blockquote>
+<p>提示词要点：</p>
+<ul>
+<li>明确风格描述（水彩风、赛博朋克、国潮风）</li>
+<li>指定画面构图（居中构图、三分法）</li>
+<li>添加光影效果（逆光、暖色调）</li>
+</ul>
+<h3 id="文心一格提示词技巧">文心一格提示词技巧</h3>
+<ul>
+<li>适合中国风、国潮风格的创作</li>
+<li>提示词中加入文化元素关键词效果更好</li>
+<li>如：水墨风、工笔画、敦煌壁画风格</li>
+</ul>
+<h3 id="ai绘画风格关键词速查">AI绘画风格关键词速查</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>风格</th>
+<th>英文关键词</th>
+<th>中文描述</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>平铺摄影</td>
+<td>flat lay photography</td>
+<td>规整对称构图，清晰细腻质感</td>
+</tr>
+<tr>
+<td>赛博朋克</td>
+<td>cyberpunk</td>
+<td>霓虹灯光，未来感</td>
+</tr>
+<tr>
+<td>新中式</td>
+<td>neo-Chinese style</td>
+<td>传统元素+现代设计</td>
+</tr>
+<tr>
+<td>像素风</td>
+<td>pixel art</td>
+<td>复古游戏风格</td>
+</tr>
+<tr>
+<td>3D卡通</td>
+<td>3D cartoon render</td>
+<td>皮克斯风格</td>
+</tr>
+<tr>
+<td>水墨风</td>
+<td>ink wash painting</td>
+<td>中国水墨画风格</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="ai绘画提示词避坑指南">AI绘画提示词避坑指南</h3>
+<ol>
+<li><strong>避免模糊描述</strong>：不要说"好看的图片"，要说具体细节</li>
+<li><strong>指定比例</strong>：明确画面比例（16:9、1:1、9:16等）</li>
+<li><strong>负面提示词</strong>：说明不要什么（如"不要模糊、不要变形"）</li>
+<li><strong>分步描述</strong>：复杂画面分步骤描述</li>
+<li><strong>参考风格</strong>：给出风格参考（如"宫崎骏风格"）</li>
+</ol>
+<hr />
+<h2 id="七模型选型指南">七、模型选型指南</h2>
+<h3 id="按任务类型选模型2026年5月最新">按任务类型选模型（2026年5月最新）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>任务类型</th>
+<th>首选模型</th>
+<th>备选模型</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>深度推理/分析</td>
+<td>DeepSeek V4-Pro</td>
+<td>GLM-5.1</td>
+</tr>
+<tr>
+<td>日常对话/闲聊</td>
+<td>豆包 2.0</td>
+<td>DeepSeek V4</td>
+</tr>
+<tr>
+<td>长文档处理</td>
+<td>DeepSeek V4</td>
+<td>Qwen3.5</td>
+</tr>
+<tr>
+<td>写作/文案</td>
+<td>豆包 2.0</td>
+<td>DeepSeek V4</td>
+</tr>
+<tr>
+<td>编程/代码</td>
+<td>GLM-5.1</td>
+<td>DeepSeek V4</td>
+</tr>
+<tr>
+<td>数据分析</td>
+<td>Qwen3.5</td>
+<td>DeepSeek V4</td>
+</tr>
+<tr>
+<td>联网搜索</td>
+<td>Qwen3.5</td>
+<td>文心一言</td>
+</tr>
+<tr>
+<td>学术/论文</td>
+<td>DeepSeek V4-Pro</td>
+<td>GLM-5.1</td>
+</tr>
+<tr>
+<td>办公文档</td>
+<td>Qwen3.5</td>
+<td>豆包 2.0</td>
+</tr>
+<tr>
+<td>多模态（音视频）</td>
+<td>Qwen3.5-Omni</td>
+<td>豆包 2.0</td>
+</tr>
+<tr>
+<td>Agent/自动化</td>
+<td>GLM-5.1</td>
+<td>DeepSeek V4</td>
+</tr>
+<tr>
+<td>图片生成</td>
+<td>即梦AI、通义万相</td>
+<td>文心一格</td>
+</tr>
+<tr>
+<td>视频生成</td>
+<td>即梦Seedance 2.0</td>
+<td>—</td>
+</tr>
+<tr>
+<td>口语练习</td>
+<td>豆包</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+📅 截至 2026 年 5 月整理，具体能力以各模型官网当前页面为准。
+</blockquote>
+<h3 id="ai组合工作流示例">AI组合工作流示例</h3>
+<p><strong>短视频制作流程</strong>：</p>
+<ol>
+<li>DeepSeek写脚本 → 2. 豆包生成图片 → 3. 即梦图生视频 → 4. 剪映剪辑导出</li>
+</ol>
+<p><strong>论文写作流程</strong>：</p>
+<ol>
+<li>DeepSeek V4收集资料 → 2. DeepSeek搭建框架 → 3. 逐章生成内容 → 4. 秘塔润色降重</li>
+</ol>
+<p><strong>电商产品图流程</strong>：</p>
+<ol>
+<li>即梦生成产品图 → 2. 即梦文字改图微调 → 3. 豆包生成营销文案</li>
+</ol>
+<p><strong>PPT改图流程</strong>：</p>
+<ol>
+<li>截图PPT → 2. DeepSeek整理逻辑 → 3. 生成提示词 → 4. AI绘图工具出图</li>
+</ol>
+<hr />
+<h2 id="八提示词设计核心心法">八、提示词设计核心心法</h2>
+<h3 id="三步提问法">三步提问法</h3>
+<ol>
+<li><strong>第一步</strong>：明确身份和背景（"你是一位XX领域的专家"）</li>
+<li><strong>第二步</strong>：具体描述任务和要求（"请帮我完成XX，要求XX"）</li>
+<li><strong>第三步</strong>：指定输出格式（"请用表格/分步骤/XX字以内输出"）</li>
+</ol>
+<h3 id="常见错误对照">常见错误对照</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>❌ 错误示范</th>
+<th>✅ 正确姿势</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>帮我写一篇文章</td>
+<td>帮我写一篇800字的产品介绍，风格轻松活泼</td>
+</tr>
+<tr>
+<td>分析一下这个数据</td>
+<td>请分析以下销售数据，找出环比增长最快的产品类别</td>
+</tr>
+<tr>
+<td>帮我做个PPT</td>
+<td>帮我设计一个10页的产品发布会PPT大纲，主题是XX</td>
+</tr>
+<tr>
+<td>写个PS滤镜脚本</td>
+<td>帮我用JavaScript（JSX）编写一个Photoshop 2020兼容的滤镜脚本，功能是将选区内的图像转为铅笔素描效果</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="通用提效技巧">通用提效技巧</h3>
+<ol>
+<li><strong>给角色</strong>——"你是一位资深XX"比"请帮我XX"效果好</li>
+<li><strong>给示例</strong>——给1-3个示例比描述半天更有效</li>
+<li><strong>给格式</strong>——明确说"用表格/用列表/用JSON输出"</li>
+<li><strong>给约束</strong>——"不超过XX字""不要用专业术语"</li>
+<li><strong>分步骤</strong>——复杂任务拆成多步</li>
+<li><strong>追问优化</strong>——第一版不满意就追问</li>
+<li><strong>让AI自我批评</strong>——"你觉得你刚才的回答有什么不足？"</li>
+<li><strong>对比输出</strong>——"请给出3种不同风格的版本"</li>
+<li><strong>渐进细化</strong>——先出粗稿，再逐条细化</li>
+<li><strong>角色切换</strong>——同一问题让AI从不同角色视角回答</li>
+</ol>
+<h3 id="即梦使用实战技巧">即梦使用实战技巧</h3>
+<ul>
+<li><strong>算力避峰</strong>：周末（周日最快），每天晚上23:30以后到早上8:00之间算力空闲</li>
+<li><strong>免费额度</strong>：豆包图片无限量免费，图生视频每天10次免费</li>
+<li><strong>组合推荐</strong>：豆包(图片) + 即梦Seedance 2.0(视频) + 剪映(剪辑)</li>
+</ul>
+<hr />
+<blockquote>
+<strong>最后提醒：</strong> 国产模型2025-2026年迭代速度极快，DeepSeek从V3到V4只用了不到1年，智谱GLM从5到5.1也是几个月一代。建议定期关注各模型官方更新。
+</blockquote>
+</main>
+
+<nav class="footer-nav">
+<a href="../index.html" class="foot-link foot-module">⬅ 返回 10-模型与提示词库</a>
+<a href="../../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="../场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="../场景速查-通用生活与学习提示词9个.html"><span>上一篇</span><strong>生活与学习提示词</strong></a><a class="next" href="../模型指南类/模型选择与对比指南.html"><span>下一篇</span><strong>模型选择与对比指南</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#模型速查对比表2026年5月最新">模型速查对比表（2026年5月最新）</a><a class="toc-h2" href="#一deepseek-v4">一、DeepSeek V4</a><a class="toc-h3" href="#提示词技巧">提示词技巧</a><a class="toc-h3" href="#模板-1深度分析推理">模板 1：深度分析/推理</a><a class="toc-h3" href="#模板-2写作文案">模板 2：写作/文案</a><a class="toc-h3" href="#模板-3代码技术">模板 3：代码/技术</a><a class="toc-h3" href="#模板-4deepseek-万能通用模板">模板 4：DeepSeek 万能通用模板</a><a class="toc-h3" href="#模板-5元提示词让deepseek帮你生成提示词">模板 5：元提示词（让DeepSeek帮你生成提示词）</a><a class="toc-h3" href="#deepseek-常用场景速查">DeepSeek 常用场景速查</a><a class="toc-h3" href="#deepseek-提示词迭代方法论">DeepSeek 提示词迭代方法论</a><a class="toc-h3" href="#deepseek-冷门好用技巧">DeepSeek 冷门好用技巧</a><a class="toc-h3" href="#deepseek-r1-推理模型专属技巧">DeepSeek R1 推理模型专属技巧</a><a class="toc-h3" href="#deepseek-常见踩坑">DeepSeek 常见踩坑</a><a class="toc-h2" href="#二豆包-20doubao-seed-20">二、豆包 2.0（Doubao-Seed-2.0）</a><a class="toc-h3" href="#提示词技巧">提示词技巧</a><a class="toc-h3" href="#模板-6创意文案">模板 6：创意文案</a><a class="toc-h3" href="#模板-7角色扮演模拟对话">模板 7：角色扮演/模拟对话</a><a class="toc-h3" href="#模板-8内容改写润色">模板 8：内容改写/润色</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="../index.html">10 模型与提示词库</a><a class="" href="../场景速查索引-45个提示词去哪找.html">场景速查索引</a><a class="" href="../提示词速查卡片-打印这张就够了.html">提示词速查卡片</a><a class="" href="../提示词进阶-AI输出质量提升指南.html">提示词进阶指南</a><a class="" href="../场景速查-通用生活与学习提示词9个.html">生活与学习提示词</a><a class="current" href="DeepSeek与国产模型提示词手册.html">DeepSeek 与国产模型提示词</a><a class="" href="../模型指南类/模型选择与对比指南.html">模型选择与对比指南</a><a class="" href="../配套文档/工具版本速查表.html">工具版本速查表</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../../assets/js/main.js"></script>
+<script src="../../assets/js/search.js"></script>
+<script src="../../assets/js/copy.js"></script>
+</body>
+</html>

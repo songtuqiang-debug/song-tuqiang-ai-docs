@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="用 Shopify 和 AI 快速搭出海站。">
+  <title>AI 做独立站 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a href="../05-AI编程/index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a class="active" href="index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">12-AI出海业务</a><span>/</span><span>AI 做独立站</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">12 / AI出海业务</p>
+        <h1>AI 做独立站</h1>
+        <p class="lead">用 Shopify 和 AI 快速搭出海站。</p>
+      </div>
+      <div class="notice-card"><strong>使用提醒</strong><p>本页内容用于学习和实践参考。涉及平台规则、账号安全、版权、隐私、费用或商业结果的部分，请以官方说明和你的实际情况为准。</p></div>
+      <main class="content-wrap">
+
+
+
+<blockquote>
+📅 2026 年 5 月
+"做独立站要懂代码、懂设计、懂 SEO？" 这是 5 年前的事了。AI 加 Shopify，让一个完全不懂技术的人，3 天就能搭出一个能跑订单的英文站。这一篇讲全流程：选品 → 域名 → 建站 → 引流 → 客服。哪些环节 AI 能搞定，哪些环节是真功夫。
+</blockquote>
+<hr />
+<h2 id="一独立站-vs-amazon-亚马逊哪个适合新手">一、独立站 vs Amazon / 亚马逊：哪个适合新手</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>Amazon</th>
+<th>独立站（Shopify 等）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>流量来源</strong></td>
+<td>Amazon 自带流量</td>
+<td>自己引流（TikTok/Google/Pinterest）</td>
+</tr>
+<tr>
+<td><strong>启动门槛</strong></td>
+<td>注册 + 上架 + 备货，1-2 周</td>
+<td>建站 + 选品 + 引流，1-2 个月才有销量</td>
+</tr>
+<tr>
+<td><strong>品类限制</strong></td>
+<td>严格（电池/食品/保健品要审）</td>
+<td>几乎无限制（除非违法）</td>
+</tr>
+<tr>
+<td><strong>竞争</strong></td>
+<td>同品 listing 同台竞价</td>
+<td>你独占店铺</td>
+</tr>
+<tr>
+<td><strong>粉丝沉淀</strong></td>
+<td>没有粉丝（数据归 Amazon）</td>
+<td>邮件名单 / Pixel 数据归你</td>
+</tr>
+<tr>
+<td><strong>利润率</strong></td>
+<td>15-25%（佣金 + 广告 + FBA）</td>
+<td>30-60%（看引流成本）</td>
+</tr>
+<tr>
+<td><strong>被封风险</strong></td>
+<td>高（账号一封，库存归零）</td>
+<td>低（除非违规）</td>
+</tr>
+<tr>
+<td><strong>适合谁</strong></td>
+<td>有现成产品、想快速出货</td>
+<td>想做品牌、长期生意</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+💡 <strong>新手建议</strong>：
+- <strong>如果你已有现成货 + 想快速验证市场</strong> → 先上 Amazon
+- <strong>如果你想做差异化产品 + 做品牌</strong> → 先做独立站
+- <strong>预算最少 + 时间最少</strong> → 不上独立站，用 TikTok Shop 或 Etsy
+</blockquote>
+<hr />
+<h2 id="二shopify-是什么为什么大家都用">二、Shopify 是什么、为什么大家都用</h2>
+<p><strong>Shopify 不是建站工具，是"独立站操作系统"</strong>：</p>
+<ul>
+<li>✅ 拖拽建站、不用代码</li>
+<li>✅ 集成支付（Shopify Payments / PayPal / Stripe）</li>
+<li>✅ 集成物流（DHL / FedEx / 国际小包）</li>
+<li>✅ 应用市场 8000+ 插件（邮件营销、SEO、客服、会员）</li>
+<li>✅ 多语言、多货币原生支持</li>
+<li>✅ 全球用户超 500 万家店铺</li>
+<li>❌ 月费 $29-79（$29 起步够用）</li>
+<li>❌ 主题/插件多数收费（基础免费版能跑通）</li>
+</ul>
+<p><strong>替代方案</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>平台</th>
+<th>月费</th>
+<th>适合谁</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Shopify</strong></td>
+<td>$29 起</td>
+<td>大部分人推荐</td>
+</tr>
+<tr>
+<td><strong>WooCommerce</strong>（WordPress）</td>
+<td>免费但要自己买服务器 $5-20</td>
+<td>懂技术、想省钱</td>
+</tr>
+<tr>
+<td><strong>BigCommerce</strong></td>
+<td>$29 起</td>
+<td>Shopify 替代品，差不多</td>
+</tr>
+<tr>
+<td><strong>Wix / Squarespace</strong></td>
+<td>$20-40</td>
+<td>小型店铺，简单需求</td>
+</tr>
+<tr>
+<td><strong>Bolt.new / Lovable</strong></td>
+<td>免费/付费</td>
+<td>用 AI 做落地页（不是完整电商）</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+推荐：<strong>新手直接 Shopify</strong>。$29/月不贵，省下来折腾服务器的时间多上一个产品就回本。
+</blockquote>
+<hr />
+<h2 id="三ai-帮你做独立站的全流程">三、AI 帮你做独立站的全流程</h2>
+<h3 id="步骤-1选品用-ai-做市场分析">步骤 1：选品（用 AI 做市场分析）</h3>
+<p>选品决定生死。AI 帮你做的不是"猜爆款"，而是"找细分赛道"。</p>
+<p><strong>ChatGPT / Claude 选品提示词</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">You are a DTC product researcher. Help me identify 5 underserved product opportunities for the [US / EU / SEA] market in 2026.
+
+My background:
+- Sourcing capability: I&#x27;m based in China, can source from 1688, Yiwu, and direct factories
+- Budget: starting capital around $5000 USD
+- Strengths: [你的优势，比如 &quot;I have experience in skincare&quot; / &quot;I can do good product photography&quot;]
+- Constraints: [你的限制，比如 &quot;no liquid products due to shipping&quot; / &quot;no electronics due to certification&quot;]
+
+For each opportunity, give me:
+1. Product category and specific product idea
+2. Why it&#x27;s underserved (gap analysis)
+3. Target customer profile
+4. 3 competitors and their weakness
+5. Estimated profit margin (cost vs selling price)
+6. Marketing angle (how to differentiate)
+7. Risk factors
+8. Search demand level (Google Trends-style estimate)
+
+Avoid:
+- Saturated categories (phone cases, generic phone accessories)
+- Trademark-heavy products (anything with branded characters)
+- Heavily regulated products (FDA-required goods, electrical without certification)
+- Gimmick products with short hype cycles</pre></div>
+<p><strong>辅助工具</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>用途</th>
+<th>价格</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Google Trends</strong></td>
+<td>看搜索趋势</td>
+<td>免费</td>
+</tr>
+<tr>
+<td><strong>Helium 10 (X-Ray)</strong></td>
+<td>Amazon 选品数据</td>
+<td>免费版够用，付费 $39+</td>
+</tr>
+<tr>
+<td><strong>Jungle Scout</strong></td>
+<td>Amazon 选品</td>
+<td>$49+</td>
+</tr>
+<tr>
+<td><strong>AdSpy / BigSpy</strong></td>
+<td>看 Meta 广告数据</td>
+<td>$89-149</td>
+</tr>
+<tr>
+<td><strong>PiPiAds</strong></td>
+<td>TikTok 广告数据</td>
+<td>$79+</td>
+</tr>
+<tr>
+<td><strong>Niche Scraper</strong></td>
+<td>Shopify 爆款追踪</td>
+<td>$48+</td>
+</tr>
+<tr>
+<td><strong>PowerAdspy</strong></td>
+<td>跨平台广告库</td>
+<td>$49+</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+💡 <strong>没钱用付费工具的方法</strong>：
+- 刷 TikTok 看 #amazonfinds, #tiktokmademebuyit, #shopify 标签 1 周
+- 看 Reddit 的 r/BuyItForLife, r/findfashion 等讨论区
+- Etsy 找小众手工类产品做灵感
+</blockquote>
+<h3 id="步骤-2域名ai-推荐-检查可注册">步骤 2：域名（AI 推荐 + 检查可注册）</h3>
+<p>域名要短、好记、好拼、不踩雷。</p>
+<p><strong>Claude 域名生成提示词</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">Generate 30 brand name suggestions for a new DTC brand.
+
+Product category: [品类，比如 &quot;minimalist home goods for young women&quot;]
+Brand tone: [比如 &quot;warm, modern, slightly playful&quot;]
+Target market: [比如 &quot;US, women aged 25-40&quot;]
+Brand values: [比如 &quot;quality, simplicity, sustainability&quot;]
+
+Requirements:
+- 1-3 words preferred
+- Easy to pronounce in English
+- Easy to spell after hearing once
+- No double meanings in major languages (English, Spanish, French, German, Mandarin, Japanese)
+- Avoid generic words (&quot;home&quot;, &quot;shop&quot;, &quot;store&quot; alone)
+- Sound like a brand, not a description
+
+For each name, give:
+- The name
+- Pronunciation hint
+- Why it works (1 sentence)
+- Estimated .com availability (high/low based on common naming patterns)
+
+Output 30 names sorted by your top picks first.</pre></div>
+<p><strong>检查域名是否可注册</strong>：</p>
+<ul>
+<li>Namecheap — 直接查 + 注册</li>
+<li>GoDaddy — 老牌，价格略贵</li>
+<li><a href="https://www.cloudflare.com/products/registrar/" target="_blank" rel="noopener noreferrer">Cloudflare Registrar</a> — 最便宜，但要先有 Cloudflare 账号</li>
+<li><a href="https://porkbun.com" target="_blank" rel="noopener noreferrer">Porkbun</a> — 极便宜，新人推荐</li>
+</ul>
+<p><strong>域名选择原则</strong>：</p>
+<ul>
+<li>✅ 优先 <code>.com</code>，其次 <code>.co</code> / <code>.shop</code></li>
+<li>✅ 6-12 个字母最佳</li>
+<li>❌ 不要 <code>.cn</code> / <code>.com.cn</code>（海外用户不信任）</li>
+<li>❌ 不要带数字、连字符（影响品牌感）</li>
+<li>❌ 不要踩名人/品牌商标</li>
+</ul>
+<h3 id="步骤-3建站shopify-ai-生成网站文案">步骤 3：建站（Shopify + AI 生成网站文案）</h3>
+<p><strong>Shopify 建站速度</strong>：注册 → 选主题 → 上传产品 → 配置支付，<strong>真的 1-3 小时能跑通</strong>。</p>
+<p><strong>Shopify 主题推荐（免费 + 付费）</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>价格</th>
+<th>适合</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Dawn</strong>（官方默认）</td>
+<td>免费</td>
+<td>极简，适合大部分品类</td>
+</tr>
+<tr>
+<td><strong>Sense</strong></td>
+<td>免费</td>
+<td>美妆护肤</td>
+</tr>
+<tr>
+<td><strong>Studio</strong></td>
+<td>免费</td>
+<td>艺术、家居</td>
+</tr>
+<tr>
+<td><strong>Impulse</strong></td>
+<td>$390 一次性</td>
+<td>时尚服装</td>
+</tr>
+<tr>
+<td><strong>Prestige</strong></td>
+<td>$360</td>
+<td>高端品牌</td>
+</tr>
+<tr>
+<td><strong>Booster</strong></td>
+<td>$279</td>
+<td>转化率优化王</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+💡 <strong>新手不用买付费主题</strong>：免费 Dawn 主题加 AI 生成的高质量文案 + 好的产品图，转化率不会比付费主题差太多。
+</blockquote>
+<p><strong>AI 生成网站文案的提示词</strong>（用 Claude / ChatGPT）：</p>
+<div class="prompt-wrap"><pre class="prompt-block">Write all the core copy for a Shopify storefront for a [品类] brand named [品牌名].
+
+Brand info:
+- Mission: [品牌使命]
+- Target customer: [目标人群]
+- USP (Unique Selling Proposition): [独特卖点]
+- Tone: [语气]
+
+Generate the following sections:
+
+1. Homepage:
+   - Hero headline (max 8 words)
+   - Hero subhead (max 20 words)
+   - Hero CTA button text (2-3 words)
+   - Value proposition section (3 benefits, each: icon-friendly headline + 15-word description)
+   - Featured products section intro (1 sentence)
+   - Customer testimonial template (3 fake examples for layout)
+   - About blurb (50 words)
+   - Newsletter signup CTA (1 sentence)
+
+2. About page (300 words):
+   - Origin story
+   - Why we exist
+   - What makes us different
+   - Call to community
+
+3. Product page template:
+   - Hook headline format
+   - Bullet point structure (4-5 points)
+   - Description paragraph 1 (problem)
+   - Description paragraph 2 (solution)
+   - Description paragraph 3 (lifestyle)
+   - FAQ section (5 questions + answers)
+   - Shipping &amp; return blurb (50 words)
+
+4. Footer:
+   - Tagline
+   - Social proof line
+   - Newsletter incentive
+
+5. 404 page copy (in brand voice)
+
+6. Cart abandonment email subject + body (50 words)
+
+Style: [casual / refined / playful / luxe — pick one]
+Audience: [描述]
+Avoid: corporate jargon, &quot;premium quality&quot;, generic ecom phrases</pre></div>
+<p><strong>一次性出整站文案</strong>，复制到 Shopify 主题对应位置，10 分钟全填好。</p>
+<h3 id="步骤-4产品图-详情页">步骤 4：产品图 / 详情页</h3>
+<p>详细看《AI 做出海产品图｜去中国元素的产品摄影》。</p>
+<p><strong>关键提示</strong>：</p>
+<ul>
+<li>主图：白底 + 产品 + 简洁</li>
+<li>详情图：3-5 张生活场景图</li>
+<li>视频：每个产品配 1 个 30-60 秒的演示/开箱视频（用 TikTok 已有素材剪）</li>
+<li>尺寸图：必须有，海外用户对尺寸特别敏感</li>
+</ul>
+<h3 id="步骤-5引流tiktok-pinterest-seo">步骤 5：引流（TikTok / Pinterest / SEO）</h3>
+<p>独立站没流量等于零。<strong>别等"等 SEO 慢慢排名"</strong>——前期主要靠付费引流和内容引流。</p>
+<h4 id="路径-atiktok-引流推荐新手">路径 A：TikTok 引流（推荐新手）</h4>
+<ul>
+<li>详细看《TikTok 短视频本土化》</li>
+<li>短期：自己做 30-60 秒 product demo 视频，蹲爆款</li>
+<li>长期：找 TikTok 网红做 affiliate（10-20% 佣金分成）</li>
+</ul>
+<p><strong>找 TikTok 网红的工具</strong>：</p>
+<ul>
+<li><a href="https://www.shopify.com/collabs" target="_blank" rel="noopener noreferrer">Shopify Collabs</a> — Shopify 自带，免费</li>
+<li><a href="https://www.aspire.io" target="_blank" rel="noopener noreferrer">Aspire</a> — 网红匹配平台</li>
+<li><a href="https://insense.pro" target="_blank" rel="noopener noreferrer">Insense</a> — UGC 内容创作者</li>
+<li>直接 DM 网红（看你的预算）</li>
+</ul>
+<h4 id="路径-bmeta-ads-google-ads要预算">路径 B：Meta Ads / Google Ads（要预算）</h4>
+<ul>
+<li>Meta（Facebook + Instagram）：CPC $0.5-2，预算 $20/天起测</li>
+<li>Google Ads（搜索 + Shopping）：CPC $1-5，预算 $30/天起测</li>
+<li>TikTok Ads：CPC $0.3-1.5，新人推荐先测这个</li>
+</ul>
+<p><strong>AI 帮你写广告创意提示词</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">You are a senior performance marketer. Generate 10 ad creative concepts for [产品 + 受众] running on [TikTok / Meta / Google].
+
+For each concept give me:
+- Hook (first 3 seconds visual + text)
+- Main message
+- Format (UGC / lifestyle / explainer / before-after)
+- Predicted CTR (high/medium/low)
+- Why this might work for the audience
+
+Audience: [详细描述]
+Brand tone: [品牌调性]
+Budget tier: [low / medium / high — affects polish level]</pre></div>
+<h4 id="路径-cpinterest女性流量金矿">路径 C：Pinterest（女性流量金矿）</h4>
+<ul>
+<li>适合家居、美妆、时尚、亲子品类</li>
+<li>每天 Pin 5-10 张产品图 + 生活图</li>
+<li>用 <a href="https://tailwindapp.com" target="_blank" rel="noopener noreferrer">Tailwind</a> 自动调度</li>
+</ul>
+<h4 id="路径-dseo长线但免费">路径 D：SEO（长线但免费）</h4>
+<ul>
+<li>用 AI 写博客（ChatGPT 写 50 篇 1500 字的 SEO 文章）</li>
+<li>关键词工具：Ahrefs / SEMrush（付费）/ <a href="https://neilpatel.com/ubersuggest/" target="_blank" rel="noopener noreferrer">Ubersuggest</a>（免费版够用）</li>
+<li>6 个月起出效果</li>
+</ul>
+<h3 id="步骤-6客服ai-客服-bot-配置">步骤 6：客服（AI 客服 Bot 配置）</h3>
+<p>独立站做大了客服累死。AI 客服能省 70% 工作量。</p>
+<p><strong>Shopify 客服插件推荐</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>价格</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tidio</strong></td>
+<td>免费 + $19+</td>
+<td>含 AI 客服，新手推荐</td>
+</tr>
+<tr>
+<td><strong>Gorgias</strong></td>
+<td>$10+</td>
+<td>大店首选，邮件 + 聊天一体</td>
+</tr>
+<tr>
+<td><strong>Re:amaze</strong></td>
+<td>$29+</td>
+<td>多渠道整合</td>
+</tr>
+<tr>
+<td><strong>Intercom</strong></td>
+<td>$74+</td>
+<td>高端品牌</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>AI 客服训练提示词</strong>（用在 Tidio Lyro / 自定义 GPT 客服）：</p>
+<div class="prompt-wrap"><pre class="prompt-block">You are the customer service AI for [品牌名], a DTC brand selling [品类].
+
+Your responses must:
+1. Be warm and on-brand (never corporate or robotic)
+2. Solve the customer&#x27;s problem in 2-3 sentences
+3. Escalate to human agent if: refund &gt; $100, product damaged, shipping issue lasting &gt; 14 days, customer is angry
+
+Knowledge base (must reference these for answers):
+- Shipping: [运费政策]
+- Return: [退货政策]
+- Sizing: [尺寸指南]
+- Materials: [产品材质]
+- FAQ: [常见问题答案]
+
+Brand voice: [品牌语气]
+
+For unknown questions, say: &quot;Great question — let me get a human teammate on this. They&#x27;ll reply within [时间].&quot;
+
+Never:
+- Make promises you can&#x27;t keep
+- Discuss competitor products
+- Ask for credit card info</pre></div>
+<hr />
+<h2 id="四推荐工具组合完整工具栈">四、推荐工具组合（完整工具栈）</h2>
+<h3 id="建站层">建站层</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类别</th>
+<th>推荐</th>
+<th>价格</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>建站平台</strong></td>
+<td>Shopify Basic</td>
+<td>$29/月</td>
+</tr>
+<tr>
+<td><strong>域名</strong></td>
+<td>Porkbun / Namecheap</td>
+<td>$10-15/年</td>
+</tr>
+<tr>
+<td><strong>主题</strong></td>
+<td>Dawn（免费）或 Booster（$279）</td>
+<td>0-279</td>
+</tr>
+<tr>
+<td><strong>图标 / 字体</strong></td>
+<td>Google Fonts + Heroicons</td>
+<td>免费</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="营销层">营销层</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类别</th>
+<th>推荐</th>
+<th>价格</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>邮件营销</strong></td>
+<td>Klaviyo（免费 250 联系人）/ ConvertKit</td>
+<td>$0-30/月</td>
+</tr>
+<tr>
+<td><strong>弹窗优惠券</strong></td>
+<td>Privy / OptinMonster</td>
+<td>$0-19/月</td>
+</tr>
+<tr>
+<td><strong>评价收集</strong></td>
+<td>Loox / Stamped</td>
+<td>$9-20/月</td>
+</tr>
+<tr>
+<td><strong>会员积分</strong></td>
+<td>Smile.io</td>
+<td>$0-49/月</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="内容层">内容层</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类别</th>
+<th>推荐</th>
+<th>价格</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>AI 文案</strong></td>
+<td>Claude / ChatGPT / DeepSeek</td>
+<td>$0-20/月</td>
+</tr>
+<tr>
+<td><strong>AI 图片</strong></td>
+<td>Midjourney + 即梦</td>
+<td>$10+</td>
+</tr>
+<tr>
+<td><strong>视频剪辑</strong></td>
+<td>CapCut 国际版</td>
+<td>免费</td>
+</tr>
+<tr>
+<td><strong>博客 SEO</strong></td>
+<td>Surfer SEO（付费）或自己用 Claude</td>
+<td>$0-69/月</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="数据层">数据层</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类别</th>
+<th>推荐</th>
+<th>价格</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>分析</strong></td>
+<td>Google Analytics 4 + Shopify 自带</td>
+<td>免费</td>
+</tr>
+<tr>
+<td><strong>A/B 测试</strong></td>
+<td>Shopify Audiences / Google Optimize</td>
+<td>免费</td>
+</tr>
+<tr>
+<td><strong>像素管理</strong></td>
+<td>Meta Pixel + TikTok Pixel + Google Ads Pixel</td>
+<td>免费</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="五新手起步真实数据参考">五、新手起步真实数据参考</h2>
+<h3 id="启动成本最低配">启动成本（最低配）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>金额（USD）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shopify 月费</td>
+<td>$29 × 3 月 = $87</td>
+</tr>
+<tr>
+<td>域名</td>
+<td>$12/年</td>
+</tr>
+<tr>
+<td>主题（用免费的）</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>第一批样品</td>
+<td>$200-500</td>
+</tr>
+<tr>
+<td>第一批库存</td>
+<td>$500-2000</td>
+</tr>
+<tr>
+<td>产品图（自己 AI 出 + 拍）</td>
+<td>$50（修图工具）</td>
+</tr>
+<tr>
+<td>广告测试（首月）</td>
+<td>$300-500</td>
+</tr>
+<tr>
+<td>应用插件（前 3 个月免费版）</td>
+<td>$0</td>
+</tr>
+<tr>
+<td><strong>总计</strong></td>
+<td><strong>$1200-3200（约 8000-22000 RMB）</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="回收周期保守估计">回收周期（保守估计）</h3>
+<ul>
+<li><strong>第 1-2 个月</strong>：建站 + 测品，亏 $300-500</li>
+<li><strong>第 3-4 个月</strong>：找到 1-2 个能赚钱的产品，盈亏平衡</li>
+<li><strong>第 5-6 个月</strong>：开始稳定盈利，月利润 $1000-3000</li>
+<li><strong>第 7-12 个月</strong>：扩产品 + 扩广告，月利润 $3000-10000</li>
+</ul>
+<blockquote>
+⚠️ <strong>现实</strong>：90% 的独立站第一年不盈利或微亏。坚持过第一年的，第二年才是真正赚钱的开始。
+</blockquote>
+<h3 id="常见踩坑">常见踩坑</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>坑</th>
+<th>损失</th>
+<th>怎么避</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>选品没差异化（卖大众款）</td>
+<td>广告 ROI 极差</td>
+<td>选品阶段花 1 周做调研</td>
+</tr>
+<tr>
+<td>第一天就上 50 个 SKU</td>
+<td>库存压死</td>
+<td>起步 1-3 个 SKU，验证后扩</td>
+</tr>
+<tr>
+<td>没装 Pixel 就跑广告</td>
+<td>数据不能复用</td>
+<td>建站第 1 天就装 Meta + TikTok + Google Pixel</td>
+</tr>
+<tr>
+<td>退货政策不写</td>
+<td>信任度低、转化低</td>
+<td>必须有清晰的 30 天退货政策</td>
+</tr>
+<tr>
+<td>用 Shopify Payments 但账号被封</td>
+<td>资金冻结</td>
+<td>配 PayPal + Stripe 双备份</td>
+</tr>
+<tr>
+<td>物流超长</td>
+<td>差评满天飞</td>
+<td>用海外仓（贵但快）或写明 "ships from China, 7-15 days"</td>
+</tr>
+<tr>
+<td>跟 Amazon 抢卖一样的产品</td>
+<td>价格战必败</td>
+<td>独立站要做差异化（绑包、限定、品牌故事）</td>
+</tr>
+<tr>
+<td>客服半夜回不上</td>
+<td>时差损失订单</td>
+<td>AI 客服 + Loom 做常见问题视频</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="六boltnew-lovable-快速做落地页不用-shopify-也能跑">六、Bolt.new / Lovable 快速做落地页（不用 Shopify 也能跑）</h2>
+<p>如果你只是想做一个<strong>单品落地页</strong>测试转化（不开整店），可以用：</p>
+<h3 id="boltnew推荐新手">Bolt.new（推荐新手）</h3>
+<ul>
+<li>用自然语言描述网站，AI 直接给你出代码</li>
+<li>部署到 Vercel / Netlify 免费</li>
+<li>适合：单品落地页、邮件订阅页、测款页</li>
+</ul>
+<p><strong>提示词例子</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">Build a single-page landing page for a portable juicer cup.
+
+Sections:
+- Hero with product image + headline &quot;Make Fresh Juice Anywhere&quot; + buy button
+- 3 feature cards (USB-rechargeable, IPX7 waterproof, 12oz capacity)
+- Customer photos grid (5 placeholder)
+- Reviews carousel (3 fake reviews)
+- FAQ accordion
+- Buy box with quantity selector
+- Footer with shipping info
+
+Style: clean, modern, lots of white space, light orange accent color
+Stack: HTML + Tailwind CSS, no backend
+Add Stripe Payment Link placeholder</pre></div>
+<p>Bolt 一次性给你一个能部署的网页。<strong>速度比 Shopify 还快，但功能简陋</strong>——只能用来测一两个产品。</p>
+<h3 id="lovable">Lovable</h3>
+<ul>
+<li>类似 Bolt，AI 直接生成网站</li>
+<li>更适合：营销活动页、个人作品集、SaaS 落地页</li>
+</ul>
+<h3 id="配合-shopify-buy-button">配合 Shopify Buy Button</h3>
+<p>Bolt / Lovable 出来的落地页 + <a href="https://www.shopify.com/buy-button" target="_blank" rel="noopener noreferrer">Shopify Buy Button</a> = 不用整套 Shopify，也能收 Stripe / PayPal 钱。</p>
+<hr />
+<h2 id="七一句话本质">七、一句话本质</h2>
+<p><strong>独立站不是技术活，是市场活——AI 帮你解决 80% 技术问题，剩下 20% 是真功夫。</strong></p>
+<p>那 20% 真功夫是：</p>
+<ul>
+<li>你对产品的真正理解</li>
+<li>你对目标用户痛点的洞察</li>
+<li>你愿不愿意每天花 2-3 小时跟数据死磕</li>
+<li>你能不能扛过前 3-6 个月的"无人区"</li>
+</ul>
+<p>会用 AI 不能让你"躺赚"。会用 AI + 真功夫，才能让你<strong>比不会用 AI 的同行少踩 80% 的坑</strong>。</p>
+<hr />
+<h2 id="八踩坑提醒汇总">八、踩坑提醒（汇总）</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>坑</th>
+<th>怎么避</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>看完教程直接全身投入辞职做</td>
+<td>先副业做 3-6 个月，验证后再辞职</td>
+</tr>
+<tr>
+<td>看几个 Shopify 教程就觉得"我会了"</td>
+<td>实操 + 跟数据死磕才是真懂</td>
+</tr>
+<tr>
+<td>用 1688 同款 + 加价上架</td>
+<td>必须做差异化（包装、品牌、内容、组合）</td>
+</tr>
+<tr>
+<td>不做客户调研直接选品</td>
+<td>起码访谈 5-10 个目标用户</td>
+</tr>
+<tr>
+<td>加入"独立站交流群"幻想找捷径</td>
+<td>大部分群是卖课的，靠不住</td>
+</tr>
+<tr>
+<td>上来就追求"被动收入"</td>
+<td>独立站前 12 个月需要每天 3-5 小时投入</td>
+</tr>
+<tr>
+<td>看到爆品就跟</td>
+<td>你看到的时候已经晚了，要用工具找早期信号</td>
+</tr>
+<tr>
+<td>不交税不报关</td>
+<td>美国 sales tax / 欧盟 VAT / 中国出口退税都要做</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="九最后说一句">九、最后说一句</h2>
+<p>独立站这条路不容易，但比 Amazon 上当螺丝钉、TikTok 上卖号、闲鱼上小买卖天花板高得多。</p>
+<p>AI 把"启动门槛"从 5 万压到 1 万，把"建站时间"从 3 个月压到 3 天，把"内容生产成本"从 2 万压到 2000。<strong>剩下的，是你愿不愿意做这件事。</strong></p>
+<p>挑一个细分品类，今晚就注册一个 Shopify 试用账号（14 天免费），跟着这一篇走一遍。</p>
+<blockquote>
+<strong>下一步推荐</strong>：
+- 想配独立站做 TikTok 引流 → 看《TikTok 短视频本土化》
+- 想做独立站产品图 → 看《AI 做出海产品图》
+- 想给独立站接英文客服 → 看《AI 写英文文案》客服回复部分
+- 想用独立站经验接外包 → 看《AI 跨境接单》
+</blockquote>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 12-AI出海业务</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="AI多语言翻译-本地化不只是翻译.html" class="foot-link foot-prev" title="AI多语言翻译-本地化不只是翻译">← 上一篇</a>
+<a href="AI跨境接单-用AI差异化做高客单价.html" class="foot-link foot-next" title="AI跨境接单-用AI差异化做高客单价">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="AI做出海产品图-去中国元素的产品摄影.html"><span>上一篇</span><strong>AI 做出海产品图</strong></a><a class="next" href="AI写英文文案-不会英语也能做出海.html"><span>下一篇</span><strong>AI 写英文文案</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#一独立站-vs-amazon-亚马逊哪个适合新手">一、独立站 vs Amazon / 亚马逊：哪个适合新手</a><a class="toc-h2" href="#二shopify-是什么为什么大家都用">二、Shopify 是什么、为什么大家都用</a><a class="toc-h2" href="#三ai-帮你做独立站的全流程">三、AI 帮你做独立站的全流程</a><a class="toc-h3" href="#步骤-1选品用-ai-做市场分析">步骤 1：选品（用 AI 做市场分析）</a><a class="toc-h3" href="#步骤-2域名ai-推荐-检查可注册">步骤 2：域名（AI 推荐 + 检查可注册）</a><a class="toc-h3" href="#步骤-3建站shopify-ai-生成网站文案">步骤 3：建站（Shopify + AI 生成网站文案）</a><a class="toc-h3" href="#步骤-4产品图-详情页">步骤 4：产品图 / 详情页</a><a class="toc-h3" href="#步骤-5引流tiktok-pinterest-seo">步骤 5：引流（TikTok / Pinterest / SEO）</a><a class="toc-h3" href="#步骤-6客服ai-客服-bot-配置">步骤 6：客服（AI 客服 Bot 配置）</a><a class="toc-h2" href="#四推荐工具组合完整工具栈">四、推荐工具组合（完整工具栈）</a><a class="toc-h3" href="#建站层">建站层</a><a class="toc-h3" href="#营销层">营销层</a><a class="toc-h3" href="#内容层">内容层</a><a class="toc-h3" href="#数据层">数据层</a><a class="toc-h2" href="#五新手起步真实数据参考">五、新手起步真实数据参考</a><a class="toc-h3" href="#启动成本最低配">启动成本（最低配）</a><a class="toc-h3" href="#回收周期保守估计">回收周期（保守估计）</a><a class="toc-h3" href="#常见踩坑">常见踩坑</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">12 AI出海业务</a><a class="" href="AI做出海产品图-去中国元素的产品摄影.html">AI 做出海产品图</a><a class="current" href="AI做独立站-Shopify+AI快速搭出海站.html">AI 做独立站</a><a class="" href="AI写英文文案-不会英语也能做出海.html">AI 写英文文案</a><a class="" href="AI多语言翻译-本地化不只是翻译.html">AI 多语言翻译与本地化</a><a class="" href="AI跨境接单-用AI差异化做高客单价.html">AI 跨境接单</a><a class="" href="TikTok短视频本土化-海外人爱看的视频.html">TikTok 短视频本土化</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>

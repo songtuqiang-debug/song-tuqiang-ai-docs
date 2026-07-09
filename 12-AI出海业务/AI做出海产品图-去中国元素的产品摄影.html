@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="做更符合海外平台审美的产品摄影图。">
+  <title>AI 做出海产品图 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a href="../05-AI编程/index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a class="active" href="index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">12-AI出海业务</a><span>/</span><span>AI 做出海产品图</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">12 / AI出海业务</p>
+        <h1>AI 做出海产品图</h1>
+        <p class="lead">做更符合海外平台审美的产品摄影图。</p>
+      </div>
+      <div class="notice-card"><strong>使用提醒</strong><p>本页内容用于学习和实践参考。涉及平台规则、账号安全、版权、隐私、费用或商业结果的部分，请以官方说明和你的实际情况为准。</p></div>
+      <main class="content-wrap">
+
+
+
+<blockquote>
+📅 2026 年 5 月
+出海卖货第一道视觉关——产品图。海外平台对产品图的要求跟国内不一样，审美也不一样。直接用 1688 工厂图或国内电商风格的图丢上 Amazon、Shopify，转化率会被同行压死。这一篇讲怎么用 AI 出"看起来像本土卖家拍的"产品图，提示词怎么写、模特怎么选、场景怎么搭。
+</blockquote>
+<hr />
+<h2 id="一海外平台对产品图的要求-vs-国内">一、海外平台对产品图的要求 vs 国内</h2>
+<h3 id="amazon-的硬性规范必看">Amazon 的硬性规范（必看）</h3>
+<p>主图（Main Image）规则：</p>
+<ul>
+<li>✅ <strong>纯白底</strong>（RGB 255/255/255），不能有阴影、文字、水印、装饰</li>
+<li>✅ 产品占画面 <strong>85% 以上</strong></li>
+<li>✅ 至少 <strong>1000×1000 像素</strong>（推荐 2000×2000，能开放大镜）</li>
+<li>✅ JPEG/PNG 格式，不能是缩略图</li>
+<li>❌ 不能有"附赠"、"包邮"、"促销"等文字</li>
+<li>❌ 不能放模特或多产品组合（除非产品本身就是套装）</li>
+</ul>
+<p>副图（Other Images）允许：</p>
+<ul>
+<li>✅ 生活场景图、模特图、对比图、图解、尺寸图</li>
+<li>✅ 副图最多 6-9 张（取决于品类）</li>
+</ul>
+<blockquote>
+⚠️ <strong>不合规直接被屏蔽</strong>：Amazon 主图不达标，listing 会被 A9 算法降权甚至下架。AI 出图必须按这个规范来。
+</blockquote>
+<h3 id="shopify-独立站的图片需求">Shopify / 独立站的图片需求</h3>
+<p>不像 Amazon 那么严，但要有这几类：</p>
+<ul>
+<li><strong>首页 Hero 图</strong>：横幅大图，氛围感强</li>
+<li><strong>产品列表缩略图</strong>：白底 / 浅色底，统一风格</li>
+<li><strong>产品详情页图</strong>：6-10 张，至少包含：</li>
+<li>1 张主图（白底或浅色底）</li>
+<li>2-3 张生活场景图</li>
+<li>1-2 张模特图（如果适用）</li>
+<li>1 张细节特写</li>
+<li>1 张尺寸/规格图</li>
+<li><strong>广告图</strong>：Meta Ads / Google Ads 用，要符合各平台尺寸（1:1, 4:5, 9:16）</li>
+</ul>
+<h3 id="海外审美-vs-国内审美">海外审美 vs 国内审美</h3>
+<p><strong>国内电商图风格</strong>（典型特征）：</p>
+<ul>
+<li>高饱和、强对比、HDR 感</li>
+<li>大量装饰元素（花瓣、光斑、烟雾）</li>
+<li>模特高瘦白美、网红脸、全妆</li>
+<li>文字铺满（满 200 减 50、限时秒杀）</li>
+<li>棚拍感强，像广告而非生活</li>
+</ul>
+<p><strong>海外电商图风格</strong>（典型特征）：</p>
+<ul>
+<li>低饱和、自然光、写实感</li>
+<li>极简，几乎没有装饰</li>
+<li>模特真实多元（不同种族、年龄、体型）</li>
+<li>几乎不加文字（文字写在描述里）</li>
+<li>生活场景感强，像随手拍</li>
+</ul>
+<blockquote>
+💡 <strong>核心区别</strong>：国内电商图想让你"哇，好厉害"；海外电商图想让你"嗯，我家也能这样"。
+</blockquote>
+<hr />
+<h2 id="二ai-出图工具选哪个">二、AI 出图工具选哪个</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>海外审美匹配度</th>
+<th>提示词控制</th>
+<th>国内能用吗</th>
+<th>推荐场景</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Midjourney v7</strong></td>
+<td>⭐⭐⭐⭐⭐ 最强</td>
+<td>⭐⭐⭐⭐</td>
+<td>需要梯子 + Discord</td>
+<td>副图、生活场景图、广告创意图</td>
+</tr>
+<tr>
+<td><strong>DALL·E 3 (ChatGPT)</strong></td>
+<td>⭐⭐⭐⭐ 自然</td>
+<td>⭐⭐⭐⭐⭐ 听话</td>
+<td>需要梯子</td>
+<td>描述明确的产品场景</td>
+</tr>
+<tr>
+<td><strong>Stable Diffusion / FLUX</strong></td>
+<td>⭐⭐⭐⭐ 看 LoRA</td>
+<td>⭐⭐⭐⭐⭐ 完全可控</td>
+<td>国内可本地部署</td>
+<td>批量出图、风格统一</td>
+</tr>
+<tr>
+<td><strong>即梦</strong></td>
+<td>⭐⭐⭐ 默认偏中式</td>
+<td>⭐⭐⭐</td>
+<td>国内直接用</td>
+<td>加海外审美关键词后能用</td>
+</tr>
+<tr>
+<td><strong>可灵图像</strong></td>
+<td>⭐⭐⭐ 默认偏中式</td>
+<td>⭐⭐⭐</td>
+<td>国内直接用</td>
+<td>国内备选</td>
+</tr>
+<tr>
+<td><strong>豆包</strong></td>
+<td>⭐⭐⭐</td>
+<td>⭐⭐⭐</td>
+<td>国内直接用</td>
+<td>简单场景应急</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="推荐组合方案">推荐组合方案</h3>
+<ul>
+<li><strong>预算优先 / 没梯子</strong>：即梦或可灵 + 海外审美提示词技巧（本篇会教）</li>
+<li><strong>质量优先 / 有梯子</strong>：Midjourney 主出 + DALL·E 3 调整细节</li>
+<li><strong>批量需求</strong>：本地部署 FLUX + 自训练 LoRA（看 11-便捷部署模块）</li>
+</ul>
+<hr />
+<h2 id="三去中国元素的提示词技巧">三、"去中国元素"的提示词技巧</h2>
+<h3 id="核心原则明确指定非中国">核心原则：明确指定"非中国"</h3>
+<p>国产 AI 工具默认会出中式审美——不是它故意，是训练数据里中文素材占比高。<strong>你不指定，它就给你中式默认值</strong>。</p>
+<p><strong>让 AI 默认出"非中国"画面的关键词</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">American suburban home interior
+European-style apartment, Parisian aesthetic
+California beach lifestyle
+New York minimalist apartment
+Scandinavian / Nordic interior
+Japanese-style minimalism (如果产品定位日系)
+no Chinese text or signage
+no Asian features (慎用，看后面模特部分)
+photographed by [西方摄影师风格]</pre></div>
+<h3 id="反向避雷不要在提示词里出现的词">反向避雷：不要在提示词里出现的词</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>词</th>
+<th>为什么避免</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"Chinese style"</td>
+<td>会出明显中式装饰</td>
+</tr>
+<tr>
+<td>"oriental"</td>
+<td>出来的东西容易踩文化挪用红线</td>
+</tr>
+<tr>
+<td>"high-end luxury"</td>
+<td>容易出中式高端假感（金边、烫金、夸张）</td>
+</tr>
+<tr>
+<td>"porcelain skin"</td>
+<td>容易出网红整容脸</td>
+</tr>
+<tr>
+<td>"studio lighting"</td>
+<td>容易出 1688 棚拍感</td>
+</tr>
+<tr>
+<td>"professional photography"</td>
+<td>反而出来的更廉价（行话有偏见）</td>
+</tr>
+<tr>
+<td>数字 "8"、"6"、"9"（吉利数字）</td>
+<td>容易出中式风水元素</td>
+</tr>
+<tr>
+<td>"anime", "kawaii"</td>
+<td>除非定位亚文化，否则会跑偏</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="模特特征怎么指定">模特特征怎么指定</h3>
+<p><strong>核心：按目标市场调模特</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>目标市场</th>
+<th>模特描述提示词</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>美国主流</td>
+<td>"Caucasian model, in her late 20s, girl-next-door look, minimal makeup"</td>
+</tr>
+<tr>
+<td>美国多元</td>
+<td>"diverse American model, mixed ethnicity, natural beauty"</td>
+</tr>
+<tr>
+<td>美国非裔</td>
+<td>"African American model, natural hair, confident expression"</td>
+</tr>
+<tr>
+<td>拉美市场</td>
+<td>"Latina model, warm skin tone, dark wavy hair, late 20s"</td>
+</tr>
+<tr>
+<td>西欧</td>
+<td>"Northern European features, British/French look, soft natural makeup"</td>
+</tr>
+<tr>
+<td>北欧</td>
+<td>"Scandinavian model, light hair, freckles, minimalist style"</td>
+</tr>
+<tr>
+<td>中东</td>
+<td>"Middle Eastern model, modest dress style, elegant"</td>
+</tr>
+<tr>
+<td>印度市场</td>
+<td>"Indian model, traditional or modern style depending on context"</td>
+</tr>
+<tr>
+<td>东南亚</td>
+<td>"Filipina / Thai / Indonesian model"（具体到国家更准）</td>
+</tr>
+<tr>
+<td>日本</td>
+<td>"Japanese model, J-beauty aesthetic, soft features"</td>
+</tr>
+<tr>
+<td>韩国</td>
+<td>"Korean model, K-beauty natural look"</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+⚠️ <strong>注意</strong>：直接写 "Asian model" 可能会出韩漫脸或网红脸。要么具体到国家（Japanese / Korean / Filipina），要么避开亚洲面孔走美/欧风。
+</blockquote>
+<h3 id="场景怎么本土化">场景怎么本土化</h3>
+<p><strong>国内常见家居场景 → 海外对应场景对照表</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>国内常见</th>
+<th>海外对应</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>北欧风简约客厅</td>
+<td>"minimalist American apartment, IKEA-style furniture"</td>
+</tr>
+<tr>
+<td>中式禅意茶室</td>
+<td>(大部分海外市场不适用，跳过)</td>
+</tr>
+<tr>
+<td>北上广公寓</td>
+<td>"New York studio apartment" / "London flat"</td>
+</tr>
+<tr>
+<td>网红奶茶店</td>
+<td>"American specialty coffee shop, third-wave aesthetic"</td>
+</tr>
+<tr>
+<td>日式无印风</td>
+<td>"Muji-inspired minimalist, light wood, neutral tones"</td>
+</tr>
+<tr>
+<td>中国大学校园</td>
+<td>"American college dorm, posters on wall, fairy lights"</td>
+</tr>
+<tr>
+<td>中国办公室</td>
+<td>"Open-plan WeWork-style office, exposed brick, plants"</td>
+</tr>
+<tr>
+<td>中国厨房</td>
+<td>"American suburban kitchen, white cabinets, marble countertop, large window"</td>
+</tr>
+<tr>
+<td>中国卧室</td>
+<td>"American bedroom with hardwood floor, cozy bedding, plants"</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="四五个具体场景的完整提示词">四、五个具体场景的完整提示词</h2>
+<h3 id="场景-1amazon-主图白底-产品突出">场景 1：Amazon 主图（白底 + 产品突出）</h3>
+<p><strong>目标</strong>：合规、产品占满 85%、纯白底</p>
+<p><strong>Midjourney 提示词</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">Professional product photography of [产品描述，比如 a sleek black wireless gaming mouse with RGB lighting],
+isolated on pure white background (255, 255, 255),
+product fills 85% of frame, centered composition,
+soft even studio lighting, no shadows or only minimal contact shadow,
+sharp focus, ultra-high detail, photorealistic, 8k, commercial product photo,
+shot on Canon R5 with 100mm macro lens
+
+--ar 1:1 --style raw --v 7</pre></div>
+<p><strong>即梦/可灵提示词</strong>（中文）：</p>
+<div class="prompt-wrap"><pre class="prompt-block">专业产品摄影，[产品描述]，
+纯白色背景（255,255,255），产品占画面 85%，居中构图，
+柔和均匀的影棚灯光，无阴影或仅有极淡的接触阴影，
+清晰对焦，超高细节，写实风格，8k，商业产品图，
+佳能 R5 相机配 100mm 微距镜头拍摄
+
+避免：装饰元素、文字、水印、渐变背景</pre></div>
+<p><strong>踩坑提醒</strong>：</p>
+<ul>
+<li>AI 经常给加阴影和地面反光——要在提示词里明确禁止</li>
+<li>产品占比不够大，要在提示词里强调 "fills 85% of frame"</li>
+<li>出来后还是要在 Photoshop 或 Photopea 里手动抠净背景，确保是纯 255 白</li>
+</ul>
+<h3 id="场景-2shopify-详情页生活图">场景 2：Shopify 详情页生活图</h3>
+<p><strong>目标</strong>：产品在自然使用场景中，氛围感强，让人想买</p>
+<p><strong>示例：一个便携咖啡壶</strong></p>
+<p><strong>Midjourney 提示词</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">Lifestyle product photography of a portable stainless steel coffee press,
+sitting on a wooden picnic table at a sunny park in California,
+half-filled mug beside it, steam rising, blanket and book in soft focus background,
+golden hour lighting, warm tones, candid amateur photography style,
+shot on iPhone 15 Pro, slight motion blur in background,
+not too polished, natural and inviting
+
+--ar 4:5 --style raw --v 7</pre></div>
+<p><strong>关键技巧</strong>：</p>
+<ul>
+<li>"candid amateur photography style" + "shot on iPhone" 是出"真实生活感"的钥匙</li>
+<li>加配角元素（mug, blanket, book）增强场景丰富度</li>
+<li>时间段（golden hour, morning light）给画面定调</li>
+</ul>
+<h3 id="场景-3广告图吸睛-卖点突出">场景 3：广告图（吸睛 + 卖点突出）</h3>
+<p><strong>目标</strong>：Meta Ads / Google Ads 用，3 秒内抓住注意</p>
+<p><strong>示例：一个智能浇花器</strong></p>
+<p><strong>Midjourney 提示词</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">Vibrant lifestyle ad photography for a smart self-watering plant pot,
+modern American kitchen window sill, lush thriving green plant inside the pot,
+contrast shot: dead wilted plant on the left, vibrant healthy plant on the right,
+bright natural light, clean composition with negative space on the top for text overlay,
+optimistic and clean aesthetic,
+shot from slightly above, depth of field
+no text in image
+
+--ar 4:5 --style raw --v 7</pre></div>
+<p><strong>关键技巧</strong>：</p>
+<ul>
+<li>"negative space on the top for text overlay" 留出文字空间（后期加广告语）</li>
+<li>对比构图（before/after 在一张图里）转化率高</li>
+<li>"no text in image" 防止 AI 自己加乱码文字</li>
+</ul>
+<h3 id="场景-4模特上身图不同地区不同风格">场景 4：模特上身图（不同地区不同风格）</h3>
+<p><strong>目标</strong>：让目标市场的人觉得"这跟我像"</p>
+<p><strong>示例：一件薄款连帽卫衣，目标美国 18-30 岁女性</strong></p>
+<p><strong>Midjourney 提示词（美国版）</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">Lifestyle fashion photography of a young Caucasian woman in her early 20s wearing a soft cream-colored hoodie,
+walking on a sunny tree-lined street in Brooklyn New York, autumn leaves on the ground,
+casual confident pose, natural makeup, hair in a low ponytail,
+golden hour warm light, slight movement in hair and clothes,
+shot from chest up, candid street style, not too posed,
+shot on Sony A7IV with 85mm lens, slight grain
+
+--ar 4:5 --style raw --v 7</pre></div>
+<p><strong>改成拉美市场版</strong>：把 "young Caucasian woman" 改成 "young Latina woman with warm skin tone, in Mexico City street"</p>
+<p><strong>改成北欧版</strong>：把场景改成 "cobblestone street in Stockholm, soft overcast light"</p>
+<p><strong>踩坑提醒</strong>：</p>
+<ul>
+<li>不要直接写 "girl"——可能出未成年特征，要写 "woman in her 20s/30s"</li>
+<li>不要写 "model pose"——会出僵硬的模特姿势，写 "candid", "natural", "unposed"</li>
+<li>提示词里要有具体地点（Brooklyn / Mexico City / Stockholm），AI 会自动调整环境细节</li>
+</ul>
+<h3 id="场景-5节日营销图圣诞感恩节黑五">场景 5：节日营销图（圣诞、感恩节、黑五）</h3>
+<p>海外节日营销跟国内不一样，关键节日：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>节日</th>
+<th>时间</th>
+<th>特征</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Black Friday</strong></td>
+<td>11 月最后一个周五</td>
+<td>红黑色调、"50% OFF"、紧迫感</td>
+</tr>
+<tr>
+<td><strong>Cyber Monday</strong></td>
+<td>黑五后周一</td>
+<td>数字化感、电子产品强势</td>
+</tr>
+<tr>
+<td><strong>Christmas</strong></td>
+<td>12.25</td>
+<td>红绿白、雪花、礼物盒、家庭感</td>
+</tr>
+<tr>
+<td><strong>Thanksgiving</strong></td>
+<td>11 月第四个周四</td>
+<td>暖橙黄、火鸡、家庭餐桌</td>
+</tr>
+<tr>
+<td><strong>Halloween</strong></td>
+<td>10.31</td>
+<td>橙黑、南瓜、轻恐怖元素</td>
+</tr>
+<tr>
+<td><strong>Valentine's Day</strong></td>
+<td>2.14</td>
+<td>粉红、玫瑰、情侣感</td>
+</tr>
+<tr>
+<td><strong>Mother's Day</strong></td>
+<td>5 月第二个周日</td>
+<td>粉花、温馨、母女互动</td>
+</tr>
+<tr>
+<td><strong>Father's Day</strong></td>
+<td>6 月第三个周日</td>
+<td>蓝色、户外、男性元素</td>
+</tr>
+<tr>
+<td><strong>Lunar New Year</strong></td>
+<td>农历春节</td>
+<td>（仅亚裔市场，避免在主流市场用红包春联）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>示例：圣诞营销图</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Cozy Christmas lifestyle product photography of a wireless candle warmer lamp,
+sitting on a wooden side table next to a Christmas tree with warm yellow lights,
+red and gold ornaments, fireplace with stockings in soft focus background,
+warm cozy atmosphere, family home in Vermont vibe,
+soft warm lighting from candles and tree lights,
+shot from a low angle, depth of field, hygge aesthetic
+
+--ar 1:1 --style raw --v 7</pre></div>
+<hr />
+<h2 id="五不同市场的产品图风格速查">五、不同市场的产品图风格速查</h2>
+<h3 id="美国市场">美国市场</h3>
+<ul>
+<li><strong>审美关键词</strong>：clean minimalist, lifestyle real, suburban cozy</li>
+<li><strong>避雷</strong>：花哨装饰、过度修图、夸张文字</li>
+<li><strong>模特</strong>：多元化（白人/黑人/拉美/亚裔混合）</li>
+<li><strong>场景</strong>：suburban home, NYC apartment, coffee shop, gym</li>
+</ul>
+<h3 id="欧洲市场西欧">欧洲市场（西欧）</h3>
+<ul>
+<li><strong>审美关键词</strong>：refined, understated, timeless</li>
+<li><strong>避雷</strong>：美国式张扬、过度美感</li>
+<li><strong>模特</strong>：European features, soft natural</li>
+<li><strong>场景</strong>：Paris cafe, London flat, Amsterdam canal, German bakery</li>
+</ul>
+<h3 id="中东市场">中东市场</h3>
+<ul>
+<li><strong>审美关键词</strong>：elegant, modest, luxurious in a refined way</li>
+<li><strong>避雷</strong>：暴露穿着、酒类元素、猪肉相关</li>
+<li><strong>模特</strong>：modest dress, hijab if appropriate</li>
+<li><strong>场景</strong>：Dubai modern home, traditional patterns</li>
+</ul>
+<h3 id="东南亚市场">东南亚市场</h3>
+<ul>
+<li><strong>审美关键词</strong>：vibrant, family-friendly, value-focused</li>
+<li><strong>避雷</strong>：过度西式高冷</li>
+<li><strong>模特</strong>：local features (Filipina/Thai/Indonesian/Vietnamese)</li>
+<li><strong>场景</strong>：tropical home, street market, family gathering</li>
+</ul>
+<h3 id="日韩市场">日韩市场</h3>
+<ul>
+<li><strong>审美关键词</strong>：J-beauty/K-beauty natural, kawaii (限定品类), pastel</li>
+<li><strong>避雷</strong>：粗糙真实风（在日韩市场不吃香）</li>
+<li><strong>模特</strong>：东亚审美，但不要中式网红脸</li>
+<li><strong>场景</strong>：Tokyo apartment, Seoul cafe, traditional ryokan</li>
+</ul>
+<hr />
+<h2 id="六批量出图工作流">六、批量出图工作流</h2>
+<p>假设你今晚要给一个新品出 8 张图（1 主图 + 7 副图）：</p>
+<ol>
+<li><strong>第 1 步</strong>：写产品基础描述（5 分钟）</li>
+<li><strong>第 2 步</strong>：根据目标市场，从本篇 5 个场景挑出对应的提示词模板（5 分钟）</li>
+<li><strong>第 3 步</strong>：一次跑 4 个变体，每个场景挑 1 张最满意的（30 分钟）</li>
+<li><strong>第 4 步</strong>：把生成的图丢给 AI 检查（"找出最像 1688 工厂图风格的，列出原因"）</li>
+<li><strong>第 5 步</strong>：不满意的局部用 Photoshop 或 <a href="https://photopea.com" target="_blank" rel="noopener noreferrer">Photopea</a>（免费在线 PS）调整</li>
+<li><strong>第 6 步</strong>：白底主图用 <a href="https://remove.bg" target="_blank" rel="noopener noreferrer">removebg</a> 或 IOPaint 做最终抠图</li>
+<li><strong>第 7 步</strong>：尺寸统一（Amazon 2000×2000，Shopify 1500×2000）</li>
+</ol>
+<p>整个流程：<strong>1.5-2 小时出 8 张可用产品图</strong>。请摄影师拍 + 后期：3-5 天 + 2000-5000 元。</p>
+<hr />
+<h2 id="七midjourney-即梦怎么搭配用">七、Midjourney + 即梦怎么搭配用</h2>
+<p><strong>有梯子选 Midjourney</strong>：</p>
+<ul>
+<li>副图、生活场景图、广告创意图（Midjourney 的氛围感 AI 里最强）</li>
+</ul>
+<p><strong>没梯子用即梦</strong>：</p>
+<ul>
+<li>即梦最近版本对英文提示词的理解也不错</li>
+<li>中文写提示词加海外关键词的混合写法即梦反而更顺</li>
+<li>模特图用即梦要小心默认会出中式脸，必须明确指定地域</li>
+</ul>
+<p><strong>即梦的"避免中式审美"提示词模板</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">[产品描述]，[场景描述]，
+[模特描述：欧美/拉美/东南亚/中东 + 具体国家/地区]，
+[审美：写实生活感、低饱和、自然光、随手拍感觉]，
+[避免：中式装饰、网红滤镜、棚拍感、夸张文字]
+按 ARRI Alexa 摄影机风格出图</pre></div>
+<p>最后那句"按 XX 摄影机风格出图"是即梦专属技巧——能压住它默认的网红美颜倾向。</p>
+<hr />
+<h2 id="八踩坑提醒">八、踩坑提醒</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>坑</th>
+<th>怎么避</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI 出图带乱码英文（"OFETER", "SAEL"）</td>
+<td>提示词加 "no text", "no logo, no signage"；后期 PS 涂掉</td>
+</tr>
+<tr>
+<td>模特手指畸形（6 根手指）</td>
+<td>重新生成或局部重绘；用 Midjourney v7 / FLUX 好很多</td>
+</tr>
+<tr>
+<td>产品比例不对、跟实物对不上</td>
+<td>用真实产品图做 image prompt（垫图）+ 文字提示词改场景</td>
+</tr>
+<tr>
+<td>Amazon 主图带阴影被拒</td>
+<td>提示词强调 "no shadows, isolated on pure white"，后期还要再清一遍</td>
+</tr>
+<tr>
+<td>全部图风格不统一</td>
+<td>同一个产品所有图用同一组 base prompt，只改场景词</td>
+</tr>
+<tr>
+<td>模特看起来像 AI（玻璃感、对称感太强）</td>
+<td>加 "candid, slight imperfection, natural skin texture, shot on 35mm film"</td>
+</tr>
+<tr>
+<td>出图慢、消耗多</td>
+<td>先用低质量快速试出构图，确认后再用高质量重跑</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="九版权和合规提醒">九、版权和合规提醒</h2>
+<ul>
+<li>✅ AI 生成图基本可商用（Midjourney/DALL·E/即梦/可灵 主流商用版条款都允许）</li>
+<li>⚠️ 但不能让 AI 生成名人脸、品牌 LOGO、漫画形象（侵权）</li>
+<li>⚠️ Amazon 对 AI 图态度暧昧，不主动禁止但不鼓励，建议正式店铺主图至少配一张真实产品照</li>
+<li>⚠️ Etsy 明确要求标注 AI 生成产品（独立站没这要求）</li>
+</ul>
+<hr />
+<h2 id="十最后说一句">十、最后说一句</h2>
+<p>产品图是出海第一道视觉门面。AI 把"请摄影师"这一关替你解了——你不需要 5000 元请专业摄影师，也不需要买摄影棚。</p>
+<p>但 AI 出图的质量上限取决于你提示词的精准度。这一篇给的提示词模板，今晚就照着跑。出 50 张你就能找到自己产品的"最佳风格组合"。</p>
+<blockquote>
+<strong>下一步推荐</strong>：
+- 想做 TikTok 视频配套用图 → 看《TikTok 短视频本土化》
+- 想搭独立站把图用起来 → 看《AI 做独立站｜Shopify + AI 快速搭出海站》
+- 想出多语言版本图（中文/英文/西语等） → 看《AI 多语言翻译｜本地化不只是翻译》
+</blockquote>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 12-AI出海业务</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="AI写英文文案-不会英语也能做出海.html" class="foot-link foot-prev" title="AI写英文文案-不会英语也能做出海">← 上一篇</a>
+<a href="TikTok短视频本土化-海外人爱看的视频.html" class="foot-link foot-next" title="TikTok短视频本土化-海外人爱看的视频">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="index.html"><span>上一篇</span><strong>12 AI出海业务</strong></a><a class="next" href="AI做独立站-Shopify+AI快速搭出海站.html"><span>下一篇</span><strong>AI 做独立站</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#一海外平台对产品图的要求-vs-国内">一、海外平台对产品图的要求 vs 国内</a><a class="toc-h3" href="#amazon-的硬性规范必看">Amazon 的硬性规范（必看）</a><a class="toc-h3" href="#shopify-独立站的图片需求">Shopify / 独立站的图片需求</a><a class="toc-h3" href="#海外审美-vs-国内审美">海外审美 vs 国内审美</a><a class="toc-h2" href="#二ai-出图工具选哪个">二、AI 出图工具选哪个</a><a class="toc-h3" href="#推荐组合方案">推荐组合方案</a><a class="toc-h2" href="#三去中国元素的提示词技巧">三、&quot;去中国元素&quot;的提示词技巧</a><a class="toc-h3" href="#核心原则明确指定非中国">核心原则：明确指定&quot;非中国&quot;</a><a class="toc-h3" href="#反向避雷不要在提示词里出现的词">反向避雷：不要在提示词里出现的词</a><a class="toc-h3" href="#模特特征怎么指定">模特特征怎么指定</a><a class="toc-h3" href="#场景怎么本土化">场景怎么本土化</a><a class="toc-h2" href="#四五个具体场景的完整提示词">四、五个具体场景的完整提示词</a><a class="toc-h3" href="#场景-1amazon-主图白底-产品突出">场景 1：Amazon 主图（白底 + 产品突出）</a><a class="toc-h3" href="#场景-2shopify-详情页生活图">场景 2：Shopify 详情页生活图</a><a class="toc-h3" href="#场景-3广告图吸睛-卖点突出">场景 3：广告图（吸睛 + 卖点突出）</a><a class="toc-h3" href="#场景-4模特上身图不同地区不同风格">场景 4：模特上身图（不同地区不同风格）</a><a class="toc-h3" href="#场景-5节日营销图圣诞感恩节黑五">场景 5：节日营销图（圣诞、感恩节、黑五）</a><a class="toc-h2" href="#五不同市场的产品图风格速查">五、不同市场的产品图风格速查</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">12 AI出海业务</a><a class="current" href="AI做出海产品图-去中国元素的产品摄影.html">AI 做出海产品图</a><a class="" href="AI做独立站-Shopify+AI快速搭出海站.html">AI 做独立站</a><a class="" href="AI写英文文案-不会英语也能做出海.html">AI 写英文文案</a><a class="" href="AI多语言翻译-本地化不只是翻译.html">AI 多语言翻译与本地化</a><a class="" href="AI跨境接单-用AI差异化做高客单价.html">AI 跨境接单</a><a class="" href="TikTok短视频本土化-海外人爱看的视频.html">TikTok 短视频本土化</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>

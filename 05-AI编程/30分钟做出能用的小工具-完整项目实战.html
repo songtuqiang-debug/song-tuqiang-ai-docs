@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="用完整项目实战理解 AI 编程的真实流程。">
+  <title>30 分钟做出能用的小工具 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a class="active" href="index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">05-AI编程</a><span>/</span><span>30 分钟做出能用的小工具</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">05 / AI编程</p>
+        <h1>30 分钟做出能用的小工具</h1>
+        <p class="lead">用完整项目实战理解 AI 编程的真实流程。</p>
+      </div>
+      
+      <main class="content-wrap">
+
+
+
+<blockquote>
+不是又一个 Hello World。
+做完之后会有一个真实的网址，发给朋友，他能打开，能玩，能看到自己的成绩。
+做这个不需要懂代码、不需要装一堆开发软件、不需要学 JavaScript 语法。
+你只要会跟 AI 描述需求，会复制粘贴，会说"这里不太对，再调一下"。
+</blockquote>
+<h2 id="一为什么是这个项目">一、为什么是这个项目</h2>
+<p>我自己之前学 AI 编程一直卡在同一个地方：跟着教程跑了几个 demo，做出来的东西不能给别人看，也解决不了任何实际问题。看完只剩一句"哦原来 AI 能写代码"，然后再也没打开过那个工具。</p>
+<p>这次我们做一个真正能用的<strong>英文打字练习小游戏</strong>：输入英文单词练打字速度，实时显示 WPM（每分钟单词数）和正确率，有难度选择、计时、错误高亮、最高分记录，完整界面，手机和电脑都能开。最后会拿到一个公网链接，发给朋友直接玩。</p>
+<p>整个项目从打开浏览器到分享链接，我自己第一次做大概用了 45 分钟（中间在调手机端样式上耗了 10 分钟），第二次熟了 22 分钟。如果你完全顺，30 分钟左右；如果调试卡了几次，可能要 50 到 60 分钟。我朋友 W 是产品经理出身完全没写过代码，他第一次做花了一个多小时，因为他在"配色不好看"上反复让 AI 改了好几轮——这种事很常见，先别管美观，先把功能跑通。</p>
+<p>我选打字练习是因为它涉及输入、计时、状态管理、UI 反馈这四件事，刚好能展示 AI 编程的真实能力，又不会复杂到第一次做就失控。做完这个，做 TODO 清单、习惯打卡、单词卡片都是同一套思路。</p>
+<h2 id="二动手前先准备-3-样东西">二、动手前先准备 3 样东西</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>准备项</th>
+<th>怎么搞</th>
+<th>花多久</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>一个浏览器</strong>（Chrome / Edge / Arc 都行）</td>
+<td>你电脑里已经有</td>
+<td>0 分钟</td>
+</tr>
+<tr>
+<td><strong>Bolt.new 账号</strong></td>
+<td>打开 <a href="https://bolt.new" target="_blank" rel="noopener noreferrer">bolt.new</a>，用 Google 或 GitHub 登录</td>
+<td>1 分钟</td>
+</tr>
+<tr>
+<td><strong>一个邮箱</strong>（部署时用）</td>
+<td>Gmail / QQ / 163 任意一个</td>
+<td>0 分钟</td>
+</tr>
+</tbody>
+</table></div>
+<p>不用装 Node.js、不用装 VSCode、不用配环境变量——Bolt.new 把所有东西都搬到了浏览器里。我第一次用还专门去查了下要不要先装 node，结果发现完全不用，浏览器一开就能写。</p>
+<blockquote>
+⚠️ 国内访问 Bolt.new 需要梯子。没有梯子的同学：跳到本文后半段"无梯子方案"——用 <a href="https://lovable.dev" target="_blank" rel="noopener noreferrer">Lovable</a> 或国内的 <a href="https://mgx.dev" target="_blank" rel="noopener noreferrer">MGX</a> 替代，流程几乎一样。
+</blockquote>
+<h2 id="三第-1-步打开-boltnew把需求说清楚5-分钟">三、第 1 步：打开 Bolt.new，把需求说清楚（5 分钟）</h2>
+<h3 id="1打开-boltnew登录">1）打开 bolt.new，登录</h3>
+<p>直接在地址栏敲 <code>bolt.new</code> 进首页。点右上角 <strong>Sign in</strong>，用 Google 一键登录。登进去之后看到的就是一个白底的对话输入框，下面写着 "What do you want to build?"。</p>
+<p>这里就是你的"许愿池"——你说什么，它做什么。我第一次进来的时候盯着这个输入框愣了 30 秒，因为没想好"先描述哪部分"。建议你打开这一页之前，先把下面那段提示词复制好，进来直接粘贴回车。</p>
+<h3 id="2把需求贴进去">2）把需求贴进去</h3>
+<p>我第一次做的时候只输入了一句"做个英文打字练习游戏"，AI 给我做了一个特别简陋的版本：黑底白字，没颜色高亮，没成绩面板，连难度都没有。然后我花了 20 分钟一点点改回来。后来才发现，<strong>第一次描述就把功能、风格、约束说全</strong>，能省下后面 80% 的返工时间。</p>
+<p>直接复制这段提示词进输入框：</p>
+<div class="prompt-wrap"><pre class="prompt-block">我想做一个英文打字练习的网页小游戏。需求：
+
+【核心功能】
+1. 屏幕中间显示一段英文文字（先用 50 个常见单词组成的段落）
+2. 用户在输入框里跟着打字
+3. 打对的字符变绿色，打错的变红色，当前字符高亮显示
+4. 实时显示三个数据：用时（秒）、WPM（每分钟单词数）、正确率（%）
+5. 第一个字符敲下去时自动开始计时，全部打完自动结束并弹出成绩
+6. 成绩面板有&quot;再来一次&quot;按钮，并且把历史最高 WPM 记到 localStorage
+7. 顶部三个难度按钮：简单（短单词）、中等、困难（长单词、含标点）
+
+【界面要求】
+- 极简现代风格，深色背景 + 单色高亮（参考 monkeytype.com 但更简洁）
+- 字体用等宽字体（mono），文字大一点，阅读舒服
+- 手机也能用，宽度自适应
+- 不需要登录、不需要后端、纯前端 HTML+CSS+JS（或 React 单页都行，你看哪个简单）
+
+【交付】
+请直接生成完整可运行的代码，跑起来后告诉我怎么本地预览。</pre></div>
+<h3 id="3点提交等-ai-干活">3）点提交，等 AI 干活</h3>
+<p>按回车后 Bolt 会做几件事：左边窗口实时显示 AI 在写什么文件、改什么代码（看不懂没关系，跳过），右边窗口大约 30 到 90 秒后启动一个预览网页，底部对话框保留你和 AI 的所有对话历史。</p>
+<p>正常情况下右侧预览窗里会出现一个带文字段落和输入框的页面，三个难度按钮，标题"Typing Practice"或类似字样，能直接在输入框里敲字。我自己偶尔会出现"AI 卡好一会儿还在转圈"的情况，刷新页面重新跑一遍就好了。</p>
+<p>第一版基本能跑，但通常会有 1 到 3 处不满意——这是正常的，下一步专门修。</p>
+<h2 id="四第-2-步让-ai-改-bug-和细节10-20-分钟">四、第 2 步：让 AI 改 bug 和细节（10-20 分钟）</h2>
+<p>第一版生成完之后，先把它从头玩一遍。把每一个按钮点一次，把每一个功能跑一次，记下不对劲的地方再统一让 AI 改。我朋友 H 之前没这么做，看到第一版能跑就直接部署了，结果朋友打开发现手机上输入框被键盘挡住根本玩不了，他自己都没在手机上试过。我现在的习惯是先在电脑跑一遍、再用手机扫预览二维码跑一遍、最后才让 AI 改细节，这样能省下二次部署的麻烦。</p>
+<p>下面这些是我自己和身边几个人做时高频出现的问题。<strong>不需要懂代码，把对应的话粘到对话框就行</strong>——AI 会自己定位问题、改代码、刷新预览。</p>
+<h4 id="问题-1颜色高亮不对-当前字符没标出">问题 1：颜色高亮不对 / 当前字符没标出</h4>
+<p><strong>症状</strong>：打字时字符颜色没变化，或者变了但找不到下一个该打的位置。</p>
+<p><strong>调试话术</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">当前字符没有视觉提示，我看不出该打哪个字母了。请：
+1. 当前要输入的字符，加一个浅色背景或下划线作为光标
+2. 已打对的字符变成柔和的绿色（不要太鲜艳）
+3. 打错的字符变成红色加下划线，并且光标卡住不前进，必须打对才能继续
+4. 整段文字放大到 24px，行高 1.6</pre></div>
+<h4 id="问题-2计时器不准-不会自动停">问题 2：计时器不准 / 不会自动停</h4>
+<p><strong>症状</strong>：打完最后一个字符后页面没反应，或者计时一直跳不停。</p>
+<p><strong>调试话术</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">计时逻辑有问题，请修复：
+1. 第一次按下字符键时启动计时（不是页面加载就启动）
+2. 输入内容长度等于目标文字长度时，立即停止计时并弹出成绩面板
+3. 成绩面板显示：用时(秒)、WPM、正确率(%)、是否打破最高记录
+4. WPM 计算公式：(正确字符数 / 5) ÷ (用时秒 / 60)</pre></div>
+<h4 id="问题-3手机上-ui-错乱-输入框跳出键盘后被挡住">问题 3：手机上 UI 错乱 / 输入框跳出键盘后被挡住</h4>
+<p><strong>调试话术</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">手机上测试有两个问题：
+1. 文字段落在窄屏会撑出滚动条，请加 word-break 让单词内可换行
+2. 输入框聚焦时被键盘挡住，请用 sticky 或固定布局让输入框始终在可视区
+3. 难度按钮在窄屏挤成一团，请改成纵向堆叠或自动换行</pre></div>
+<h4 id="问题-4难度切换没生效-切换后计时没重置">问题 4：难度切换没生效 / 切换后计时没重置</h4>
+<p><strong>调试话术</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">点击难度按钮的行为不对：
+1. 切换难度后，应该重新加载该难度对应的文字、清空输入框、重置计时
+2. 三个难度按钮要有&quot;当前选中&quot;的视觉状态（比如选中的按钮加边框）
+3. 简单难度用 30 个高频短词（the/and/is 类），中等用普通段落，困难加大小写和逗号句号</pre></div>
+<h4 id="问题-5localstorage-最高分不工作">问题 5：localStorage 最高分不工作</h4>
+<p><strong>调试话术</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">最高分功能没生效。请：
+1. 完成一次后把 WPM 和达成日期存入 localStorage（按难度分别存）
+2. 顶部显示该难度的&quot;历史最佳：XX WPM&quot;
+3. 如果本次打破最高分，成绩面板加一个&quot;🎉 新纪录！&quot;提示</pre></div>
+<h3 id="通用调试技巧">通用调试技巧</h3>
+<p>我自己摸出来的几条经验，按重要程度排：</p>
+<p><strong>1. 一次只描述一个问题。</strong> AI 同时改 5 个地方时，往往会把已经对的地方改坏。我第一次做的时候一口气提了 4 个问题，AI 把高亮颜色改对了，但把计时逻辑改崩了，回滚之后我才学乖。改一处，看效果，再改下一处，慢就是快。</p>
+<p><strong>2. 描述"现象"而不是"原因"。</strong> 不要说"我觉得 useState 没绑对"——AI 比你懂代码。你只需要说"我点了按钮但页面没反应"。有人每次都自作聪明加一句"是不是 React 的 state 异步导致的"，结果 AI 顺着他的猜测改了半天没改对，最后他换成"点提交后页面什么都没变"，AI 一次就修好了。</p>
+<p><strong>3. 报错信息整段贴。</strong> 预览窗里如果出现红色错误（白屏、Error 字样），把整段错误信息粘进对话框，加一句"修一下这个错"。AI 会按报错精准定位。我第一次部署后线上白屏，本地却好好的，最后是我把控制台一堆红字粘给 AI，它一眼看出是 localStorage 没做空值判断。</p>
+<p><strong>4. 卡住超过 3 轮，让它"先回滚"。</strong> 如果你来回让它改某个地方，越改越乱，直接说：</p>
+<div class="prompt-wrap"><pre class="prompt-block">这个功能我们改了好几次都没对。请把这部分代码恢复到我们最初版本的状态，然后我们重新想思路。</pre></div>
+<p>Bolt 支持回滚到任何一次对话的状态（左侧文件历史里能看到）。我自己用过好几次回滚，每次都比硬刚省时间。</p>
+<h2 id="五第-3-步本地预览已经自动好了">五、第 3 步：本地预览（已经自动好了）</h2>
+<p>Bolt.new 帮你省了一大步——预览根本不用配。右侧窗口实时跑着你的项目，你在对话框里改代码，预览自动刷新。</p>
+<p>如果你想在自己电脑的浏览器里全屏看：</p>
+<ol>
+<li>右侧预览窗顶部找 <strong>🔗 Open in new tab</strong> 图标，点开</li>
+<li>浏览器新标签会用一个 <code>*.webcontainer.io</code> 临时网址打开你的网页</li>
+<li>这个链接<strong>只在 Bolt 会话期间有效</strong>，关了就没了——所以下一步要把它"永久部署"上去</li>
+</ol>
+<h2 id="六第-4-步一键部署上公网5-分钟">六、第 4 步：一键部署上公网（5 分钟）</h2>
+<h3 id="用-bolt-自带的-netlify-部署推荐最快">用 Bolt 自带的 Netlify 部署（推荐，最快）</h3>
+<ol>
+<li>在 Bolt 主界面右上角找 <strong>Deploy</strong> 按钮（部署图标）</li>
+<li>点开会出现选项：<strong>Deploy to Netlify</strong></li>
+<li>第一次会让你授权 Netlify 账号——如果没有，就用邮箱注册一个（30 秒）</li>
+<li>点 <strong>Deploy</strong>，等大约 1 到 2 分钟</li>
+<li>完成后会显示一个 <code>*.netlify.app</code> 的网址，比如 <code>https://typing-practice-abc123.netlify.app</code></li>
+</ol>
+<p>这个链接是永久公网的，你关电脑、关 Bolt、卸载浏览器，网址都还活着。我自己之前部署的那个版本现在还能打开，没花一分钱。Netlify 免费版每月 100GB 流量，一个小工具基本永远用不完。</p>
+<h3 id="或者用-vercel更稳定ui-更友好">或者用 Vercel（更稳定，UI 更友好）</h3>
+<p>如果 Netlify 出问题，备选方案：</p>
+<ol>
+<li>在 Bolt 里点左侧文件目录顶部的 <strong>Download</strong> 按钮，把整个项目下载成 zip</li>
+<li>解压后打开 <a href="https://vercel.com" target="_blank" rel="noopener noreferrer">vercel.com</a>，注册登录</li>
+<li>点 <strong>Add New → Project → Import</strong>，把整个解压后的文件夹拖进去</li>
+<li>Vercel 自动识别项目类型，点 <strong>Deploy</strong></li>
+<li>30 到 60 秒后给你一个 <code>*.vercel.app</code> 网址</li>
+</ol>
+<h3 id="想用自己的域名">想用自己的域名？</h3>
+<p>部署完之后，Netlify 和 Vercel 都支持绑定自定义域名（如 <code>mytyping.com</code>）。在阿里云、Namecheap 或 Cloudflare 买一个域名（一般 10 到 50 元一年），在部署平台后台加域名，按提示改 DNS 解析，等 5 到 30 分钟生效就行。</p>
+<p>第一次做不用着急绑域名。我第一次就用 Netlify 默认的 <code>typing-xxx.netlify.app</code> 发给朋友，3 个朋友里 2 个真的玩了 10 分钟以上，没人在乎那串后缀。等做到第二个第三个项目再考虑域名也来得及。</p>
+<h2 id="七第-5-步分享给朋友看这一步最爽">七、第 5 步：分享给朋友看（这一步最爽）</h2>
+<p>把那个 <code><em>.netlify.app</code> 或 <code></em>.vercel.app</code> 网址发到任何地方：</p>
+<ul>
+<li><strong>微信群</strong>：直接发链接，对方点开就能玩</li>
+<li><strong>小红书 / 即刻</strong>：截图你的成绩 + 附上链接，配文"花 30 分钟用 AI 做的小游戏，来挑战我的 80 WPM"</li>
+<li><strong>朋友圈</strong>：截两张对比图（界面 + 你的最高分）</li>
+<li><strong>简历 / 作品集</strong>：放进"个人项目"一栏——这就是一个用 AI 编程做出的真实上线项目</li>
+</ul>
+<p>我把链接发到一个小群里，几个人当场点开，有两个连着玩了好几轮还截图比 WPM。一个朋友问我"你什么时候学的前端"，我说我没学，是 AI 写的，我只负责骂它哪里不对——这一段对话本身比项目还有意思。还有一个朋友是真程序员，她点进来看了一眼源码截图，回我"你这布局其实有点乱"，但她也承认 30 分钟产出这个量级"在三年前是不可能的事"。</p>
+<p>重点不是这个游戏多牛，而是它真的存在。它有公网链接、能在任何设备打开、有 UI 有交互有数据持久化。这件事你做完了。</p>
+<h2 id="八再升级-5-个方向继续玩每个-10-分钟左右">八、再升级 5 个方向（继续玩，每个 10 分钟左右）</h2>
+<p>做完别停。下面每个升级都是再粘一段话给 AI，等 1 到 3 分钟就能上线：</p>
+<h3 id="升级-1加排行榜">升级 1：加排行榜</h3>
+<div class="prompt-wrap"><pre class="prompt-block">请加一个本地排行榜功能：
+- 每次完成后让用户输入昵称，存到 localStorage
+- 顶部加一个&quot;排行榜&quot;按钮，点开显示该难度下最高分前 10 名
+- 显示昵称、WPM、日期</pre></div>
+<h3 id="升级-2加语料库">升级 2：加语料库</h3>
+<div class="prompt-wrap"><pre class="prompt-block">现在文字段落太单一。请准备 5 段不同主题的内容（科技/电影/旅行/美食/历史），
+随机抽取一段作为本轮文字，每次刷新或&quot;再来一次&quot;换一段。</pre></div>
+<h3 id="升级-3加音效">升级 3：加音效</h3>
+<div class="prompt-wrap"><pre class="prompt-block">请在以下时机加音效：
+- 打对字符：清脆的&quot;嗒&quot;声
+- 打错字符：低沉的&quot;咚&quot;声
+- 完成一轮：胜利音效
+音效用免版权资源（freesound.org）或者 Web Audio API 合成都可以。
+左上角加静音切换按钮。</pre></div>
+<h3 id="升级-4加分享卡片">升级 4：加分享卡片</h3>
+<div class="prompt-wrap"><pre class="prompt-block">完成成绩面板加一个&quot;生成分享卡片&quot;按钮：
+点击后用 canvas 生成一张 1080×1080 的图，包含：
+- 大字显示 WPM 数字
+- 难度、用时、正确率
+- 网站 logo 和域名
+点&quot;下载&quot;保存到本地。这样用户能直接发朋友圈晒分。</pre></div>
+<h3 id="升级-5换中文模式">升级 5：换中文模式</h3>
+<div class="prompt-wrap"><pre class="prompt-block">加一个中文/英文切换按钮：
+- 中文模式：练习常见汉语短句（&quot;今天天气真好&quot;这种），用拼音输入也算对
+- 英文模式：保持原样
+- 切换后自动重置当前练习</pre></div>
+<h2 id="九用-cursor-做同样的事备选路线">九、用 Cursor 做同样的事（备选路线）</h2>
+<p>如果你已经装了 Cursor，或者想要"项目放在自己电脑里、能慢慢改"的感觉，流程是这样：</p>
+<ol>
+<li><strong>新建空文件夹</strong>：在桌面新建个文件夹叫 <code>typing-practice</code></li>
+<li><strong>Cursor 打开它</strong>：File → Open Folder，选这个文件夹</li>
+<li><strong>Ctrl/Cmd + L 打开聊天</strong>，把上面"第 1 步"的需求贴进去，加一句：</li>
+</ol>
+<div class="prompt-wrap"><pre class="prompt-block">   请用纯 HTML/CSS/JavaScript 单文件实现，不需要构建工具。
+   做完后告诉我怎么打开预览。</pre></div>
+<ol>
+<li>Cursor 会在文件夹里生成 <code>index.html</code>，<strong>双击它</strong>用浏览器打开就能看到效果</li>
+<li>后面所有调试话术（第 2 步那些）原样复制就能用，Cursor 同样支持</li>
+<li>部署：把 <code>index.html</code> 拖到 <a href="https://vercel.com/new" target="_blank" rel="noopener noreferrer">vercel.com/new</a> 即可</li>
+</ol>
+<p>Cursor 路线的好处是项目永远在你电脑里、Git 友好、改完直接 push GitHub；坏处是第一次跑起来比 Bolt 多 2 到 3 步，中间还要装一下软件本体。我自己的建议是第一个项目用 Bolt 把流程跑通，做到第三个项目以后再切 Cursor，那时候你已经知道自己想要什么。</p>
+<h2 id="十无梯子方案国内同学看这里">十、无梯子方案（国内同学看这里）</h2>
+<p>Bolt.new 国内访问不稳定，给你三条备选：</p>
+<p><strong>方案 A：Lovable（lovable.dev）</strong>——流程跟 Bolt 几乎一样：开浏览器、描述需求、生成、部署。国内连接稍微稳一点（仍可能需要梯子），同样支持一键部署。</p>
+<p><strong>方案 B：MGX（mgx.dev，国内可直连）</strong>——国产 AI 编程平台，定位类似 Bolt。中文界面、中文对话、不需要梯子，提示词照搬本文那一套就行。部署目前主要是给临时预览链接，永久公网部署可能要付费版。</p>
+<p><strong>方案 C：Trae（trae.ai，字节出品）</strong>——字节的 AI 编程 IDE，类似 Cursor，国内可直连，免费额度够做完这个项目。走的是"装软件"路线（不是浏览器内开发），适合想要完整开发环境的同学。</p>
+<p>目标是跑通完整流程拿到一个能分享的链接。三个工具任选一个，不要纠结。</p>
+<h2 id="十一做完这个项目你应该明白的-4-件事">十一、做完这个项目你应该明白的 4 件事</h2>
+<p><strong>1. AI 编程不是"AI 替你做"，是"AI 听你指挥做"。</strong> 你描述清楚 → 它实现 → 你测试 → 你提反馈 → 它改 → 循环。决定结果好坏的不是 AI，是你描述得清不清楚、测试得仔不仔细。</p>
+<p><strong>2. 30 分钟做一个能用的小工具，已经是 2026 年的现实。</strong> 我自己在 2024 年还觉得这事至少要懂点前端基础，现在第二次做用二十来分钟。本文每一步都是真的可复现的——你今晚就能做出来。</p>
+<p><strong>3. 第一次做完不要追求完美。</strong> 能跑、能分享、能让朋友打开，目标就达成了。后面 5 个升级方向，是过几天再做的事，不是必须一次做完。我自己做完打字游戏第一版后隔了几天才回来加排行榜。</p>
+<p><strong>4. 真正难的不是技术，是"想做什么"。</strong> 做完这个之后，AI 编程对你来说不再是技术问题，而是创意问题：你身边有什么烦人的事？同事在抱怨什么？有没有什么"如果有这么个网页就好了"的想法？那个想法就是你下一个项目。</p>
+<h2 id="十二推荐的下一个项目清单">十二、推荐的"下一个项目"清单</h2>
+<p>做完打字练习之后，按这个顺序练：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>难度</th>
+<th>涉及新东西</th>
+<th>预计时间</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>TODO 清单</strong>（带分类、勾选、删除）</td>
+<td>🟢 简单</td>
+<td>列表渲染、增删改</td>
+<td>30 分钟</td>
+</tr>
+<tr>
+<td><strong>习惯打卡器</strong>（每日勾选 + 月度热力图）</td>
+<td>🟡 中等</td>
+<td>日期处理、数据可视化</td>
+<td>60 分钟</td>
+</tr>
+<tr>
+<td><strong>猜数字小游戏</strong>（带难度、提示、最少猜次数榜）</td>
+<td>🟢 简单</td>
+<td>游戏循环、随机数</td>
+<td>30 分钟</td>
+</tr>
+<tr>
+<td><strong>单词卡片记忆</strong>（输入正反面、自动出题）</td>
+<td>🟡 中等</td>
+<td>数据导入、复习算法</td>
+<td>90 分钟</td>
+</tr>
+<tr>
+<td><strong>简单的报价计算器</strong>（按你副业场景）</td>
+<td>🟡 中等</td>
+<td>表单、计算、PDF 导出</td>
+<td>60 分钟</td>
+</tr>
+</tbody>
+</table></div>
+<p>全部都可以用本文的同一套流程做出来：开浏览器 → 描述需求 → AI 写 → 调试 → 部署 → 分享。</p>
+<h2 id="十三想看真实成品我做了几个挂在这里">十三、想看真实成品？我做了几个挂在这里</h2>
+<blockquote>
+📌 <strong>作者会陆续把自己用这套流程做的小项目挂在这里</strong>，让你知道这不是写写而已：
+
+- 🔗 <span class="text-placeholder">作者做的打字练习游戏 demo</span>（待补）
+- 🔗 <span class="text-placeholder">作者做的习惯打卡器 demo</span>（待补）
+- 🔗 <span class="text-placeholder">作者做的小游戏合集页</span>（待补）
+
+如果你按本文做完了自己的项目，欢迎把链接发给作者，我们汇总一份"读者作品墙"放进下一次更新里。
+</blockquote>
+<h2 id="十四卡住时去哪">十四、卡住时去哪</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>卡在哪</th>
+<th>去看</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>提示词不会写</td>
+<td>同模块 <code>编程代码提示词手册.md</code></td>
+</tr>
+<tr>
+<td>想换 IDE / 工具</td>
+<td>同模块 <code>在线AI编程工具速查-Bolt-V0-Lovable-Replit.md</code></td>
+</tr>
+<tr>
+<td>Cursor 用法</td>
+<td>同模块 <code>Cursor-AI编程与改代码-适合非科班上手.md</code></td>
+</tr>
+<tr>
+<td>没梯子</td>
+<td><code>11-便捷部署与本地工具/05-工具选型与中转方案/AI 工具速查表-有梯子没梯子都能用.md</code></td>
+</tr>
+<tr>
+<td>想看更多成品长什么样</td>
+<td>同模块 <code>成果展示-看看AI编程能做到什么.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+这一份是 AI 编程模块里"动手做"的核心。看完前几份理论你可能还在犹豫，做完这一个项目之后，你会自己冒出 5 个想做的东西。那时候你已经不需要本教程了，你需要的只是一个晚上和一杯咖啡。
+</blockquote>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 05-AI编程</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="在线AI编程工具速查-Bolt-V0-Lovable-Replit.html" class="foot-link foot-prev" title="在线AI编程工具速查-Bolt-V0-Lovable-Replit">← 上一篇</a>
+<a href="index.html" class="foot-link foot-next" title="成果展示-看看AI编程能做到什么">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="index.html"><span>上一篇</span><strong>05 AI编程</strong></a><a class="next" href="Cursor-AI编程与改代码-适合非科班上手.html"><span>下一篇</span><strong>Cursor AI 编程</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#一为什么是这个项目">一、为什么是这个项目</a><a class="toc-h2" href="#二动手前先准备-3-样东西">二、动手前先准备 3 样东西</a><a class="toc-h2" href="#三第-1-步打开-boltnew把需求说清楚5-分钟">三、第 1 步：打开 Bolt.new，把需求说清楚（5 分钟）</a><a class="toc-h3" href="#1打开-boltnew登录">1）打开 bolt.new，登录</a><a class="toc-h3" href="#2把需求贴进去">2）把需求贴进去</a><a class="toc-h3" href="#3点提交等-ai-干活">3）点提交，等 AI 干活</a><a class="toc-h2" href="#四第-2-步让-ai-改-bug-和细节10-20-分钟">四、第 2 步：让 AI 改 bug 和细节（10-20 分钟）</a><a class="toc-h3" href="#通用调试技巧">通用调试技巧</a><a class="toc-h2" href="#五第-3-步本地预览已经自动好了">五、第 3 步：本地预览（已经自动好了）</a><a class="toc-h2" href="#六第-4-步一键部署上公网5-分钟">六、第 4 步：一键部署上公网（5 分钟）</a><a class="toc-h3" href="#用-bolt-自带的-netlify-部署推荐最快">用 Bolt 自带的 Netlify 部署（推荐，最快）</a><a class="toc-h3" href="#或者用-vercel更稳定ui-更友好">或者用 Vercel（更稳定，UI 更友好）</a><a class="toc-h3" href="#想用自己的域名">想用自己的域名？</a><a class="toc-h2" href="#七第-5-步分享给朋友看这一步最爽">七、第 5 步：分享给朋友看（这一步最爽）</a><a class="toc-h2" href="#八再升级-5-个方向继续玩每个-10-分钟左右">八、再升级 5 个方向（继续玩，每个 10 分钟左右）</a><a class="toc-h3" href="#升级-1加排行榜">升级 1：加排行榜</a><a class="toc-h3" href="#升级-2加语料库">升级 2：加语料库</a><a class="toc-h3" href="#升级-3加音效">升级 3：加音效</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">05 AI编程</a><a class="current" href="30分钟做出能用的小工具-完整项目实战.html">30 分钟做出能用的小工具</a><a class="" href="Cursor-AI编程与改代码-适合非科班上手.html">Cursor AI 编程</a><a class="" href="在线AI编程工具速查-Bolt-V0-Lovable-Replit.html">在线 AI 编程工具速查</a><a class="" href="AI编程IDE免费方案-KIRO-Continue-Copilot.html">AI 编程 IDE 免费方案</a><a class="" href="Claude-Code-终端编程助手接入指南.html">Claude Code 接入指南</a><a class="" href="GitHubCopilot-代码补全与解释-适合持续开发.html">GitHub Copilot</a><a class="" href="编程代码提示词手册.html">编程代码提示词手册</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>

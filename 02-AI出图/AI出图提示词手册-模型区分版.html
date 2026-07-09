@@ -1,0 +1,1482 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="按模型差异写出更稳定的图片提示词。">
+  <title>AI 出图提示词手册 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a class="active" href="index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a href="../05-AI编程/index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">02-AI出图</a><span>/</span><span>AI 出图提示词手册</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">02 / AI出图</p>
+        <h1>AI 出图提示词手册</h1>
+        <p class="lead">按模型差异写出更稳定的图片提示词。</p>
+      </div>
+      <div class="notice-card"><strong>使用提醒</strong><p>本页内容用于学习和实践参考。涉及平台规则、账号安全、版权、隐私、费用或商业结果的部分，请以官方说明和你的实际情况为准。</p></div>
+      <main class="content-wrap">
+
+
+
+<blockquote>
+<strong>⚠️ 重要更新（2026年5月）：DALL-E 3 已于2026年5月12日正式关停。</strong> OpenAI的图像生成现在由 GPT Image 系列取代。Midjourney 已更新到 V8.1。如果你之前学的还是 V7 或 DALL-E 3 的写法，需要更新了。
+</blockquote>
+<hr />
+<h2 id="模型速查对比表2026年5月最新">模型速查对比表（2026年5月最新）</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>最新版本</th>
+<th>发布时间</th>
+<th>提示词风格</th>
+<th>中文支持</th>
+<th>文字渲染</th>
+<th>写实照片</th>
+<th>艺术风格</th>
+<th>上手难度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>GPT Image 2</strong></td>
+<td>gpt-image-2</td>
+<td>2026.4</td>
+<td>自然语言对话</td>
+<td>⚠️ 较弱</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>⭐⭐⭐⭐</td>
+<td>⭐⭐⭐</td>
+<td>最低</td>
+</tr>
+<tr>
+<td><strong>Midjourney V8.1</strong></td>
+<td>V8.1</td>
+<td>2026.4</td>
+<td>短语+参数</td>
+<td>⚠️ 一般</td>
+<td>⭐⭐⭐</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>中</td>
+</tr>
+<tr>
+<td><strong>FLUX.2</strong></td>
+<td>FLUX.2 Pro/Dev</td>
+<td>2025.11</td>
+<td>自然语言段落</td>
+<td>❌ 不佳</td>
+<td>⭐⭐⭐</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>⭐⭐⭐</td>
+<td>低</td>
+</tr>
+<tr>
+<td><strong>SD 3.5</strong></td>
+<td>SD 3.5</td>
+<td>2024.10</td>
+<td>加权标签+反向提示词</td>
+<td>❌ 有限</td>
+<td>⭐⭐</td>
+<td>⭐⭐⭐⭐</td>
+<td>⭐⭐⭐⭐</td>
+<td>高</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>一句话选模型：</strong></p>
+<ul>
+<li>图里要准确文字（标题/标语）→ GPT Image 2</li>
+<li>要最好看的艺术/风格化图 → Midjourney V8.1</li>
+<li>要最真实的写实照片 → FLUX.2 或 Midjourney V8.1</li>
+<li>要免费/本地跑/批量出 → SD 3.5（需显卡）</li>
+<li>要最省心、聊天就能出图 → GPT Image 2</li>
+</ul>
+<p><strong>⚠️ 中文提示词提醒：</strong> 所有图像生成模型英文效果都优于中文。GPT Image 2 的中文文字渲染仍有问题（中文、阿拉伯文等非拉丁文字明确列为已知问题）。建议：中文描述想法 → 让AI翻译成英文 → 用英文提示词出图。</p>
+<hr />
+<h2 id="一gpt-image-2openai">一、GPT Image 2（OpenAI）</h2>
+<blockquote>
+GPT Image 是 OpenAI 的原生图像生成系列，已完全取代 DALL-E 3。GPT Image 2 于2026年4月发布，引入了推理模型参与图像生成。基于自回归架构（不是扩散模型），支持对话式提示和迭代修改。
+</blockquote>
+<h3 id="版本历史">版本历史</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>版本</th>
+<th>发布时间</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GPT Image 1</td>
+<td>2025.3.25</td>
+<td>首版，取代DALL-E 3，首周1.3亿用户生成7亿+图</td>
+</tr>
+<tr>
+<td>GPT Image 1 Mini</td>
+<td>2025.10.6</td>
+<td>API成本降低80%</td>
+</tr>
+<tr>
+<td>GPT Image 1.5</td>
+<td>2025.12.16</td>
+<td>生成速度4倍提升，API成本降20%</td>
+</tr>
+<tr>
+<td><strong>GPT Image 2</strong></td>
+<td><strong>2026.4</strong></td>
+<td>推理模型参与生成，质量大幅提升</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="语法要点2026最新写法">语法要点（2026最新写法）</h3>
+<p><strong>核心变化：从"形容词堆砌"到"结构化描述"</strong></p>
+<p>GPT Image 2 的提示词哲学是：<strong>"Excitement does not render"（兴奋感不会渲染）</strong>——用视觉事实替代主观赞美词。</p>
+<ul>
+<li>❌ 旧写法："An epic, stunning, gorgeous portrait, masterpiece, insane detail"</li>
+<li>✅ 新写法："overcast daylight, brushed aluminum, 50mm feel, shallow depth of field"</li>
+</ul>
+<p><strong>推荐五槽模板：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">Scene: [场景、时间、背景、环境]
+Subject: [主体焦点]
+Important details: [材质、服装、纹理、光照、镜头感、构图、氛围]
+Use case: [编辑照片 / 产品图 / 海报 / UI / 信息图 / 概念图]
+Constraints: [不要水印 / 不要logo / 不要额外文字 / 保留面部 / 保留布局]</pre></div>
+<p><strong>其他要点：</strong></p>
+<ul>
+<li>支持<strong>对话式迭代</strong>——不满意可以说"Change: [要改什么] + Preserve: [保留什么]"</li>
+<li><strong>明确描述光线</strong>——默认出图可能偏暗</li>
+<li><strong>指定比例</strong>——默认1:1</li>
+<li><strong>新会话出新图</strong>——同一对话连续出图会互相干扰</li>
+<li>支持最多<strong>16张参考图</strong>，每张标注角色（Image 1: 基础场景, Image 2: 夹克参考...）</li>
+<li><strong>一次只做一步修改</strong>——不要一次提多个修改要求</li>
+<li>中文文字渲染仍有问题，重要文字建议用英文</li>
+</ul>
+<h3 id="模板-1产品电商图">模板 1：产品电商图</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请生成一张产品电商主图。
+
+产品：[产品名称和外观描述]
+摆放方式：[平放/竖立/45度角展示等]
+背景：[纯白背景/渐变背景/场景化背景]
+光线：明亮均匀的柔光，无明显阴影，产品细节清晰可见
+视角：正面微俯拍，能看到产品全貌
+风格：干净专业的电商产品摄影风格，高分辨率
+图片比例：1:1 正方形</pre></div>
+<h3 id="模板-2带文字的海报封面">模板 2：带文字的海报/封面</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">请生成一张[主题]的宣传海报。
+
+标题文字：&quot;[大标题，英文效果更好]&quot;
+副标题：&quot;[副标题]&quot;
+风格：[简约现代/科技感/手绘插画/复古等]
+配色：[主色调]为主，[辅助色]点缀
+布局：标题居中偏上，下方有[产品/人物/图形]元素
+尺寸比例：3:4 竖版
+
+注意：文字请用英文，中文文字渲染可能不准确。</pre></div>
+<h3 id="模板-3信息图数据可视化">模板 3：信息图/数据可视化</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">生成一张关于[主题]的信息图。
+
+包含以下数据点：
+1. [数据1]：[数值]
+2. [数据2]：[数值]
+3. [数据3]：[数值]
+
+使用[柱状图/饼图/时间线/对比图]展示
+标题：&quot;[英文标题]&quot;
+风格：简洁专业的商务信息图风格
+比例：3:4 竖版</pre></div>
+<h3 id="模板-4社交媒体配图">模板 4：社交媒体配图</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">生成一张适合[小红书/公众号/朋友圈]发布的配图。
+
+内容主题：[主题描述]
+画面元素：[具体要出现的物品、人物、场景]
+色调：[暖色调/冷色调/莫兰迪色/高饱和度等]
+风格：[扁平插画/3D立体/摄影风/水彩风等]
+比例：[小红书用3:4，公众号用16:9]
+不要出现：文字、水印、商标</pre></div>
+<h3 id="模板-5表情包批量制作">模板 5：表情包批量制作</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">生成一组6个表情包贴纸，使用同一个卡通角色。
+
+角色描述：[角色外观]
+6个表情分别是：开心、难过、生气、惊讶、思考、比心
+风格：可爱卡通，白色描边，透明背景
+每个表情独立，排成2行3列的网格</pre></div>
+<h3 id="gpt-image-2-常见踩坑">GPT Image 2 常见踩坑</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>原因</th>
+<th>解决方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图片太暗</td>
+<td>默认光线不足</td>
+<td>写"明亮的光线""well-lit"</td>
+</tr>
+<tr>
+<td>中文文字扭曲</td>
+<td>非拉丁文字是已知问题</td>
+<td>重要文字用英文</td>
+</tr>
+<tr>
+<td>连续出图质量下降</td>
+<td>会话上下文互相干扰</td>
+<td>新图开新会话</td>
+</tr>
+<tr>
+<td>构图太平</td>
+<td>没指定视角</td>
+<td>写明"俯拍/仰拍/侧面/特写"</td>
+</tr>
+<tr>
+<td>风格不统一</td>
+<td>每次默认风格不同</td>
+<td>用同一段风格描述，或上传参考图</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="二midjourney-v81">二、Midjourney V8.1</h2>
+<blockquote>
+Midjourney V8 于2026年3月发布，V8.1 于2026年4月更新。5倍更快生成速度、原生2K高清、改进文字渲染、更好的提示词遵循。
+</blockquote>
+<h3 id="版本历史">版本历史</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>版本</th>
+<th>发布时间</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V7</td>
+<td>2025.4</td>
+<td>引入 Omni Reference（--oref）</td>
+</tr>
+<tr>
+<td>Niji 7</td>
+<td>2026.1</td>
+<td>动漫专用版</td>
+</tr>
+<tr>
+<td>V8 Alpha</td>
+<td>2026.3.17</td>
+<td>5倍速、原生2K</td>
+</tr>
+<tr>
+<td><strong>V8.1</strong></td>
+<td><strong>2026.4.14</strong></td>
+<td>最新，美学升级</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="语法要点2026最新写法">语法要点（2026最新写法）</h3>
+<p><strong>V8.1 vs V7 核心变化：</strong></p>
+<ol>
+<li><strong><code>--stylize</code> 范围大变</strong></li>
+</ol>
+<ul>
+<li>V7：750-1000 为"艺术感"首选</li>
+<li>V8.1：<strong>100-400</strong>（最佳200-350），超过500会引入视觉噪点、过度饱和</li>
+</ul>
+<ol>
+<li><strong>从关键词列表 → 连贯描述</strong></li>
+</ol>
+<ul>
+<li>❌ V7风格：<code>mountain, fog, sunrise, epic, cinematic</code></li>
+<li>✅ V8.1风格：<code>A snow-capped mountain emerging from fog at sunrise, dramatic warm light on the peaks, wide-angle composition</code></li>
+</ul>
+<ol>
+<li><strong>必须显式指定光照</strong>——V7会自动添加"艺术打光"，V8.1不会</li>
+</ol>
+<ul>
+<li>❌ <code>dramatic portrait, studio lighting</code></li>
+<li>✅ <code>Portrait lit from a single softbox positioned 45 degrees to the left, creating a strong shadow across the right side of the face</code></li>
+</ul>
+<ol>
+<li><strong><code>--style raw</code> 更加重要</strong>——V8.1默认会自动美化（电影打光、磨皮、超饱和色），需要纪实风格时必须加</li>
+</ol>
+<ol>
+<li><strong>数字化 <code>--sref</code> 代码取代图片引用</strong>——V8.1推荐用数字代码（如 <code>--sref 3986738193</code>）替代图片引用，更可预测、可复现。配合 <code>--sw</code> (0-1000) 控制强度</li>
+</ol>
+<ol>
+<li><strong>引用真实摄影师名字</strong>比形容词有效得多：</li>
+</ol>
+<ul>
+<li><code>Annie Leibovitz portraiture</code> → 自动编码打光、构图、色调</li>
+<li><code>Roger Deakins cinematography</code> → 锁定电影色调</li>
+<li><code>Wes Anderson centred composition</code> → 具体构图规则</li>
+</ul>
+<p><strong>基本语法：</strong></p>
+<ul>
+<li>用<strong>逗号分隔的短语</strong>，不是完整句子</li>
+<li><strong>参数放最后</strong>：<code>描述文字 --参数 值</code></li>
+<li><code>--oref [图片URL]</code>：角色参考（V7引入，V8.1增强）</li>
+<li><code>--sref [图片URL或数字代码]</code>：风格参考</li>
+<li><code>--style raw</code>：减少自动美化</li>
+<li><code>::</code> 双冒号分隔概念</li>
+<li>用 <code>--no 元素</code> 排除不想要的东西</li>
+</ul>
+<p><strong>V8.1推荐模板：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">[8-15词具体主体], [场景和氛围], [摄影师名+视觉类型], shot on [胶片/相机], [光照描述] --style raw --stylize 250 --sref [代码] --sw 100 --v 8.1</pre></div>
+<h3 id="模板-6写实人像摄影">模板 6：写实人像摄影</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">portrait of [人物描述], [表情], [服装], [场景], [光线],
+shot on [相机型号], [镜头参数] --ar 3:4 --v 8.1 --style raw --stylize 250</pre></div>
+<p><strong>示例：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">portrait of a young Chinese woman, gentle smile, wearing a cream linen blouse,
+sitting by a window with soft morning light, shot on Canon EOS R5, 85mm f/1.4,
+shallow depth of field --ar 3:4 --v 8.1 --style raw --stylize 250</pre></div>
+<h3 id="模板-7产品商业摄影">模板 7：产品/商业摄影</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">[产品] product photography, [材质描述], [摆放方式], [背景],
+[光线设置], commercial advertising style, high detail
+--ar 1:1 --v 8.1 --style raw --stylize 200</pre></div>
+<h3 id="模板-8概念艺术插画">模板 8：概念艺术/插画</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">[场景描述], [氛围], [艺术风格], [色彩], dramatic lighting,
+highly detailed, trending on ArtStation --ar 16:9 --v 8.1 --stylize 400</pre></div>
+<h3 id="模板-9中国风古风">模板 9：中国风/古风</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">Chinese ink painting style, [画面内容], traditional brush strokes,
+muted earth tones, elegant and serene atmosphere
+--ar 3:4 --v 8.1 --stylize 350</pre></div>
+<h3 id="模板-10使用风格参考v81增强">模板 10：使用风格参考（V8.1增强）</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">[你的画面描述] --sref [参考图URL] --ar 16:9 --v 8.1 --s 100</pre></div>
+<h3 id="模板-11使用角色参考">模板 11：使用角色参考</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">[角色动作和场景描述] --oref [参考人物图片URL] --ar 3:4 --v 8.1</pre></div>
+<h3 id="midjourney-v81-常用参数速查">Midjourney V8.1 常用参数速查</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>参数</th>
+<th>说明</th>
+<th>常用值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--ar</code></td>
+<td>比例</td>
+<td>1:1, 3:4, 16:9, 9:16, 21:9</td>
+</tr>
+<tr>
+<td><code>--v</code></td>
+<td>版本</td>
+<td>8.1（最新）</td>
+</tr>
+<tr>
+<td><code>--stylize</code></td>
+<td>风格化程度</td>
+<td><strong>100-400（最佳200-350）</strong>，V8.1不要超过500</td>
+</tr>
+<tr>
+<td><code>--style raw</code></td>
+<td>减少自动美化</td>
+<td>不加值</td>
+</tr>
+<tr>
+<td><code>--sw</code></td>
+<td>风格参考强度</td>
+<td>0-1000</td>
+</tr>
+<tr>
+<td><code>--c</code></td>
+<td>多样性</td>
+<td>0-100</td>
+</tr>
+<tr>
+<td><code>--no</code></td>
+<td>排除元素</td>
+<td><code>--no text, watermark</code></td>
+</tr>
+<tr>
+<td><code>--tile</code></td>
+<td>无缝贴图</td>
+<td>不加值</td>
+</tr>
+<tr>
+<td><code>--oref</code></td>
+<td>角色参考</td>
+<td>图片URL</td>
+</tr>
+<tr>
+<td><code>--sref</code></td>
+<td>风格参考</td>
+<td>图片URL或数字代码</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="midjourney-常见踩坑">Midjourney 常见踩坑</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>解决方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图里出现乱七八糟的文字</td>
+<td><code>--no text, letters, words, watermark</code></td>
+</tr>
+<tr>
+<td>风格太"AI味"</td>
+<td><code>--style raw --stylize 200</code></td>
+</tr>
+<tr>
+<td>中文提示词效果不好</td>
+<td>关键描述用英文</td>
+</tr>
+<tr>
+<td>每张图风格不一致</td>
+<td>用 <code>--sref</code> 固定风格（推荐数字代码）</td>
+</tr>
+<tr>
+<td>出图过度饱和/失真</td>
+<td><code>--stylize</code> 降到200以下</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="三flux2black-forest-labs">三、FLUX.2（Black Forest Labs）</h2>
+<blockquote>
+FLUX.2 于2025年11月发布，由前 Stable Diffusion 团队创建。已快速取代 SD 成为开发者首选的开源图像模型。2025年9月已集成到 Adobe Photoshop beta。
+</blockquote>
+<h3 id="版本历史">版本历史</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>版本</th>
+<th>发布时间</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FLUX.1</td>
+<td>2024.8</td>
+<td>首版</td>
+</tr>
+<tr>
+<td>FLUX.1 Kontext</td>
+<td>2025.5</td>
+<td>上下文图像生成与编辑</td>
+</tr>
+<tr>
+<td><strong>FLUX.2</strong></td>
+<td><strong>2025.11</strong></td>
+<td>集成 Mistral-3 视觉语言理解</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="语法要点2026最新写法">语法要点（2026最新写法）</h3>
+<p><strong>FLUX.2 vs FLUX.1 核心变化：</strong></p>
+<ol>
+<li><strong>JSON结构化提示词（全新）</strong>——比纯自然语言更可预测：</li>
+</ol>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="json">{
+  &quot;scene&quot;: &quot;minimalist studio&quot;,
+  &quot;subjects&quot;: [{&quot;type&quot;: &quot;ceramic vase&quot;, &quot;description&quot;: &quot;matte white finish&quot;, &quot;position&quot;: &quot;foreground&quot;}],
+  &quot;lighting&quot;: &quot;soft diffused from left&quot;,
+  &quot;color_palette&quot;: [&quot;#FFFFFF&quot;, &quot;#E8E8E8&quot;],
+  &quot;camera&quot;: {&quot;lens&quot;: &quot;85mm&quot;, &quot;f-number&quot;: &quot;f/2.8&quot;}
+}</pre></div>
+<ol>
+<li><strong>HEX颜色精准控制</strong>——直接传入品牌色号：<code>"color_palette": ["#FF6B35", "#8FBC8F"]</code></li>
+<li><strong>多图参考</strong>——FLUX.1仅支持单张，FLUX.2支持最多4-10张参考图</li>
+<li><strong>文字渲染大幅改善</strong>——准确的文字排版，理解层级关系，支持曲面文字、透视校正</li>
+</ol>
+<p><strong>基本语法：</strong></p>
+<ul>
+<li>用<strong>自然语言段落</strong>或<strong>JSON结构化</strong>描述</li>
+<li><strong>不支持反向提示词</strong>——用了会报错！</li>
+<li><strong>主体放在最前面</strong>——FLUX 对开头 token 权重更高</li>
+<li><strong>甜区长度 40-50 个英文单词</strong></li>
+<li><strong>相机参数很有用</strong>——写"shot on Canon EOS R5, 85mm f/1.4"</li>
+<li>支持 HEX 颜色代码：<code>wall painted in color #2ECC71</code></li>
+<li><strong>必须用英文</strong>，中文效果很差</li>
+</ul>
+<h3 id="模板-12写实人像">模板 12：写实人像</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">Portrait of [人物描述], [表情], [服装], [场景],
+[光线描述], shot on [相机型号] with [镜头参数],
+[色调] tones, [情绪/氛围]</pre></div>
+<h3 id="模板-13产品摄影">模板 13：产品摄影</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">Professional product photography of [产品描述], [材质细节],
+[摆放方式], [背景描述], [光线设置], studio shot,
+sharp focus, commercial advertising style</pre></div>
+<h3 id="模板-14场景风景">模板 14：场景/风景</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">[场景类型] photograph of [具体场景描述], [时间/天气],
+[光线描述], [色彩氛围], shot on [相机], [镜头参数], [构图方式]</pre></div>
+<h3 id="flux2-常见踩坑">FLUX.2 常见踩坑</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>解决方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>写了反向提示词报错</td>
+<td>删掉 negative prompt，FLUX 不支持</td>
+</tr>
+<tr>
+<td>出图太"平"</td>
+<td>加相机参数和具体光线描述</td>
+</tr>
+<tr>
+<td>中文提示词无效</td>
+<td>必须用英文</td>
+</tr>
+<tr>
+<td>太多细节反而变差</td>
+<td>控制在 40-50 词</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="四stable-diffusion-35">四、Stable Diffusion 3.5</h2>
+<blockquote>
+SD 3.5 于2024年10月发布，架构从U-Net变为 Rectified Flow Transformer (MMDiT)。注意：Stability AI 核心团队已出走创建了 Black Forest Labs（即FLUX），SD市场份额正被FLUX快速侵蚀。目前FLUX.2是开源图像生成的首选方案，SD更多用于已有工作流的存量用户。
+</blockquote>
+<h3 id="语法要点">语法要点</h3>
+<ul>
+<li>用<strong>加权标签</strong>：<code>(关键词:权重值)</code></li>
+<li>权重 >1 加强，<1 减弱：<code>(masterpiece:1.2)</code></li>
+<li><strong>反向提示词非常重要</strong></li>
+<li><strong>必须用英文</strong></li>
+<li>不同 checkpoint 需要不同提示词风格</li>
+</ul>
+<h3 id="模板-15写实人像">模板 15：写实人像</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">正向提示词：
+(masterpiece:1.2), (best quality:1.1), (photorealistic:1.1), portrait of
+[人物描述], [表情], [服装], [场景], [光线], (sharp focus:1.1),
+detailed skin texture, 8K UHD
+
+反向提示词：
+(worst quality:0.8), (low quality:0.8), blurry, deformed, disfigured,
+bad anatomy, extra limbs, mutated hands, watermark, text, signature</pre></div>
+<h3 id="sd-35-常见踩坑">SD 3.5 常见踩坑</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>解决方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>手指变形</td>
+<td>反向提示词加 <code>bad anatomy, extra fingers</code></td>
+</tr>
+<tr>
+<td>风格不匹配底模</td>
+<td>检查 checkpoint 适合什么风格</td>
+</tr>
+<tr>
+<td>中文提示词无效</td>
+<td>必须用英文</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="五通用场景模板">五、通用场景模板</h2>
+<h3 id="模板-16logo-设计-推荐gpt-image-2">模板 16：Logo 设计 【推荐：GPT Image 2】</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">设计一个[品牌/公司]的Logo。
+
+品牌名称：&quot;[英文名称]&quot;
+行业：[行业类型]
+风格：[简约/科技/手绘/复古/极简等]
+颜色偏好：[颜色描述]
+元素：希望包含[图形元素]
+要求：矢量风格，适合白色和深色背景使用，简洁易识别。</pre></div>
+<h3 id="模板-17ppt-配图-推荐gpt-image-2">模板 17：PPT 配图 【推荐：GPT Image 2】</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">生成一张用于PPT的配图。
+
+PPT主题：[主题]
+这页内容：[这页在讲什么]
+画面风格：[扁平插画/3D立体/简约线条/商务风]
+比例：16:9 横版
+不要出现：文字、数字、图表</pre></div>
+<h3 id="模板-18无缝贴图花纹-推荐midjourney">模板 18：无缝贴图/花纹 【推荐：Midjourney】</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">[元素描述] seamless pattern, [风格], [配色] --tile --ar 1:1 --v 8.1 --style raw --stylize 250</pre></div>
+<hr />
+<h2 id="六新手选模型决策树">六、新手选模型决策树</h2>
+<div class="prompt-wrap"><pre class="prompt-block">你想出什么图？
+│
+├─ 图里需要有文字（标题/标语/标签）
+│  └─ → GPT Image 2（文字渲染最准，但中文仍有限）
+│
+├─ 要最好看的艺术/风格化图
+│  └─ → Midjourney V8.1（审美天花板，5倍速）
+│
+├─ 要最真实的写实照片
+│  ├─ 有Midjourney账号 → Midjourney V8.1 --style raw
+│  └─ 没有 → FLUX.2
+│
+├─ 要免费/本地跑/批量出
+│  └─ → SD 3.5（需显卡，市场份额正被FLUX侵蚀）
+│
+├─ 要最省心，对话式出图
+│  └─ → GPT Image 2（聊天就能出图，支持迭代修改）
+│
+└─ 不确定
+   └─ → 先用 GPT Image 2 试，不满意再换 Midjourney</pre></div>
+<hr />
+<h2 id="八实战场景完整提示词示例">八、实战场景完整提示词示例</h2>
+<blockquote>
+以下为10个高频场景的完整提示词，分别适配三个主流模型，可直接复制使用。每个场景标注了适用尺寸和目标平台。
+</blockquote>
+<h3 id="场景1小红书封面图34竖版吸引点击">场景1：小红书封面图（3:4竖版，吸引点击）</h3>
+<p><strong>GPT Image 2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">请生成一张小红书封面图，比例3:4竖版。主题是&quot;10个让你皮肤变好的好习惯&quot;。画面中央是一个精致的玻璃瓶护肤品质地特写，周围散落着玫瑰花瓣和水珠。背景是柔和的奶油粉色渐变。整体风格：清透、高级、有少女感。上方留白用于加标题文字，文字区域不要有复杂元素。画面明亮通透，色彩饱和度适中偏高，符合小红书主流审美。</pre></div>
+<p><strong>Midjourney V8.1 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A vertical 3:4 Xiaohongshu cover image, clean and aesthetic beauty product flat lay. A glass bottle of serum with golden liquid in the center, surrounded by pink rose petals and water droplets on a creamy pink marble surface. Soft diffused lighting from above, bright and airy atmosphere. Minimalist composition with negative space at the top for text overlay. Pastel color palette, high-end beauty editorial style. --ar 3:4 --v 8.1 --s 750 --q 2</pre></div>
+<p><strong>FLUX.2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A vertical 3:4 aesthetic beauty cover photo for social media. Close-up of an elegant glass skincare serum bottle with golden liquid, placed on a light pink marble surface. Surrounded by soft pink rose petals and tiny water droplets. Clean, bright, airy lighting. Soft pastel color scheme with cream and blush tones. Minimalist composition with open space at the top for text. The image should feel luxurious yet approachable, editorial beauty photography style. High resolution, sharp details.</pre></div>
+<h3 id="场景2公众号头图169横版专业感">场景2：公众号头图（16:9横版，专业感）</h3>
+<p><strong>GPT Image 2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">请生成一张微信公众号文章头图，16:9横版，主题是&quot;2026年AI工具深度测评&quot;。画面左侧是一个半透明的深蓝色全息面板，上面浮动着AI相关的图标和数据流。右侧留出约1/3的深色区域用于放置标题文字。整体色调：深蓝+科技紫+白色光点。风格偏向科技媒体封面，专业、有质感、不花哨。分辨率要高，细节清晰。</pre></div>
+<p><strong>Midjourney V8.1 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A 16:9 horizontal banner image for a tech article. Futuristic AI concept visualization with a translucent blue holographic panel on the left side displaying floating digital icons, neural network nodes, and flowing data streams. Dark navy blue background transitioning to deep purple on the right side with scattered white light particles. The right third of the image is intentionally darker and cleaner for text overlay. Sleek, professional tech magazine cover aesthetic, modern and sophisticated. --ar 16:9 --v 8.1 --s 600 --q 2</pre></div>
+<p><strong>FLUX.2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A 16:9 horizontal tech banner image for a WeChat article about AI tools. Left side features a semi-transparent holographic blue panel with floating AI icons, circuit patterns, and data visualization elements. The right side is intentionally clean and dark (deep navy to black gradient) for text placement. Color scheme: electric blue, tech purple, and white glowing accents. Professional tech media editorial style, high-end feel, sharp details, 4K quality. No text in the image.</pre></div>
+<h3 id="场景3电商产品主图11白底产品图">场景3：电商产品主图（1:1，白底产品图）</h3>
+<p><strong>GPT Image 2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">请生成一张电商产品主图，1:1正方形，纯白背景（#FFFFFF）。产品是一瓶深棕色的磨砂玻璃精华液瓶，瓶身有简约的金色标签。瓶盖是银色金属质感。瓶身微微倾斜约15度，瓶口处有一滴金色精华液正在滴落。产品阴影柔和自然，有轻微的反射光。画面干净、高级，符合天猫/京东主图规范。产品占画面约60%面积。</pre></div>
+<p><strong>Midjourney V8.1 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Commercial product photography of a premium dark brown frosted glass serum bottle with a minimalist gold label, silver metallic cap. The bottle is slightly tilted at 15 degrees, with a single drop of golden serum falling from the dropper. Pure white background (#FFFFFF), soft natural shadow beneath the bottle. Clean studio lighting with a subtle highlight on the bottle&#x27;s edge to show dimension. Product takes up 60% of the frame. E-commerce main image style, ultra clean, photorealistic. --ar 1:1 --v 8.1 --s 200 --q 2</pre></div>
+<p><strong>FLUX.2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">E-commerce product photo of a luxury dark brown frosted glass skincare serum bottle with a gold label and silver cap. Bottle slightly tilted, a golden droplet falling from the dropper tip. Pure white background, soft diffused studio lighting, gentle shadow. Product centered, occupying about 60% of the square frame. Clean, premium commercial product photography, no props, no distractions. High resolution, sharp product details, suitable for Tmall or JD.com main image.</pre></div>
+<h3 id="场景4朋友圈配图11生活感">场景4：朋友圈配图（1:1，生活感）</h3>
+<p><strong>GPT Image 2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">请生成一张适合发朋友圈的生活感照片，1:1正方形。画面是一杯冰美式咖啡放在木质咖啡桌上，旁边摊开一本英文原版书和一副墨镜。咖啡馆的落地窗透进温暖的午后阳光，在桌面上形成斑驳的光影。背景虚化，隐约能看到绿植。整体风格：自然、慵懒、有生活气息，像iPhone随手拍的感觉。色调温暖偏黄，略带胶片感。</pre></div>
+<p><strong>Midjourney V8.1 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A casual lifestyle photo of an iced americano coffee on a rustic wooden cafe table, next to an open English hardcover book and vintage sunglasses. Warm afternoon sunlight streaming through large windows, casting dappled shadows on the table surface. Blurred green plants in the background. Shot on iPhone, natural and candid feel, slightly warm golden tone with subtle film grain. Square 1:1 crop, relaxed weekend vibes, cozy cafe atmosphere. --ar 1:1 --v 8.1 --s 300 --style raw</pre></div>
+<p><strong>FLUX.2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A casual lifestyle photo in square 1:1 format. Iced americano coffee in a glass cup on a wooden table, with an open English book and stylish sunglasses beside it. Warm afternoon sunlight through cafe windows creating beautiful light and shadow patterns on the table. Soft bokeh background with green plants. Natural, candid iPhone photography style, warm golden tones, slight film grain aesthetic. Cozy, relaxed weekend mood. High quality but not overly polished - should feel authentic and spontaneous.</pre></div>
+<h3 id="场景5简历头像专业商务照风格">场景5：简历头像（专业商务照风格）</h3>
+<p><strong>GPT Image 2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">请生成一张专业商务简历头像，正方形1:1裁切。一位亚洲男性，约30岁，短发，面容清秀，穿深蓝色西装和白色衬衫，系浅灰色领带。表情自然微笑，目光直视镜头。背景是浅灰色纯色，光线柔和均匀，类似专业影棚拍摄效果。肩膀以上构图，头部居中偏上。风格专业、可信、有亲和力。画质清晰，适合简历和LinkedIn使用。</pre></div>
+<p><strong>Midjourney V8.1 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Professional corporate headshot portrait of an Asian man, approximately 30 years old, short neat hair, wearing a dark navy blue suit with white dress shirt and light grey tie. Natural confident smile, looking directly at the camera. Clean light grey studio background. Soft, even studio lighting with subtle fill light to minimize shadows. Shoulders-up framing, head centered slightly above midline. High-end corporate photography style, sharp focus on face, suitable for resume and LinkedIn. Square 1:1 crop. --ar 1:1 --v 8.1 --s 200 --q 2</pre></div>
+<p><strong>FLUX.2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Professional corporate headshot photo, square 1:1 format. An Asian man around 30 years old with short groomed hair, wearing a navy blue business suit, white shirt, and grey tie. Warm, natural smile, eyes looking directly at camera. Light grey seamless studio background. Professional studio lighting, soft and even, no harsh shadows. Frame from chest up, face centered. The image should look like a high-end professional portrait for resume, LinkedIn, or company website. Sharp focus, clean and polished appearance.</pre></div>
+<h3 id="场景6logo设计矢量风格">场景6：Logo设计（矢量风格）</h3>
+<p><strong>GPT Image 2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">请生成一个Logo设计，矢量扁平风格。品牌名称&quot;CloudNest&quot;，是一家云计算SaaS公司。Logo由一朵简约的云和一个鸟巢元素巧妙融合而成。使用渐变蓝色（从#4A90D9到#7B68EE）。纯白背景，无多余装饰。Logo要简洁、现代、易识别，缩小到32x32像素仍然能看清。提供正方形构图，图标居中。</pre></div>
+<p><strong>Midjourney V8.1 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Minimalist vector logo design for &quot;CloudNest&quot;, a cloud computing SaaS company. A clever fusion of a simple cloud shape and a bird nest icon, forming one unified mark. Gradient blue color scheme from #4A90D9 to #7B68EE. Clean white background, no text, icon only. Flat design style, geometric, modern, scalable. The logo should be recognizable even at 32x32 pixels. Centered in a square frame, no shadows, no textures. --ar 1:1 --v 8.1 --s 400 --q 2</pre></div>
+<p><strong>FLUX.2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A minimalist flat vector logo design, square format. The logo combines a stylized cloud with a bird nest into one cohesive icon mark. Gradient blue colors (#4A90D9 to #7B68EE). Pure white background. No text, icon only. Clean geometric shapes, modern tech startup aesthetic. The design should be simple enough to work at very small sizes (32x32px). Flat design, no gradients on the shapes themselves (color gradient only), no shadows, no 3D effects. Centered composition.</pre></div>
+<h3 id="场景7信息图数据可视化带图表">场景7：信息图/数据可视化（带图表）</h3>
+<p><strong>GPT Image 2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">请生成一张信息图，主题是&quot;2026年中国AI市场规模&quot;，竖版3:4比例。顶部标题区域，下方分为4个板块：①一个环形图显示市场份额（大模型40%、AIGC工具25%、AI硬件20%、其他15%）；②一个柱状图显示2022-2026年市场规模增长趋势；③3个关键数据高亮卡片；④底部数据来源标注。配色方案：深蓝背景+白色文字+亮色数据点（橙色、青色、绿色）。风格专业、简洁，类似麦肯锡报告图表风格。</pre></div>
+<p><strong>Midjourney V8.1 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A professional infographic poster, 3:4 vertical format, about &quot;China AI Market 2026&quot;. Dark navy blue background with white text and bright data visualization accents in orange, cyan, and green. Contains: a donut chart showing market share, a bar chart showing growth trend from 2022-2026, three highlighted statistics cards with large numbers, and a source citation at the bottom. McKinsey consulting report style, clean data visualization, modern corporate infographic design. Clear hierarchy, professional typography. --ar 3:4 --v 8.1 --s 500 --q 2</pre></div>
+<p><strong>FLUX.2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A professional data visualization infographic, 3:4 vertical poster format. Topic: China AI Market Overview 2026. Dark blue background (#1a1a2e) with white text and colorful data accents (orange #FF6B35, cyan #00D4AA, green #7ED321). Layout from top to bottom: title section, a circular donut chart (market segments), a vertical bar chart (market growth 2022-2026), three highlight statistic cards with big numbers, and source credits at bottom. Style: clean, modern, McKinsey/BCG consulting report aesthetic. Professional data visualization, clear typography hierarchy.</pre></div>
+<h3 id="场景8表情包贴纸可爱卡通">场景8：表情包/贴纸（可爱卡通）</h3>
+<p><strong>GPT Image 2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">请生成一套6个可爱的卡通表情包贴纸，排列在透明背景上（2行x3列）。主角是一只圆滚滚的白色小猫咪，有大大的眼睛和粉色腮红。6个表情分别是：开心大笑、委屈巴巴、比心、生气鼓脸、困困想睡、惊讶张嘴。每个表情独立成一个小贴纸，有白色描边轮廓。风格是简洁的Q版卡通，线条圆润，颜色粉嫩，类似Line贴纸风格。尺寸统一，间距均匀。</pre></div>
+<p><strong>Midjourney V8.1 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A set of 6 cute kawaii sticker sheets arranged in 2 rows x 3 columns on transparent background. The main character is a round chubby white kitten with big sparkly eyes and pink blush cheeks. Six expressions: laughing happily, pouting sadly, making a heart sign, angry with puffed cheeks, sleepy and yawning, surprised with open mouth. Each sticker has a white outline border. Chibi/Q-version cartoon style, soft rounded lines, pastel pink and white color palette. Line sticker aesthetic, clean and simple. --ar 3:2 --v 8.1 --s 600 --q 2</pre></div>
+<p><strong>FLUX.2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A sticker sheet with 6 cute cartoon emoji stickers, arranged 2x3 grid. Main character: a round chubby white cat with huge cute eyes and pink blush marks. Six poses/expressions: 1) big happy laugh 2) sad pouting 3) making heart gesture 4) angry with puffed cheeks 5) sleepy yawning 6) surprised wide mouth. Each sticker has white outline border. Kawaii chibi cartoon style, smooth rounded lines, pastel colors (pink, white, soft yellow). Simple clean background. Cute LINE messenger sticker aesthetic.</pre></div>
+<h3 id="场景9中国风海报古风元素">场景9：中国风海报（古风元素）</h3>
+<p><strong>GPT Image 2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">请生成一张中国风古风海报，竖版3:4比例。主题是&quot;中秋特别活动&quot;。画面中央是一轮巨大的满月，月前有一棵古松的剪影。前景是古典亭台的一角，挂着红色灯笼。天空是从深蓝到靛青的渐变，飘着几朵祥云。远处有连绵的山峦轮廓。整体色调：靛蓝+金色+朱红。风格参考国潮插画，有水墨质感但色彩丰富。画面要有足够的留白空间用于添加标题文字。</pre></div>
+<p><strong>Midjourney V8.1 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A Chinese traditional style poster, 3:4 vertical format, Mid-Autumn Festival theme. A large full moon dominates the upper portion, with silhouettes of ancient pine trees in front of it. Foreground shows a corner of a classical Chinese pavilion with red lanterns hanging. Sky gradient from deep blue to indigo with auspicious clouds floating. Distant mountain silhouettes along the horizon. Color palette: indigo blue, gold accents, vermillion red. Chinese national tide (国潮) illustration style with ink wash texture but rich colors. Elegant negative space for text placement. --ar 3:4 --v 8.1 --s 800 --q 2</pre></div>
+<p><strong>FLUX.2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A Chinese traditional aesthetic poster, 3:4 vertical format. Mid-Autumn Festival celebration theme. A large luminous full moon in the upper half, with ancient pine tree silhouettes in front. A classical Chinese pavilion corner in the foreground with glowing red lanterns. Sky transitions from deep blue to indigo with traditional Chinese auspicious cloud patterns. Faint mountain ranges on the horizon. Color palette: deep indigo, gold, vermillion red, moonlight white. Style: modern Chinese national trend (guochao) illustration with ink wash texture. Leave space for text overlay. Rich but harmonious colors, elegant composition.</pre></div>
+<h3 id="场景10科技感封面赛博朋克未来感">场景10：科技感封面（赛博朋克/未来感）</h3>
+<p><strong>GPT Image 2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">请生成一张科技感封面图，16:9横版，赛博朋克/未来主义风格。画面是一条霓虹灯光照耀的未来城市街道，两侧是高耸的建筑，外墙上投射着全息广告。地面湿漉漉的，反射着五颜六色的霓虹光。天空是深紫色，有飞行汽车的光轨。一个穿着黑色连帽衫的人物背影站在街道中央，面向远方的巨型发光建筑。色调：青色、品红色、紫色、橙色霓虹灯。画面要有电影感，像《银翼杀手2049》的截图。</pre></div>
+<p><strong>Midjourney V8.1 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A cinematic cyberpunk cityscape, 16:9 widescreen format. A futuristic neon-lit street with towering skyscrapers on both sides, holographic advertisements projected on building facades. Wet pavement reflecting colorful neon lights in cyan, magenta, purple, and orange. Deep purple sky with light trails from flying vehicles. A lone figure in a black hoodie standing in the middle of the street, back to camera, facing a massive glowing building in the distance. Blade Runner 2049 cinematic aesthetic, volumetric fog, lens flare, rain droplets. Ultra detailed, dramatic lighting, movie still quality. --ar 16:9 --v 8.1 --s 900 --q 2</pre></div>
+<p><strong>FLUX.2 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A cinematic cyberpunk sci-fi cover image, 16:9 widescreen. A futuristic city street at night with towering neon-lit buildings on both sides. Holographic billboards and signs in Chinese/English float above. The wet street surface reflects vibrant neon colors - cyan, magenta, purple, and warm orange. Dark purple sky above with streaks of light from flying vehicles. A solitary person in a dark hoodie stands in the center of the street, back facing camera, looking toward a massive luminous skyscraper in the distance. Volumetric fog, rain, lens flare effects. Cinematic Blade Runner aesthetic, ultra-detailed, dramatic moody lighting. High resolution, movie poster quality.</pre></div>
+<hr />
+<blockquote>
+💡 <strong>使用提示：</strong> 以上提示词均为完整可直接复制使用的版本。你可以根据实际需求修改其中的主题、颜色、尺寸等参数。建议先用一个模型出图，如果不满意再换另一个模型试试——不同模型对同一场景的表现各有优势。
+</blockquote>
+<hr />
+<h2 id="附常用英文关键词速查">附：常用英文关键词速查</h2>
+<h3 id="光线类">光线类</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>中文</th>
+<th>英文</th>
+<th>效果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>自然光</td>
+<td>natural light</td>
+<td>柔和自然</td>
+</tr>
+<tr>
+<td>黄金时段</td>
+<td>golden hour</td>
+<td>温暖金色调</td>
+</tr>
+<tr>
+<td>逆光</td>
+<td>backlight / rim light</td>
+<td>轮廓发光</td>
+</tr>
+<tr>
+<td>柔光</td>
+<td>soft light</td>
+<td>均匀无硬阴影</td>
+</tr>
+<tr>
+<td>硬光</td>
+<td>hard light</td>
+<td>强烈明暗对比</td>
+</tr>
+<tr>
+<td>霓虹灯光</td>
+<td>neon light</td>
+<td>赛博朋克感</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="视角类">视角类</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>中文</th>
+<th>英文</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>俯拍</td>
+<td>top-down / bird's eye view</td>
+</tr>
+<tr>
+<td>仰拍</td>
+<td>low angle / worm's eye view</td>
+</tr>
+<tr>
+<td>特写</td>
+<td>close-up / macro</td>
+</tr>
+<tr>
+<td>远景</td>
+<td>wide shot / establishing shot</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="风格类">风格类</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>中文</th>
+<th>英文</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>写实</td>
+<td>photorealistic / hyperrealistic</td>
+</tr>
+<tr>
+<td>扁平插画</td>
+<td>flat illustration</td>
+</tr>
+<tr>
+<td>3D渲染</td>
+<td>3D render / isometric</td>
+</tr>
+<tr>
+<td>赛博朋克</td>
+<td>cyberpunk</td>
+</tr>
+<tr>
+<td>极简主义</td>
+<td>minimalist</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<blockquote>
+<strong>最后提醒：</strong> 这个领域更新极快。GPT Image 从1代到2代只用了1年，Midjourney从V7到V8.1只用了1年。建议定期查看各模型的官方更新日志。
+</blockquote>
+<hr />
+<h1 id="附录按场景分类的提示词模板库">附录：按场景分类的提示词模板库</h1>
+<blockquote>
+以下模板来自多个开源社区的真实热门提示词，覆盖 Midjourney、Stable Diffusion、GPT-Image-2、Flux、Nano Banana 2 等主流模型。所有提示词均可直接复制使用，按需替换变量部分。
+</blockquote>
+<hr />
+<h2 id="a-通用提示词结构公式">A. 通用提示词结构公式</h2>
+<div class="prompt-wrap"><pre class="prompt-block">[主体描述] + [风格/艺术流派] + [构图/视角] + [光线] + [色彩/调色] + [画质参数] + [负面提示]</pre></div>
+<h3 id="质量提升词速查quality-boosters">质量提升词速查（Quality Boosters）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>photorealistic, hyper-realistic</td>
+<td>照片级真实</td>
+</tr>
+<tr>
+<td>8K, UHD, ultra-detailed</td>
+<td>高分辨率细节</td>
+</tr>
+<tr>
+<td>masterpiece, best quality</td>
+<td>主画作级</td>
+</tr>
+<tr>
+<td>trending on ArtStation</td>
+<td>热门风格</td>
+</tr>
+<tr>
+<td>cinematic lighting, volumetric lighting</td>
+<td>电影感/体积光</td>
+</tr>
+<tr>
+<td>sharp focus, depth of field</td>
+<td>锐焦、景深</td>
+</tr>
+<tr>
+<td>shot on Sony A7III / Hasselblad / Phase One</td>
+<td>相机型号质感</td>
+</tr>
+<tr>
+<td>35mm film, Kodak Portra 400</td>
+<td>胶片质感</td>
+</tr>
+<tr>
+<td>Unreal Engine 5, octane render</td>
+<td>3D渲染风格</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="负面提示词模板">负面提示词模板</h3>
+<p><strong>通用负面提示词：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">blurry, deformed, extra limbs, watermark, text, low quality,
+ugly, distorted, oversaturated, plastic skin, airbrushed,
+anime (when not wanted), CGI look, bad anatomy</pre></div>
+<p><strong>SD 专用负面提示词模板：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">(worst quality:2), (low quality:2), (normal quality:2),
+lowres, bad anatomy, bad hands, text, error, missing fingers,
+extra digit, fewer digits, cropped, jpeg artifacts, signature,
+watermark, username, blurry, deformed</pre></div>
+<hr />
+<h2 id="b-人物人像类提示词模板">B. 人物/人像类提示词模板</h2>
+<h3 id="b1-时尚模特-fashion">B.1 时尚模特 / Fashion</h3>
+<p><strong>Midjourney 超写实时尚人像</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">close-up of a stunning fashion model, ultra-realistic, portrait,
+shot on a Sony A7III, high quality --ar 35:64 --stylize 250</pre></div>
+<p><strong>哈苏时尚编辑片</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">fashion editorial photography, front shot, upper body, professional female model,
+shot with hasselblad x2d 100c, xcd 90mm f/2.5 lens, cinematic sepia color grading
+with golden hour warmth, dramatic black silhouette against burnt umber to honey amber
+gradient backdrop, avant-garde composition, professional main fresnel light at 60 degree
+angle with silk diffusion, rim light with cto gel, haze machine for ethereal atmosphere,
+ultra sharp details, raw format, hyper realistic, 16K --ar 9:16 --quality 2 --style raw --stylize 500 --v 6.1</pre></div>
+<p><strong>GPT-Image-2 韩风写真 3×3 九宫格</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">9:16 vertical, Korean idol portrait photoshoot, 3x3 grid (nine frames),
+same person in all images, consistent facial features and styling,
+soft black mist filter effect, lowered contrast, blooming highlights,
+subtle glow around light sources</pre></div>
+<p><strong>CCD 闪光灯抓拍风</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Mobile phone photo, old CCD camera aesthetic, harsh flash, grainy,
+dim messy indoor lighting, candid snapshot feeling, slight motion blur,
+young Korean female idol, soft innocent look</pre></div>
+<h3 id="b2-胶片感-film-photography">B.2 胶片感 / Film Photography</h3>
+<p><strong>35mm 日式清新胶片</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Analog 35mm film photography, soft airy Japanese-style aesthetic,
+gentle diffused natural window light, slight overexposure, pastel tones,
+low contrast, soft film grain, young East Asian woman, oversized white shirt,
+barefoot --ar 9:16</pre></div>
+<p><strong>便利店霓虹胶片</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">35mm film photography with harsh convenience store fluorescent lighting
+mixed with colorful neon signs from outside, authentic film grain,
+high contrast, slight color cast, cinematic street editorial style,
+intimate medium shot</pre></div>
+<h3 id="b3-电影感人像-cinematic">B.3 电影感人像 / Cinematic</h3>
+<p><strong>赛博朋克间谍（Midjourney V8）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Cinematic candid portrait of a glamorous spy in a sci-fi cyberpunk city at night,
+wet streets, reflections, foggy atmosphere, volumetric light rays,
+Hasselblad macro 8K, hyper-realistic skin with visible pores --v 8 --ar 9:16</pre></div>
+<p><strong>极简剪影（GPT-Image-2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Generate a cinematic minimal portrait of a solitary man standing in an intense
+orange to red gradient environment, strong silhouette lighting, deep shadow contrast,
+reflective glossy floor, symmetrical composition, minimal,
+Denis Villeneuve film inspiration --ar 16:9</pre></div>
+<p><strong>暗调黑白</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">a black and white photo of a woman with shadow, in the style of minimalist beauty,
+serene faces, sharp edges, high definition, contrast shading, realism
+--ar 3:5 --stylize 750 --v 6.0 --style raw</pre></div>
+<h3 id="b4-古风-文化人像">B.4 古风 / 文化人像</h3>
+<p><strong>丝路商人（Midjourney V8）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">7th century Central Asian Sogdian Silk Road merchant portrait in open steppe,
+weathered face, trimmed beard, layered robes, leather belt, soft boots,
+no armor or military costume, documentary-historical film still aesthetic --v 8</pre></div>
+<p><strong>中国风赛博朋克龙</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Kyoto Animation stylized anime mixed with traditional Chinese artworks,
+A dragon flying at modern cyberpunk fantasy world. Cinematic Lighting,
+ethereal light, intricate details, extremely detailed, rich colors,
+masterpiece, HDR, UHD, unreal engine, 8k, super detail</pre></div>
+<h3 id="b5-写实证件-日常">B.5 写实证件 / 日常</h3>
+<p><strong>极简头像（白背景）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">eye-level headshot, 30-year-old woman, white studio, neutral blue shirt,
+stoic expression, no makeup, natural skin --v 8</pre></div>
+<p><strong>镜中自拍</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A stunning 18-year-old woman with a youthful, pure face and realistic skin texture,
+sitting on a cozy, slightly messy bed in her bedroom. She is taking a mirror selfie
+with a smartphone. Golden hour natural light, 35mm lens, bokeh background --ar 3:4</pre></div>
+<p><strong>手机实拍感</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Create a completely RAW quality, unprocessed, unedited image with full iPhone camera
+quality. A subway station in USA, a momentary blur. The subway is in motion.
+In front of the subway, there is an elderly woman and man.</pre></div>
+<hr />
+<h2 id="c-风景自然类提示词模板">C. 风景/自然类提示词模板</h2>
+<h3 id="c1-山水-阿尔卑斯">C.1 山水 / 阿尔卑斯</h3>
+<p><strong>晨光瑞士阿尔卑斯（GPT-Image-2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A breathtaking ultra-photorealistic landscape of the Swiss Alps at sunrise,
+inspired by the Lauterbrunnen Valley. Towering snow-capped mountains rise dramatically,
+a lush green valley stretches below, a narrow crystal-clear river winds through,
+a small traditional Swiss wooden village with chalets sits on a hillside,
+a tall waterfall cascades down a sheer cliff face. Shot on full-frame DSLR,
+35mm lens, f/8, ISO 100, HDR, 8K resolution, extreme detail --ar 16:9</pre></div>
+<p><strong>魔幻时分高山湖（Midjourney V8）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">an ethereal mountain lake at golden hour, mirror-still water reflecting jagged
+snow-capped peaks, wildflower meadow in foreground with purple lupines, wispy clouds,
+photorealistic, National Geographic quality --v 8 --ar 16:9 --hd</pre></div>
+<h3 id="c2-奇幻-悬浮岛屿">C.2 奇幻 / 悬浮岛屿</h3>
+<p><strong>天空悬浮岛（Midjourney V8）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">floating islands in the sky connected by ancient stone bridges,
+waterfalls cascading into clouds below, lush vegetation and tiny villages,
+warm sunset light, Studio Ghibli meets photorealism --v 8 --ar 16:9 --s 600</pre></div>
+<p><strong>火山喷发（Midjourney V8）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">dramatic volcanic eruption at twilight, rivers of glowing lava flowing down
+the mountainside, massive ash plume illuminated from below,
+lightning in the volcanic cloud, raw power of nature --v 8 --ar 16:9 --s 300</pre></div>
+<h3 id="c3-田园-乡村">C.3 田园 / 乡村</h3>
+<p><strong>阳光乡间土路（Nano Banana 2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A winding, sun-baked dirt road stretching endlessly towards the horizon,
+marked by faint tire tracks and bordered by rustic wooden fences.
+Vast, lush green pastures speckled with vibrant wildflowers like poppies,
+cornflowers, and daisies swaying in a gentle breeze. Wide-angle landscape shot
+(24mm lens), deep depth of field (f/16), 4k resolution,
+National Geographic style photography --ar 16:9</pre></div>
+<p><strong>雾中山谷航拍（Nano Banana 2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Aerial view of mist-wrapped highland valley. Rolling emerald hills,
+dark winding river, steep mountain faces with peaks in low cloud.
+High camera elevation looking down. Deep greens, blue-grey water, silver-white sky.
+Overcast diffusion. Untamed, vast, sacred mood.</pre></div>
+<h3 id="c4-日式花园">C.4 日式花园</h3>
+<p><strong>日本花庭</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">long range view, Beautiful Japanese flower garden, elegant bridges, waterfalls,
+pink and white, by Akihito Yoshida, Ismail Inceoglu, Karol Bak, Airbrush,
+Dramatic, Panorama, Cool Color Palette, Megapixel, Lumen Reflections,
+insanely detailed and intricate, hypermaximalist, elegant, ornate,
+hyper realistic, super detailed, unreal engine</pre></div>
+<hr />
+<h2 id="d-产品商业类提示词模板">D. 产品/商业类提示词模板</h2>
+<h3 id="d1-奢侈品摄影">D.1 奢侈品摄影</h3>
+<p><strong>奢侈手表产品照（GPT-Image-2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A luxury watch displayed on a dark marble surface with a single droplet of water
+nearby, product photography, dramatic lighting</pre></div>
+<p><strong>护肤品牌包装设计（GPT-Image-2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A professional product packaging mockup for an organic skincare brand called &quot;LUMEA&quot;,
+displayed on a soft beige studio surface. The set includes glass bottles, cream jars,
+and cardboard boxes with minimalist typography and botanical illustrations.
+Natural shadows, soft diffused lighting, neutral tones, eco-luxury oriented,
+with subtle embossed textures visible on labels.</pre></div>
+<h3 id="d2-极简广告">D.2 极简广告</h3>
+<p><strong>Apple 风格极简广告（GPT-Image-2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A minimalist product advertisement with a fried chicken bucket placed on a clean
+white podium. Background: soft gradient (light cream to white), clean studio.
+Lighting: soft diffused, premium Apple-style. Typography (center): &quot;PURE CRUNCH&quot;
+Small text below: &quot;Nothing extra. Just perfection.&quot; Style: ultra clean, editorial minimal,
+high-end branding, 8K.</pre></div>
+<p><strong>莫兰迪色系香水瓶</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">极简风格香水瓶拍摄，水面倒影，柔光箱，影棚布光，莫兰迪色系，8K分辨率</pre></div>
+<h3 id="d3-品牌视觉系统">D.3 品牌视觉系统</h3>
+<p><strong>咖啡品牌 VI（GPT-Image-2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Coffee brand visual identity mockup for &#x27;GROUNDED&#x27;. Logo: minimal coffee-bean
+silhouette merged with the letter G in negative space. Brand palette: deep brown,
+cream, and gold accent. Scene: 45-degree overhead flat-lay photography of a dark
+walnut wood desk in soft morning light. Items arranged neatly: business cards,
+kraft paper takeaway coffee cup, retail coffee bag, menu card, linen apron,
+and brass branding stamp. Editorial advertising photography, high detail.</pre></div>
+<p><strong>精酿啤酒罐包装（GPT-Image-2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A photoreal product packaging mockup of three 330ml craft beer cans standing in a row
+on a wet concrete bar top, dramatic side-lit studio lighting --ar 16:9.
+Each slim aluminum can shares a brand block &quot;NORTHWAVE BREWING CO.&quot; across the top,
+with distinct illustrated labels: left can — turquoise wave artwork &quot;HAZY IPA · 6.2% ABV&quot;,
+center can — coral sunset &quot;PASSIONFRUIT SOUR · 4.8% ABV&quot;, right can — deep navy with
+lightning &quot;DOUBLE OATMEAL STOUT · 8.1% ABV&quot;. Real condensation, ultra-detailed.</pre></div>
+<h3 id="d4-电商产品">D.4 电商产品</h3>
+<p><strong>Kawaii 软糖（Midjourney）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">heart shaped pink gummy bears candy, jelly texture, translucent glossy surface,
+pastel pink, kawaii aesthetic, white background, 3/4 view, soft shadows,
+product shoot, 4k</pre></div>
+<p><strong>博物馆展陈无线耳机（GPT-Image-2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Create a museum archive photograph of two perfectly recognizable wireless earbuds
+carved from worn gray stone and placed on neutral conservation foam under soft
+overhead museum light. Accession card reads &quot;ACC. 2126.04 - EARLY 21C PERSONAL
+ACOUSTIC IMPLEMENT&quot;. Flat even lighting, neutral beige backdrop, shallow depth of field.</pre></div>
+<h3 id="d5-整理收纳-knolling">D.5 整理收纳 / Knolling</h3>
+<p><strong>相机装备 Knolling（GPT-Image-2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A knolling-style flat-lay arrangement of professional camera gear organized inside
+a photography field kit setup on a matte black surface. Items arranged in a precise
+grid: mirror-less camera body, interchangeable lenses, SD cards, portable SSD, lens
+cleaning kit, camera batteries, memory card case, compact tripod, camera strap.
+Everything aligned at perfect 90-degree angles with equal spacing. Soft overhead
+diffused lighting, no harsh shadows, clean functional production-ready aesthetic.</pre></div>
+<hr />
+<h2 id="e-插画艺术类提示词模板">E. 插画/艺术类提示词模板</h2>
+<h3 id="e1-儿童绘本">E.1 儿童绘本</h3>
+<p><strong>森林小助手（GPT-Image-2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Create a children&#x27;s book illustration introducing a main character. A young forest
+helper wearing a green hooded tunic, soft brown boots, and a small belt pouch.
+Kind expression, gentle eyes, warm but brave personality. Hand-painted watercolor look,
+earthy colors, soft outlines, whimsical but grounded. No text. No watermark.</pre></div>
+<p><strong>中国神话儿童插画（Midjourney V8）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">An illustration from a children&#x27;s book depicting three goats dressing up as gods
+from Chinese legends. Presented in the style of Eric Carle with a combination of
+watercolor and oil painting, full-body perspective, white background, bright colors,
+and clean lines.</pre></div>
+<h3 id="e2-复古海报">E.2 复古海报</h3>
+<p><strong>复古沙丁鱼罐头海报（Midjourney）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">whimsical wall art poster, flat-design illustration, a stack of vintage cobalt blue
+sardine tins, doodle hand-drawn white outlines of tiny people trying to lift one lid
+with ropes, cream beige paper background, bold fuchsia pink typography reading
+&quot;VINTAGE CATCH&quot;, emerald green hand-drawn border, playful retro aesthetics</pre></div>
+<p><strong>阿马尔菲海岸旅行海报（GPT-Image-2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Modern pencil illustration of Vintage travel poster of the Amalfi Coast, Italy,
+panoramic coastal cliff road scene, classic 1960s white car driving along a curved
+seaside road, deep blue Mediterranean sea with small sailboats, colorful pastel
+hillside village, warm summer sunlight, retro 1950s travel poster style,
+cinematic composition, screen print texture, graphic illustration.</pre></div>
+<h3 id="e3-赛博朋克-科幻">E.3 赛博朋克 / 科幻</h3>
+<p><strong>赛博武士剪影（Midjourney）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Cyberpunk warrior silhouette with neon katana, glowing tech armor details,
+electric blue and magenta accents, dramatic rim lighting, bold graphic illustration,
+isolated on black background, commercial t-shirt print design</pre></div>
+<p><strong>机甲少女（GPT-Image-2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A mecha girl mid-teens, pale skin smudged with soot and salt spray, sharp amber eyes
+with glowing HUD reticles, waist-length ash-white hair in high ponytail, matte gunmetal
+exoskeleton armor, oversized oil-stained hangar jacket, massive rail cannon on shoulder,
+standing on rusted edge of tilted steel platform over dark water, vast derelict sea-city
+at dusk, colossal megastructures rising from ocean, moody low-key lighting, cold teal
+ambient, warm amber sodium glow, volumetric god rays through sea mist, 35mm anamorphic
+lens, cinematic anime key visual, painterly digital illustration with crisp line art,
+desaturated oceanic palette, film grain, editorial poster aesthetic --ar 16:9</pre></div>
+<h3 id="e4-中国风信息图">E.4 中国风信息图</h3>
+<p><strong>博物馆式汉服拆解图</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">请根据【主题】自动生成一张&quot;博物馆图鉴式中文拆解信息图&quot;。
+要求整张图兼具真实写实主视觉、结构拆解、中文标注、材质说明、纹样寓意、
+色彩含义和核心特征总结。
+布局：顶部中文标题+副标题 → 左侧结构拆解 → 右上材质工艺区 →
+右侧纹样色彩区 → 底部穿戴顺序+核心特征总结
+风格：国家博物馆展板、历史服饰参考、文化遗产信息图</pre></div>
+<p><strong>皇帝排名概念海报</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">请围绕【主题】自动生成一张顶级概念海报/信息图式电影海报。
+【主题】: 中国历史上的皇帝排名
+风格：超写实3D商业CGI、电影灯光、奢华视觉语言、未来概念设计
+构图：中心对称、清晰视觉层级、干净负空间
+画质：超高细节、体积光、逼真材质、反射、阴影、雾气、景深
+排版：90%视觉+10%文字，中文优先</pre></div>
+<h3 id="e5-科普百科图">E.5 科普百科图</h3>
+<p><strong>科普百科卡片模板</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">请根据【主题】生成一张高质量竖版&quot;科普百科图&quot;。
+兼具&quot;图鉴感、百科感、信息结构感、收藏感&quot;的模块化科普信息图。
+内容：主视觉 + 细节放大图 + 模块化信息区 + 清晰标题层级 + 标签 +
+视觉评分/摘要
+风格：浅色干净背景、柔和色彩、淡阴影、小图标、圆角信息框、整洁排版</pre></div>
+<hr />
+<h2 id="f-信息图排版类提示词模板">F. 信息图/排版类提示词模板</h2>
+<p><strong>太阳系科普海报（GPT-Image-2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Editorial-style infographic poster titled &#x27;SOLAR SYSTEM GUIDE&#x27;. Vertical magazine
+layout, retro science textbook aesthetic. Side-view illustration of the solar system
+showing all eight planets along an orbital arc. Each planet has a small ID card
+showing name, diameter, distance from sun, rotation period, surface temperature,
+known moons count, and one short humanized caption. Dense but legible serif typography
+on a dark navy background with metallic gold and cream accents. Print-magazine quality.</pre></div>
+<p><strong>大熊猫信息图（GPT-Image-2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Create an infographic about giant pandas. Choose a visual style that fits the subject.</pre></div>
+<p><strong>雨水循环信息图（GPT-Image-2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A flat-design info-graphic poster explaining the rain cycle. Clean iconographic
+illustrations show evaporation, condensation, cloud formation, and rainfall,
+with curved arrows connecting each stage. Soft blue and teal colour scheme with
+white icons and text. Modern sans-serif typography, balanced layout with plenty
+of white space. Educational yet visually appealing.</pre></div>
+<p><strong>复古雕刻鹿头字典版画（Midjourney V8）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">vintage dictionary art print, engraving-style illustration of a stag&#x27;s head
+with large antlers, set against a background of old book page text, sepia-toned
+monochromatic sketch, whimsical and regal mood, detailed linework, centered
+composition, aged paper texture, antique aesthetic, textured engraving style</pre></div>
+<hr />
+<h2 id="g-uiux-与游戏截图模板">G. UI/UX 与游戏截图模板</h2>
+<p><strong>游戏截图风格（GPT-Image-2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">GTA 6 in-game footage, very detailed, very realistic. Close-up shot taken from
+a stationary 4K monitor. Slight blurriness as if taken handheld.</pre></div>
+<p><strong>神话战斗场景（GPT-Image-2）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Black Myth: Wukong battle scene, Wukong vs Erlang Shen, epic Chinese mythology
+combat, cinematic lighting, particle effects, ultra-detailed</pre></div>
+<hr />
+<h2 id="h-stable-diffusion-专用场景模板">H. Stable Diffusion 专用场景模板</h2>
+<h3 id="sd-高频使用结构">SD 高频使用结构</h3>
+<div class="prompt-wrap"><pre class="prompt-block">(quality booster), (subject), (style), (artist references), (technical params)</pre></div>
+<p><strong>战士公主（SD 1.5）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">strong warrior princess | centered | key visual | intricate | highly detailed |
+breathtaking beauty | precise lineart | vibrant | comprehensive cinematic |
+Carne Griffiths | Conrad Roset</pre></div>
+<p><strong>19世纪矿工肖像（SD 1.5）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">a portrait of an old coal miner in 19th century, beautiful painting with
+highly detailed face by greg rutkowski and magali villanueve</pre></div>
+<p><strong>日式杂货铺（SD 1.5）</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">store full of curious collectibles :: incredible, anime, Digital 2D,
+animated by Kyoto Animation, Studio Ghibli, Miyazaki, AKIRA art style,
+beautiful, gorgeous, dramatic lighting, rule of thirds, perfect composition,
+trending on ArtStation, 4k --ar 1:2 --quality 2</pre></div>
+<h3 id="sd-常用艺术家风格参考">SD 常用艺术家风格参考</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>艺术家</th>
+<th>风格效果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Greg Rutkowski</td>
+<td>奇幻油画、史诗场景</td>
+</tr>
+<tr>
+<td>Artgerm</td>
+<td>二次元美型人物</td>
+</tr>
+<tr>
+<td>Charlie Bowater</td>
+<td>暗调人物肖像</td>
+</tr>
+<tr>
+<td>Makoto Shinkai</td>
+<td>新海诚动画风</td>
+</tr>
+<tr>
+<td>Studio Ghibli / Miyazaki</td>
+<td>吉卜力动画风</td>
+</tr>
+<tr>
+<td>Conrad Roset</td>
+<td>水彩人物插画</td>
+</tr>
+<tr>
+<td>John Singer Sargent</td>
+<td>古典写实油画</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="i-快速填空模板">I. 快速填空模板</h2>
+<h3 id="模板-a通用人像">模板 A：通用人像</h3>
+<div class="prompt-wrap"><pre class="prompt-block">[年龄] [性别] [民族], [发型/发色], [服装描述], [表情/动作],
+[背景环境], [光线], [镜头/相机], [画质], [风格] --ar [比例]</pre></div>
+<p><strong>示例：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">25-year-old Chinese woman, long black hair, wearing a white linen dress,
+gentle smile, standing in a sunflower field, golden hour soft lighting,
+shot on Canon EOS R5 with 85mm f/1.4, 8K, photorealistic --ar 3:4</pre></div>
+<h3 id="模板-b产品照">模板 B：产品照</h3>
+<div class="prompt-wrap"><pre class="prompt-block">[产品名] [材质/外观], placed on [表面/背景], [光线描述],
+[视角], [氛围词], product photography, [画质]</pre></div>
+<p><strong>示例：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">Premium ceramic coffee mug with matte black finish, placed on a dark walnut
+wooden table, soft morning side lighting with gentle shadows,
+45-degree angle, cozy and warm atmosphere, product photography, 8K</pre></div>
+<h3 id="模板-c插画海报">模板 C：插画/海报</h3>
+<div class="prompt-wrap"><pre class="prompt-block">[主题], [风格], [色彩方案], [构图描述], [氛围/情绪],
+[技术参数] --ar [比例]</pre></div>
+<p><strong>示例：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block">A dreamy underwater coral reef scene, watercolor illustration style,
+soft blues and corals with touches of gold, centered composition with
+layered depth, peaceful and magical mood, delicate linework,
+high resolution --ar 2:3</pre></div>
+<hr />
+<h2 id="j-补充速查风格光线构图关键词">J. 补充速查：风格/光线/构图关键词</h2>
+<h3 id="风格关键词">风格关键词</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>风格</th>
+<th>英文关键词</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>写实摄影</td>
+<td>photorealistic, DSLR, 35mm film, RAW</td>
+</tr>
+<tr>
+<td>电影感</td>
+<td>cinematic, film still, anamorphic, color grading</td>
+</tr>
+<tr>
+<td>动漫/二次元</td>
+<td>anime, manga, cel shading, vibrant</td>
+</tr>
+<tr>
+<td>水彩画</td>
+<td>watercolor, soft wash, delicate, artistic</td>
+</tr>
+<tr>
+<td>油画</td>
+<td>oil painting, impasto, brushstrokes, classical</td>
+</tr>
+<tr>
+<td>赛博朋克</td>
+<td>cyberpunk, neon, futuristic, dystopian</td>
+</tr>
+<tr>
+<td>极简主义</td>
+<td>minimalist, clean, white space, simple</td>
+</tr>
+<tr>
+<td>复古</td>
+<td>vintage, retro, sepia, aged, nostalgic</td>
+</tr>
+<tr>
+<td>3D渲染</td>
+<td>Unreal Engine 5, Octane, C4D, Blender</td>
+</tr>
+<tr>
+<td>扁平设计</td>
+<td>flat design, vector, minimal, geometric</td>
+</tr>
+<tr>
+<td>吉卜力</td>
+<td>Studio Ghibli, Miyazaki, whimsical, warm</td>
+</tr>
+<tr>
+<td>哥特</td>
+<td>gothic, dark, ornate, cathedral</td>
+</tr>
+<tr>
+<td>蒸汽朋克</td>
+<td>steampunk, brass, gears, victorian</td>
+</tr>
+<tr>
+<td>波普艺术</td>
+<td>pop art, bold colors, Andy Warhol, halftone</td>
+</tr>
+<tr>
+<td>中国风</td>
+<td>Chinese ink painting, hanfu, traditional, calligraphy</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="光线关键词">光线关键词</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>光线</th>
+<th>英文关键词</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>金色时刻</td>
+<td>golden hour, warm sunlight</td>
+</tr>
+<tr>
+<td>蓝色时刻</td>
+<td>blue hour, twilight</td>
+</tr>
+<tr>
+<td>逆光</td>
+<td>backlight, rim lighting, silhouette</td>
+</tr>
+<tr>
+<td>伦勃朗光</td>
+<td>Rembrandt lighting, dramatic shadows</td>
+</tr>
+<tr>
+<td>蝴蝶光</td>
+<td>butterfly lighting, beauty lighting</td>
+</tr>
+<tr>
+<td>霓虹光</td>
+<td>neon glow, neon lights</td>
+</tr>
+<tr>
+<td>体积光</td>
+<td>volumetric lighting, god rays</td>
+</tr>
+<tr>
+<td>环境光</td>
+<td>ambient lighting, soft diffused</td>
+</tr>
+<tr>
+<td>工作室灯</td>
+<td>studio lighting, softbox, fresnel</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="构图关键词">构图关键词</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>构图</th>
+<th>英文关键词</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>特写</td>
+<td>close-up, macro, extreme close-up</td>
+</tr>
+<tr>
+<td>半身</td>
+<td>medium shot, upper body, waist-up</td>
+</tr>
+<tr>
+<td>全身</td>
+<td>full body, head to toe</td>
+</tr>
+<tr>
+<td>俯拍</td>
+<td>top-down, overhead, bird's eye view</td>
+</tr>
+<tr>
+<td>仰拍</td>
+<td>low angle, worm's eye view</td>
+</tr>
+<tr>
+<td>广角</td>
+<td>wide angle, 24mm, panoramic</td>
+</tr>
+<tr>
+<td>对称</td>
+<td>symmetrical, centered composition</td>
+</tr>
+<tr>
+<td>三分法</td>
+<td>rule of thirds</td>
+</tr>
+<tr>
+<td>景深</td>
+<td>shallow depth of field, bokeh</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="k-参考资源">K. 参考资源</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>资源</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://prompthero.com" target="_blank" rel="noopener noreferrer">PromptHero</a></td>
+<td>16,000+ Midjourney / 37,000+ SD 提示词</td>
+</tr>
+<tr>
+<td><a href="https://github.com/tejasashinde/awesome-image-prompts" target="_blank" rel="noopener noreferrer">awesome-image-prompts</a>（⚠️ 需要梯子访问 GitHub）</td>
+<td>按模型/分类整理的提示词合集</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Anil-matcha/Awesome-GPT-Image-2-API-Prompts" target="_blank" rel="noopener noreferrer">Awesome-GPT-Image-2-API-Prompts</a>（⚠️ 需要梯子访问 GitHub）</td>
+<td>GPT-Image-2 专用提示词库</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Nanobanana-AI/Awesome-AI-Art-Prompts" target="_blank" rel="noopener noreferrer">Nanobanana-AI</a>（⚠️ 需要梯子访问 GitHub）</td>
+<td>中文提示词资源，月度更新</td>
+</tr>
+<tr>
+<td><a href="https://midjourney-v8.com/blog/best-midjourney-v8-prompts" target="_blank" rel="noopener noreferrer">MJV8 Prompts</a></td>
+<td>Midjourney V8 Alpha 精选</td>
+</tr>
+<tr>
+<td><a href="https://www.dzine.ai/blog/chatgpt-image-2-0-prompts/" target="_blank" rel="noopener noreferrer">dzine.ai</a></td>
+<td>GPT-Image-2 提示词指南</td>
+</tr>
+</tbody>
+</table></div>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 02-AI出图</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="index.html" class="foot-link foot-prev" title="Google-Stitch-AI生成UI原型-免费且强大">← 上一篇</a>
+<a href="AI生图这块现在到底怎么选-怎么用-怎么上车.html" class="foot-link foot-next" title="AI生图这块现在到底怎么选-怎么用-怎么上车">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="AI生图这块现在到底怎么选-怎么用-怎么上车.html"><span>上一篇</span><strong>AI 生图怎么选怎么用</strong></a><a class="next" href="AI神奇玩法速查-20个普通人最容易上手的应用.html"><span>下一篇</span><strong>20 个普通人易上手应用</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#模型速查对比表2026年5月最新">模型速查对比表（2026年5月最新）</a><a class="toc-h2" href="#一gpt-image-2openai">一、GPT Image 2（OpenAI）</a><a class="toc-h3" href="#版本历史">版本历史</a><a class="toc-h3" href="#语法要点2026最新写法">语法要点（2026最新写法）</a><a class="toc-h3" href="#模板-1产品电商图">模板 1：产品电商图</a><a class="toc-h3" href="#模板-2带文字的海报封面">模板 2：带文字的海报/封面</a><a class="toc-h3" href="#模板-3信息图数据可视化">模板 3：信息图/数据可视化</a><a class="toc-h3" href="#模板-4社交媒体配图">模板 4：社交媒体配图</a><a class="toc-h3" href="#模板-5表情包批量制作">模板 5：表情包批量制作</a><a class="toc-h3" href="#gpt-image-2-常见踩坑">GPT Image 2 常见踩坑</a><a class="toc-h2" href="#二midjourney-v81">二、Midjourney V8.1</a><a class="toc-h3" href="#版本历史">版本历史</a><a class="toc-h3" href="#语法要点2026最新写法">语法要点（2026最新写法）</a><a class="toc-h3" href="#模板-6写实人像摄影">模板 6：写实人像摄影</a><a class="toc-h3" href="#模板-7产品商业摄影">模板 7：产品/商业摄影</a><a class="toc-h3" href="#模板-8概念艺术插画">模板 8：概念艺术/插画</a><a class="toc-h3" href="#模板-9中国风古风">模板 9：中国风/古风</a><a class="toc-h3" href="#模板-10使用风格参考v81增强">模板 10：使用风格参考（V8.1增强）</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">02 AI出图</a><a class="" href="AI生图这块现在到底怎么选-怎么用-怎么上车.html">AI 生图怎么选怎么用</a><a class="current" href="AI出图提示词手册-模型区分版.html">AI 出图提示词手册</a><a class="" href="AI神奇玩法速查-20个普通人最容易上手的应用.html">20 个普通人易上手应用</a><a class="" href="AI写真与证件照-不用去照相馆了.html">AI 写真与证件照</a><a class="" href="AI虚拟试衣与换装-电商模特一键替换.html">AI 虚拟试衣与换装</a><a class="" href="Canva可画-海报封面与图文排版-小白友好.html">Canva 可画</a><a class="" href="即梦AI-中文海报与人物场景图-国内用户友好.html">即梦 AI</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>

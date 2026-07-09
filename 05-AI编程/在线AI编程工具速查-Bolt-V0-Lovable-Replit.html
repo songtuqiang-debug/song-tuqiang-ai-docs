@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="对比 Bolt、v0、Lovable、Replit 等在线工具。">
+  <title>在线 AI 编程工具速查 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a class="active" href="index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">05-AI编程</a><span>/</span><span>在线 AI 编程工具速查</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">05 / AI编程</p>
+        <h1>在线 AI 编程工具速查</h1>
+        <p class="lead">对比 Bolt、v0、Lovable、Replit 等在线工具。</p>
+      </div>
+      
+      <main class="content-wrap">
+
+
+
+<blockquote>
+2026 年最热的一批"打开浏览器就能写代码"的 AI 平台。不需要装 IDE、不需要懂环境配置——你描述需求、AI 写代码、点一下部署上线。
+本文按"普通人选哪个"的视角对比，不堆参数。读完知道<strong>今晚打开哪个网址开干</strong>。
+</blockquote>
+<blockquote>
+📅 数据按 2026 年 5 月公开资料整理。价格、免费额度、模型版本可能更新，<strong>实际请以工具官网当前显示为准</strong>。
+</blockquote>
+<hr />
+<h2 id="一先看一张对比表">一、先看一张对比表</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>一句话定位</th>
+<th>最适合做</th>
+<th>免费额度</th>
+<th>付费起价</th>
+<th>上手难度</th>
+<th>国内访问</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Bolt.new</strong></td>
+<td>浏览器里的 AI 全栈开发台</td>
+<td>完整 Web 应用（前后端 + 数据库）</td>
+<td>每天约 100 万 token，够新手玩</td>
+<td>$20/月（Pro）</td>
+<td>⭐⭐</td>
+<td>需梯子</td>
+</tr>
+<tr>
+<td><strong>V0.dev</strong></td>
+<td>UI 组件 / 页面生成器</td>
+<td>落地页、组件、设计稿转代码</td>
+<td>每月约 200 次生成</td>
+<td>$20/月（Premium）</td>
+<td>⭐</td>
+<td>需梯子</td>
+</tr>
+<tr>
+<td><strong>Lovable</strong></td>
+<td>一句话做完整产品</td>
+<td>SaaS 雏形、MVP、内部工具</td>
+<td>每天 5 个免费消息</td>
+<td>$25/月（起）</td>
+<td>⭐</td>
+<td>需梯子</td>
+</tr>
+<tr>
+<td><strong>Replit Agent</strong></td>
+<td>浏览器开发 + AI 代理</td>
+<td>后端脚本、Bot、可托管运行的项目</td>
+<td>有限免费</td>
+<td>$25/月（Core）</td>
+<td>⭐⭐</td>
+<td>需梯子</td>
+</tr>
+<tr>
+<td><strong>Base44</strong></td>
+<td>内部工具 / 后台系统神器</td>
+<td>CRM、表单、内部仪表板</td>
+<td>每月有限免费消息</td>
+<td>需查官网</td>
+<td>⭐⭐</td>
+<td>需梯子</td>
+</tr>
+<tr>
+<td><strong>MGX</strong>（国产备选）</td>
+<td>国产版 Bolt</td>
+<td>同 Bolt，中文友好</td>
+<td>注册送积分</td>
+<td>国内支付</td>
+<td>⭐⭐</td>
+<td>直连</td>
+</tr>
+<tr>
+<td><strong>Trae</strong>（字节备选）</td>
+<td>字节版 Cursor，浏览器+客户端</td>
+<td>类似 Cursor 的体验，免费额度大</td>
+<td>较慷慨</td>
+<td>免费版可用</td>
+<td>⭐⭐</td>
+<td>直连</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+⭐ = 很简单（描述需求即可）；⭐⭐ = 有少量界面要熟悉；⭐⭐⭐ = 需要懂一点开发概念。
+上面的"免费额度""价格"都按 2026 年 5 月公开信息整理，<strong>官网随时会调，下单前再确认一次</strong>。
+</blockquote>
+<hr />
+<h2 id="二5-个海外主流工具详解">二、5 个海外主流工具详解</h2>
+<h3 id="1-boltnew-浏览器里的全栈开发台">1. Bolt.new — 浏览器里的全栈开发台</h3>
+<p><strong>官网</strong>：<a href="https://bolt.new" target="_blank" rel="noopener noreferrer">bolt.new</a></p>
+<p><strong>出品方</strong>：StackBlitz（WebContainer 技术的发明者）</p>
+<p><strong>最大特点</strong>：在浏览器里直接跑了一个完整的 Node.js 环境，AI 能实时安装依赖、运行项目、看到效果。</p>
+<h4 id="适合做什么">适合做什么</h4>
+<ul>
+<li>✅ <strong>完整的 Web 应用</strong>：前端 + 后端 + 数据库，一次生成</li>
+<li>✅ <strong>快速 MVP</strong>：从想法到可演示版本，最快 5-15 分钟</li>
+<li>✅ <strong>学习项目</strong>：实时看到 AI 在改什么文件、装什么包</li>
+<li>❌ 不太适合做纯 UI 设计稿（V0.dev 更专业）</li>
+<li>❌ 不太适合做需要长期托管运行的项目（Replit 更合适）</li>
+</ul>
+<h4 id="价格-免费额度">价格 / 免费额度</h4>
+<ul>
+<li><strong>免费版</strong>：每天大约 100 万 token，够做 1-2 个完整小项目</li>
+<li><strong>Pro $20/月</strong>：1000 万 token/月，适合每天都在做项目的人</li>
+<li><strong>Pro 50 / Pro 100</strong>：更高消耗的订阅档位</li>
+</ul>
+<blockquote>
+⚠️ token 消耗按对话长度和代码生成量计算。<strong>新手用免费版完全够</strong>，做完两三个项目再考虑升级。
+</blockquote>
+<h4 id="上手-5-步">上手 5 步</h4>
+<ol>
+<li>浏览器打开 <code>bolt.new</code>，Google / GitHub 登录</li>
+<li>直接在首页输入框描述你要做什么</li>
+<li>等 30-90 秒，AI 生成完整项目，右侧自动启动预览</li>
+<li>用对话框迭代调整（"把按钮改大""加一个登录页"）</li>
+<li>点 Deploy → Netlify，1 分钟拿到公网链接</li>
+</ol>
+<h4 id="真实案例">真实案例</h4>
+<ul>
+<li><strong>Pieter Levels</strong> 用类似 Vibe Coding 路线的工具 3 小时做了 fly.pieter.com，30 天赚 $87,000（参考同模块成果展示）</li>
+<li>StackBlitz 官方公开数据：Bolt.new 上线 4 周年化收入破 $4,000 万</li>
+<li>大量独立开发者用它做"周末项目"——周五描述需求、周日上线收钱</li>
+</ul>
+<h4 id="一句话推荐">一句话推荐</h4>
+<p><strong>新手第一个 AI 编程工具就选它</strong>。开箱即用、所见即所得、有问题就跟它说话。</p>
+<hr />
+<h3 id="2-v0dev-vercel-出品的-ui-生成器">2. V0.dev — Vercel 出品的 UI 生成器</h3>
+<p><strong>官网</strong>：<a href="https://v0.dev" target="_blank" rel="noopener noreferrer">v0.dev</a></p>
+<p><strong>出品方</strong>：Vercel（Next.js 的公司）</p>
+<p><strong>最大特点</strong>：专门做 UI——把一句话变成一个漂亮的 React + Tailwind 组件 / 整页。</p>
+<h4 id="适合做什么">适合做什么</h4>
+<ul>
+<li>✅ <strong>落地页</strong>：产品介绍页、活动页、个人作品集</li>
+<li>✅ <strong>设计稿转代码</strong>：上传 Figma / 截图，让它生成对应代码</li>
+<li>✅ <strong>组件库</strong>：Card、表单、Dashboard 模板</li>
+<li>✅ <strong>直接复制代码到自己项目</strong>：生成的是标准 Next.js + shadcn/ui，能直接搬</li>
+<li>❌ 不太适合做后端逻辑、数据库</li>
+<li>❌ 不太适合做交互复杂的应用（虽然能做，但不如 Bolt 顺）</li>
+</ul>
+<h4 id="价格-免费额度">价格 / 免费额度</h4>
+<ul>
+<li><strong>免费版</strong>：每月约 200 次生成（按 message 计），够设计师试玩</li>
+<li><strong>Premium $20/月</strong>：5000 次生成，适合每天都在做页面的人</li>
+<li><strong>Team $30/用户/月</strong>：团队协作</li>
+</ul>
+<h4 id="上手-4-步">上手 4 步</h4>
+<ol>
+<li>浏览器打开 <code>v0.dev</code>，Vercel 账号登录</li>
+<li>描述你要的 UI："做一个 SaaS 落地页，要有 Hero、定价表、客户证言"</li>
+<li>选你喜欢的版本（V0 一次出 3 个变体让你挑）</li>
+<li>复制代码到 Cursor / VSCode，或者直接 Deploy 到 Vercel</li>
+</ol>
+<h4 id="跟-bolt-怎么选">跟 Bolt 怎么选</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你想做的事</th>
+<th>选哪个</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>做一个能跑的应用（含逻辑、数据）</td>
+<td>Bolt</td>
+</tr>
+<tr>
+<td>做一个漂亮的页面 / 组件</td>
+<td>V0</td>
+</tr>
+<tr>
+<td>已有项目，缺个登录页</td>
+<td>V0（生成完搬过去）</td>
+</tr>
+<tr>
+<td>全新 SaaS 想法验证</td>
+<td>Bolt</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>很多老手是"V0 出 UI + Cursor 接逻辑"组合用</strong>，效果最好。</p>
+<h4 id="一句话推荐">一句话推荐</h4>
+<p><strong>做页面、出组件、改设计稿——它专业。</strong> 做完整应用——别。</p>
+<hr />
+<h3 id="3-lovable-一句话做完整产品">3. Lovable — 一句话做完整产品</h3>
+<p><strong>官网</strong>：<a href="https://lovable.dev" target="_blank" rel="noopener noreferrer">lovable.dev</a></p>
+<p><strong>出品方</strong>：瑞典初创公司（2024 年成立）</p>
+<p><strong>最大特点</strong>：增长最快的 AI 编程平台之一，2026 年 ARR（年化收入）传出突破 $4 亿——以一家成立不到两年的公司来说极快。</p>
+<h4 id="适合做什么">适合做什么</h4>
+<ul>
+<li>✅ <strong>SaaS 产品雏形</strong>：从一句话到能登录、能付费、能用的网站</li>
+<li>✅ <strong>内部工具</strong>：管理后台、数据看板、CRM</li>
+<li>✅ <strong>比 Bolt 更"产品化"</strong>：默认带认证、数据库、文件上传等</li>
+<li>❌ 复杂自定义场景灵活度不如 Cursor</li>
+<li>❌ 免费额度比较紧（每天 5 条消息）</li>
+</ul>
+<h4 id="价格-免费额度">价格 / 免费额度</h4>
+<ul>
+<li><strong>免费版</strong>：每天 5 个免费消息（够每天加一个小功能）</li>
+<li><strong>Pro $25/月</strong>：100 个消息/月</li>
+<li><strong>更高档</strong>：$50 / $100 / 月，更高消息数</li>
+</ul>
+<h4 id="上手-4-步">上手 4 步</h4>
+<ol>
+<li>浏览器打开 <code>lovable.dev</code>，邮箱注册</li>
+<li>在主页输入框描述完整产品："做一个 freelancer 项目管理工具，有任务、客户、发票"</li>
+<li>等 1-3 分钟，整个产品框架出来——有侧边栏、有数据库、有登录页</li>
+<li>用对话框迭代细节，点 Publish 直接上线</li>
+</ol>
+<h4 id="真实案例">真实案例</h4>
+<ul>
+<li>一些独立开发者用 Lovable 做出了<strong>周收入数千美元</strong>的小 SaaS（具体数字看官网案例集）</li>
+<li>公开报道里有"6 个月做到被收购"的故事（参考 Base44 的 Maor Shlomo 路径，类似工具都在跑通这种案例）</li>
+</ul>
+<h4 id="跟-bolt-怎么选">跟 Bolt 怎么选</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>Bolt</th>
+<th>Lovable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>出活速度</td>
+<td>快</td>
+<td>略慢但更完整</td>
+</tr>
+<tr>
+<td>默认带的东西</td>
+<td>偏前端</td>
+<td>偏全栈（自带 Supabase 集成）</td>
+</tr>
+<tr>
+<td>免费额度</td>
+<td>按 token</td>
+<td>按消息（5/天）</td>
+</tr>
+<tr>
+<td>适合</td>
+<td>学习、试想法</td>
+<td>直接做产品</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="一句话推荐">一句话推荐</h4>
+<p><strong>你心里已经有一个明确的产品想法、想直接做出来上线收钱——选它。</strong></p>
+<hr />
+<h3 id="4-replit-agent-浏览器-ide-ai-代理">4. Replit Agent — 浏览器 IDE + AI 代理</h3>
+<p><strong>官网</strong>：<a href="https://replit.com" target="_blank" rel="noopener noreferrer">replit.com</a></p>
+<p><strong>出品方</strong>：Replit（老牌在线 IDE 平台）</p>
+<p><strong>最大特点</strong>：除了 AI 写代码，还自带"24 小时托管运行"——你的项目一直跑在他们服务器上。</p>
+<h4 id="适合做什么">适合做什么</h4>
+<ul>
+<li>✅ <strong>需要一直跑的脚本</strong>：Discord Bot、Telegram Bot、定时任务</li>
+<li>✅ <strong>后端 API</strong>：做一个能被别人调用的接口</li>
+<li>✅ <strong>多人协作</strong>：链接发给同事，同时改代码</li>
+<li>✅ <strong>教学场景</strong>：学校老师、培训机构高频用</li>
+<li>❌ 纯前端项目用 Bolt / V0 体验更好</li>
+<li>❌ 复杂构建项目仍推荐本地 IDE</li>
+</ul>
+<h4 id="价格-免费额度">价格 / 免费额度</h4>
+<ul>
+<li><strong>免费版</strong>：有限运算时间、休眠不响应</li>
+<li><strong>Core $25/月</strong>：稳定托管 + AI Agent 高额度</li>
+<li><strong>Teams $40/用户/月</strong>：团队协作</li>
+</ul>
+<h4 id="上手-5-步">上手 5 步</h4>
+<ol>
+<li>浏览器打开 <code>replit.com</code>，注册登录</li>
+<li>点 <strong>+ Create Repl</strong> → 选择 <strong>Agent</strong> 模式</li>
+<li>描述需求："做一个每天早 9 点给我发天气和日程的 Telegram Bot"</li>
+<li>Agent 自动建项目、写代码、装依赖、跑起来</li>
+<li>拿到一个 24 小时在线的链接 / Bot</li>
+</ol>
+<h4 id="跟-bolt-怎么选">跟 Bolt 怎么选</h4>
+<ul>
+<li><strong>要"跑起来后一直在线"</strong> → Replit</li>
+<li><strong>要"做完上线就不管了"</strong> → Bolt + Netlify</li>
+<li><strong>要"做爬虫 / 定时任务 / 后台 API"</strong> → Replit</li>
+</ul>
+<h4 id="一句话推荐">一句话推荐</h4>
+<p><strong>你做的东西不是"网页"而是"会一直跑的服务"——选它。</strong></p>
+<hr />
+<h3 id="5-base44-内部工具-后台系统神器">5. Base44 — 内部工具 / 后台系统神器</h3>
+<p><strong>官网</strong>：<a href="https://base44.com" target="_blank" rel="noopener noreferrer">base44.com</a></p>
+<p><strong>出品方</strong>：以色列单人开发者 Maor Shlomo 创建，<strong>2025 年被 Wix 以 $8000 万美元收购</strong></p>
+<p><strong>最大特点</strong>：专攻"企业内部工具"——CRM、库存、表单、仪表板这类需求，比通用平台快很多。</p>
+<h4 id="适合做什么">适合做什么</h4>
+<ul>
+<li>✅ <strong>公司内部工具</strong>：报销系统、考勤、客户管理</li>
+<li>✅ <strong>数据库 + 表单 + 看板</strong>：一句话生成完整后台</li>
+<li>✅ <strong>替代 Notion / Airtable 重度用法</strong></li>
+<li>✅ <strong>副业接单做"小公司管理系统"非常合适</strong></li>
+<li>❌ 公开面向消费者的产品，UI 个性化不如 Bolt / Lovable</li>
+</ul>
+<h4 id="价格-免费额度">价格 / 免费额度</h4>
+<ul>
+<li><strong>免费版</strong>：每月有限消息额度</li>
+<li><strong>付费</strong>：分级订阅，按团队规模和消息额度（具体看官网）</li>
+<li>被 Wix 收购后整合进了 Wix 生态，部分功能可能跟 Wix 账号绑定</li>
+</ul>
+<h4 id="真实案例">真实案例</h4>
+<ul>
+<li>创始人 Maor Shlomo 一个人 6 个月做到 30 万用户、$8000 万美元被 Wix 收购</li>
+<li>收购后年化收入从 $1 亿涨到 $1.5 亿（作为印证：这条赛道是真需求）</li>
+</ul>
+<h4 id="一句话推荐">一句话推荐</h4>
+<p><strong>你身边有"小公司老板缺一个管理系统但不想花几万块开发"的需求——这个工具能帮你接到单。</strong></p>
+<hr />
+<h2 id="三3-个国内-备选工具">三、3 个国内 / 备选工具</h2>
+<h3 id="6-mgxmgxdev">6. MGX（mgx.dev）</h3>
+<ul>
+<li><strong>国产对标 Bolt.new</strong>，中文界面、中文对话</li>
+<li><strong>国内可直连</strong>，不用梯子</li>
+<li>免费额度按"积分"计算，注册送一定积分，够做小项目</li>
+<li>适合：纯小白、英文不灵、没梯子的人</li>
+</ul>
+<h3 id="7-traetraeai">7. Trae（trae.ai）</h3>
+<ul>
+<li><strong>字节出品</strong>，对标 Cursor</li>
+<li>客户端 + Web 都有，<strong>国内直连、免费额度大</strong></li>
+<li>默认接入豆包、Claude、GPT-5 等多模型</li>
+<li>适合：想要 Cursor 体验但又不想付费 / 不能付海外卡的人</li>
+<li>详细玩法见 11 模块的 Trae / 国内 IDE 相关章节</li>
+</ul>
+<h3 id="8-cursor-内置-web-mode">8. Cursor 内置 Web Mode</h3>
+<ul>
+<li>Cursor 2026 春季版已经有 <strong>"在浏览器里跑项目"</strong> 的能力</li>
+<li>等于把 Bolt.new 的部分功能搬进 Cursor 客户端</li>
+<li>适合：已经在用 Cursor 的人，不想再开第二个工具</li>
+</ul>
+<hr />
+<h2 id="四按你想做什么快速决定">四、按"你想做什么"快速决定</h2>
+<h3 id="我想做一个能给朋友看的小游戏-小工具">我想做一个能给朋友看的小游戏 / 小工具</h3>
+<p><strong>→ Bolt.new</strong></p>
+<p>理由：最快出活、自带预览、一键部署。详细完整流程参考同模块 <code>30分钟做出能用的小工具-完整项目实战.md</code>。</p>
+<h3 id="我想做一个漂亮的个人主页-落地页">我想做一个漂亮的个人主页 / 落地页</h3>
+<p><strong>→ V0.dev</strong></p>
+<p>理由：UI 质量最好、Tailwind 现代风、生成完直接 Deploy 到 Vercel。</p>
+<h3 id="我想做一个能登录能付费能赚钱的产品">我想做一个能登录、能付费、能赚钱的产品</h3>
+<p><strong>→ Lovable</strong> 或 <strong>Bolt.new</strong></p>
+<p>理由：Lovable 更"产品化"开箱即用；Bolt.new 更灵活但要自己集成认证。两个都试，看哪个上手顺。</p>
+<h3 id="我想做一个会一直跑的-bot-定时任务">我想做一个会一直跑的 Bot / 定时任务</h3>
+<p><strong>→ Replit Agent</strong></p>
+<p>理由：自带托管、AI 写完直接 24 小时在线、Telegram / Discord SDK 集成方便。</p>
+<h3 id="我想给朋友的小公司做一个管理系统赚钱">我想给朋友的小公司做一个管理系统赚钱</h3>
+<p><strong>→ Base44</strong></p>
+<p>理由：内部工具是它的强项，CRM / 表单 / 仪表板生成质量比通用工具高一档。</p>
+<h3 id="我没梯子-不想用海外卡">我没梯子 / 不想用海外卡</h3>
+<p><strong>→ MGX 或 Trae</strong></p>
+<p>理由：国内直连、中文友好、能跑通完整流程。</p>
+<h3 id="我已经会用-cursor想要一个浏览器版补充">我已经会用 Cursor，想要一个浏览器版补充</h3>
+<p><strong>→ Bolt.new + V0.dev 组合</strong></p>
+<p>理由：在浏览器里快速验证想法 → 喜欢的话搬回 Cursor 长期维护。</p>
+<hr />
+<h2 id="五推荐学习路径认真给的">五、推荐学习路径（认真给的）</h2>
+<p><strong>第 1 周：先在 Bolt.new 玩透</strong></p>
+<ul>
+<li>用 Bolt.new 做 3 个小项目（参考"30 分钟做出能用的小工具"那份文档里的项目清单）</li>
+<li>目标：熟悉"描述需求 → AI 生成 → 调试 → 部署"的完整循环</li>
+<li>一周下来你应该有 3 个能给朋友看的链接</li>
+</ul>
+<p><strong>第 2 周：扩展到 2 个工具</strong></p>
+<ul>
+<li>用 V0.dev 做一个个人作品集页（把第 1 周的三个项目都挂上去）</li>
+<li>试一次 Lovable，看看"产品化"的体验跟 Bolt 有什么不同</li>
+<li>目标：理解每个工具的差异，建立"看需求选工具"的直觉</li>
+</ul>
+<p><strong>第 3 周开始：切到 Cursor 做更复杂的项目</strong></p>
+<ul>
+<li>浏览器工具适合"快速验证"，但项目大了之后维护起来不方便</li>
+<li>Cursor 是更"长期主义"的工具——项目存在自己电脑、Git 友好、能装任何插件</li>
+<li>第 3 周开始的项目（比如"接朋友的小公司外包"）建议用 Cursor 做</li>
+<li>学习路径：本模块 <code>Cursor-AI编程与改代码-适合非科班上手.md</code></li>
+</ul>
+<blockquote>
+💡 <strong>不用所有工具都装一遍</strong>。按上面顺序来，做到第 3 周自然知道自己最缺什么。
+</blockquote>
+<hr />
+<h2 id="六避坑提示">六、避坑提示</h2>
+<h3 id="1免费额度不要熬夜烧光">1）免费额度不要熬夜烧光</h3>
+<p>很多平台是<strong>按"消息数"或"token"算额度</strong>，你跟 AI 来回聊 30 轮就可能干掉一天的免费额度。</p>
+<p><strong>节省额度的写法</strong>：</p>
+<ul>
+<li>一次描述就把功能说全（参考 <code>30分钟做出能用的小工具-完整项目实战.md</code> 里的提示词模板）</li>
+<li>出问题先自己粗略看一眼能不能解决，再问 AI</li>
+<li>不要让它"重新想想"——每次都是一次完整生成，烧得快</li>
+</ul>
+<h3 id="2部署前看一下敏感信息">2）部署前看一下"敏感信息"</h3>
+<p>AI 生成的代码偶尔会把 API Key、密码硬编码在文件里。<strong>部署前用 Ctrl+F 搜一下 <code>sk-</code>、<code>password</code>、<code>secret</code></strong>，确认没把敏感信息上传到公网。</p>
+<h3 id="3默认数据库-长期可靠">3）默认数据库 ≠ 长期可靠</h3>
+<p>像 Lovable / Bolt 默认接的 Supabase 等数据库免费版有用量限制。<strong>如果你的项目真有用户进来，记得提前升级数据库套餐</strong>——不然某天突然挂了。</p>
+<h3 id="4国内访问不稳">4）国内访问不稳</h3>
+<p>Bolt / V0 / Lovable / Replit / Base44 都需要海外网络。<strong>国内同学优先用 MGX / Trae 跑通流程</strong>，等熟练了再考虑梯子方案。</p>
+<h3 id="5跟-cursor-claude-code-不冲突">5）跟 Cursor / Claude Code 不冲突</h3>
+<p>很多人误以为"用了 Bolt 就不用 Cursor"。其实这两类工具是互补的：</p>
+<ul>
+<li>浏览器工具 = "快速做出第一版"</li>
+<li>Cursor / Claude Code = "长期维护、深度迭代、复杂项目"</li>
+</ul>
+<p>成熟的 AI 编程玩家通常<strong>全都装</strong>，按需切换。</p>
+<hr />
+<h2 id="七想看真实成品长什么样">七、想看真实成品长什么样？</h2>
+<p>参考同模块 <code>成果展示-看看AI编程能做到什么.md</code>：</p>
+<ul>
+<li><strong>Pieter Levels</strong> 用 Vibe Coding 路线 3 小时做的 fly.pieter.com，30 天赚 $87,000</li>
+<li><strong>Marc Lou</strong> 用 AI 编程组合做的 ShipFast，单产品 $50 万收入</li>
+<li><strong>Maor Shlomo</strong> 用类似工具做的 Base44，6 个月卖了 $8000 万</li>
+<li><strong>7 天 7 个 App</strong> 案例：用 Lovable / Cursor / Claude Code 一周赚 $47,291</li>
+</ul>
+<p>这些人用的工具，就在本文上面这张对比表里。</p>
+<hr />
+<h2 id="八想动手做">八、想动手做？</h2>
+<p>下一份就跟着走：<strong><code>30分钟做出能用的小工具-完整项目实战.md</code></strong></p>
+<p>那一份是用本文推荐的 Bolt.new 走通"开浏览器 → 描述需求 → 调试 → 部署 → 拿公网链接 → 发朋友圈"完整链路的步骤说明。读完今晚就能跑出第一个能用的小网站。</p>
+<hr />
+<blockquote>
+💡 <strong>工具会变，但路子不变</strong>。
+2024 年大家用的还是 ChatGPT 复制粘贴写代码、2025 年是 Cursor、2026 年是浏览器里全栈生成。
+真正值钱的不是"会用某个工具"，而是"看到一个需求就能在一晚上把它做出来"的肌肉记忆。
+选一个工具，今晚开始。
+</blockquote>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 05-AI编程</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="AI编程IDE免费方案-KIRO-Continue-Copilot.html" class="foot-link foot-prev" title="AI编程IDE免费方案-KIRO-Continue-Copilot">← 上一篇</a>
+<a href="30分钟做出能用的小工具-完整项目实战.html" class="foot-link foot-next" title="30分钟做出能用的小工具-完整项目实战">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="Cursor-AI编程与改代码-适合非科班上手.html"><span>上一篇</span><strong>Cursor AI 编程</strong></a><a class="next" href="AI编程IDE免费方案-KIRO-Continue-Copilot.html"><span>下一篇</span><strong>AI 编程 IDE 免费方案</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#一先看一张对比表">一、先看一张对比表</a><a class="toc-h2" href="#二5-个海外主流工具详解">二、5 个海外主流工具详解</a><a class="toc-h3" href="#1-boltnew-浏览器里的全栈开发台">1. Bolt.new — 浏览器里的全栈开发台</a><a class="toc-h3" href="#2-v0dev-vercel-出品的-ui-生成器">2. V0.dev — Vercel 出品的 UI 生成器</a><a class="toc-h3" href="#3-lovable-一句话做完整产品">3. Lovable — 一句话做完整产品</a><a class="toc-h3" href="#4-replit-agent-浏览器-ide-ai-代理">4. Replit Agent — 浏览器 IDE + AI 代理</a><a class="toc-h3" href="#5-base44-内部工具-后台系统神器">5. Base44 — 内部工具 / 后台系统神器</a><a class="toc-h2" href="#三3-个国内-备选工具">三、3 个国内 / 备选工具</a><a class="toc-h3" href="#6-mgxmgxdev">6. MGX（mgx.dev）</a><a class="toc-h3" href="#7-traetraeai">7. Trae（trae.ai）</a><a class="toc-h3" href="#8-cursor-内置-web-mode">8. Cursor 内置 Web Mode</a><a class="toc-h2" href="#四按你想做什么快速决定">四、按&quot;你想做什么&quot;快速决定</a><a class="toc-h3" href="#我想做一个能给朋友看的小游戏-小工具">我想做一个能给朋友看的小游戏 / 小工具</a><a class="toc-h3" href="#我想做一个漂亮的个人主页-落地页">我想做一个漂亮的个人主页 / 落地页</a><a class="toc-h3" href="#我想做一个能登录能付费能赚钱的产品">我想做一个能登录、能付费、能赚钱的产品</a><a class="toc-h3" href="#我想做一个会一直跑的-bot-定时任务">我想做一个会一直跑的 Bot / 定时任务</a><a class="toc-h3" href="#我想给朋友的小公司做一个管理系统赚钱">我想给朋友的小公司做一个管理系统赚钱</a><a class="toc-h3" href="#我没梯子-不想用海外卡">我没梯子 / 不想用海外卡</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">05 AI编程</a><a class="" href="30分钟做出能用的小工具-完整项目实战.html">30 分钟做出能用的小工具</a><a class="" href="Cursor-AI编程与改代码-适合非科班上手.html">Cursor AI 编程</a><a class="current" href="在线AI编程工具速查-Bolt-V0-Lovable-Replit.html">在线 AI 编程工具速查</a><a class="" href="AI编程IDE免费方案-KIRO-Continue-Copilot.html">AI 编程 IDE 免费方案</a><a class="" href="Claude-Code-终端编程助手接入指南.html">Claude Code 接入指南</a><a class="" href="GitHubCopilot-代码补全与解释-适合持续开发.html">GitHub Copilot</a><a class="" href="编程代码提示词手册.html">编程代码提示词手册</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>

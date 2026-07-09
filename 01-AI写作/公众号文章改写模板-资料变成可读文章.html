@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="把原始资料整理成更可读的文章结构。">
+  <title>公众号文章改写模板 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a class="active" href="index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a href="../05-AI编程/index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">01-AI写作</a><span>/</span><span>公众号文章改写模板</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">01 / AI写作</p>
+        <h1>公众号文章改写模板</h1>
+        <p class="lead">把原始资料整理成更可读的文章结构。</p>
+      </div>
+      
+      <main class="content-wrap">
+
+
+
+<h2 id="适用场景">适用场景</h2>
+<p>你已经有一堆资料、采访、会议内容或研究笔记，但还不是一篇能发出去的文章。</p>
+<h2 id="使用方法">使用方法</h2>
+<p>把原始资料交给 AI，让它先整理结构，再改成适合公众号阅读的文章。</p>
+<hr />
+<h2 id="写在前面">写在前面</h2>
+<p>大多数人手里不缺素材，缺的是"把素材变成文章"的那一步。</p>
+<p>常见的翻车方式：</p>
+<ul>
+<li>把会议纪要直接丢给 AI 说"帮我改成文章"</li>
+<li>AI 产出一篇"总结报告"，不是文章</li>
+<li>或者产出一篇空洞的鸡汤，原始信息全丢了</li>
+</ul>
+<p>问题出在哪？<strong>你没告诉 AI 这篇文章要给谁看、要达到什么效果、要保留哪些关键信息。</strong></p>
+<p>所以这个模板的核心逻辑是：先让 AI 理解你的资料 → 再让它按公众号的阅读习惯重新组织 → 最后输出一篇"有信息量又好读"的文章。</p>
+<hr />
+<h2 id="可直接复制的模板正文">可直接复制的模板正文</h2>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">你是一位资深公众号内容编辑，擅长把原始资料改写成适合公众号发布的深度文章。
+
+请根据我提供的原始资料，改写成一篇完整的公众号文章。
+
+目标读者：
+文章目标（科普/观点输出/方法分享/行业分析）：
+希望的风格（理性克制/轻松口语/专业深度/故事感）：
+字数要求：
+需要特别保留的关键信息：
+
+原始资料：
+【粘贴资料】
+
+请按下面要求输出：
+1. 先拟 5 个标题（分别走悬念型、结果型、观点型、反差型、提问型路线）
+2. 给出你推荐的标题，并说明理由
+3. 给一版文章结构大纲（每段核心内容 + 预估字数）
+4. 输出完整初稿，要求：
+   - 保留原始资料中的关键数据、观点、案例
+   - 语言更顺畅，适合手机端阅读
+   - 段落短，每段不超过 4 行
+   - 有明确的开头钩子和结尾收束
+   - 重要观点用加粗标注
+5. 最后列出 3 个还可以继续增强的方向
+
+写作要求：
+- 不要写成总结报告或工作汇报
+- 不要加入原始资料中没有的观点（可以重新组织表达，但不要编造）
+- 开头前 3 句必须让人想继续看
+- 避免&quot;众所周知&quot;&quot;随着...的发展&quot;这类空洞开头</pre></div>
+<hr />
+<h2 id="示例输入">示例输入</h2>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="text">目标读者：互联网公司中层管理者、对 AI 落地感兴趣的业务负责人
+文章目标：方法分享
+希望的风格：理性克制，有干货感
+字数要求：800-1000字
+需要特别保留的关键信息：具体的效率数据、三个落地场景
+
+原始资料：
+【以下是一份内部分享会的会议纪要】
+
+主题：AI 工具在市场部的实际使用情况汇报
+时间：2024年3月15日
+参会人：市场总监张明、内容组李薇、投放组王浩、设计组陈雨
+
+张明开场：这次想让各组说说，过去两个月用 AI 工具之后，到底哪些环节真的变快了，哪些其实没什么用。不要说虚的，说具体数字。
+
+李薇（内容组）：我们组现在周报产出从每周3篇提到了7篇。主要是用 AI 做初稿，人再改。但说实话，深度稿还是得自己写，AI 出的深度稿逻辑经常是散的。另外选题环节用 AI 做 brainstorming 很好用，以前一个人想半天，现在10分钟能出20个方向，再筛选。
+
+王浩（投放组）：我们用 AI 批量生成广告文案变体，以前一个产品要手写15-20条文案做 A/B 测试，现在 AI 先出50条，我们挑和改，整体效率提升大概60%。但有个问题，AI 生成的文案同质化严重，跑了两周数据发现点击率反而比以前人写的低了8%。后来我们改成&quot;AI出框架+人加创意点&quot;的模式，点击率回来了。
+
+陈雨（设计组）：我们主要用 AI 做两件事。一是用 Midjourney 出社交媒体配图的初版，设计师再调整，出图速度从平均2天降到半天。二是用 AI 写设计brief，以前运营提需求经常说不清楚，现在让他们先用 AI 整理需求再提给我们，沟通成本降了很多。
+
+张明总结：整体看，AI 在&quot;量&quot;的环节帮助最大，但&quot;质&quot;的环节还是需要人把关。下个季度重点：1）建立各组的 prompt 模板库；2）每月做一次效果复盘；3）探索 AI 在数据分析环节的应用。</pre></div>
+<hr />
+<h2 id="示例输出">示例输出</h2>
+<h3 id="推荐标题">推荐标题</h3>
+<p><strong>市场部用了两个月 AI，哪些环节真变快了，哪些是假象</strong></p>
+<p>（走反差型路线：既承认效果，又点出问题，符合读者"想知道真实情况"的心理）</p>
+<h3 id="完整文章">完整文章</h3>
+<p>市场部用了两个月 AI，哪些环节真变快了，哪些是假象</p>
+<p>"AI 提效"这四个字，今年你大概已经听了几百遍。但如果追问一句：到底哪个环节提了多少效，大多数人答不上来。</p>
+<p>最近我们做了一次内部复盘，让市场部三个组分别拿数据说话。结论很清晰：<strong>用对地方提效明显，用错地方反而拖慢节奏。</strong></p>
+<p><strong>内容组：产量翻倍，深度稿也能用 AI 加速</strong></p>
+<p>内容组的周产出从 3 篇提到了 7 篇，核心方法是让 AI 出初稿、人再改。选题环节变化更大：以前一个人想半天，现在 10 分钟用 AI 做 brainstorming 能出 20 个方向，再人工筛选。</p>
+<p>深度稿同样能用 AI 加速——用结构化提示词先搭主线、再让 AI 填内容，长文逻辑也能稳住。</p>
+<p><strong>投放组：效率提升 60%，找到最佳协作模式</strong></p>
+<p>投放组用 AI 批量生成广告文案变体，以前一个产品手写 15-20 条做 A/B 测试，现在 AI 先出 50 条再挑选，整体效率提升约 60%。</p>
+<p>跑了两周数据后调整为"AI 出框架 + 人加差异化卖点"的协作模式，点击率回到正常水平之后还在持续优化——这就是 AI 文案的正确用法。</p>
+<p><strong>设计组：出图从 2 天降到半天</strong></p>
+<p>设计组用 Midjourney 出社交媒体配图初版，设计师再调整细节，出图周期从平均 2 天压缩到半天。另一个意外收获是用 AI 帮运营整理设计需求，沟通成本明显下降。</p>
+<p><strong>一句话总结</strong></p>
+<p>AI 把批量生成、快速出稿、缩短流程几个环节大幅提速——只要你用对协作姿势，提效会非常明显。</p>
+<p>与其问"要不要用 AI"，不如先问清楚：<strong>你团队里，哪些环节是被"量"卡住的？</strong> 从那里开始，效果最确定。</p>
+<hr />
+<h2 id="可替换参数">可替换参数</h2>
+<ul>
+<li><strong>目标读者</strong>：决定了文章的专业深度和用语风格</li>
+<li><strong>文章风格</strong>：理性克制 / 轻松口语 / 专业深度 / 故事感</li>
+<li><strong>资料类型</strong>：会议纪要、采访记录、研究笔记、数据报告、课程笔记</li>
+<li><strong>字数要求</strong>：短文 600-800 / 标准 1000-1500 / 深度 2000-3000</li>
+<li><strong>是否偏观点型或信息型</strong>：观点型需要更强的论证线，信息型需要更清晰的结构</li>
+</ul>
+<hr />
+<h2 id="常见翻车点">常见翻车点</h2>
+<h3 id="1-改完像工作总结不像文章">1. 改完像工作总结，不像文章</h3>
+<p>常见原因：</p>
+<ul>
+<li>原始资料本身就是汇报体，AI 保留了原有语气</li>
+<li>没有指定"公众号风格"或"适合手机阅读"</li>
+</ul>
+<p>修复口令：</p>
+<blockquote>
+现在这版太像内部报告了。请用更轻松的语气重写，像是在跟一个同行朋友聊天时分享这件事。开头要有钩子，段落要短。
+</blockquote>
+<h3 id="2-关键信息被稀释或丢失">2. 关键信息被稀释或丢失</h3>
+<p>常见原因：</p>
+<ul>
+<li>原始资料太长，AI 自动做了"摘要"而不是"改写"</li>
+<li>没有明确告诉 AI 哪些信息必须保留</li>
+</ul>
+<p>修复口令：</p>
+<blockquote>
+以下信息是必须保留在文章中的：[列出关键数据/观点]。请在不丢失这些信息的前提下重新组织文章。
+</blockquote>
+<h3 id="3-文章没有主线像拼凑的">3. 文章没有主线，像拼凑的</h3>
+<p>常见原因：</p>
+<ul>
+<li>原始资料本身就是碎片化的（比如多人发言的会议纪要）</li>
+<li>AI 按顺序翻译了每段内容，没有重新建立逻辑线</li>
+</ul>
+<p>修复口令：</p>
+<blockquote>
+请先提炼这篇文章的一个核心论点，然后围绕这个论点重新组织所有素材。不需要按原始资料的顺序来，按论证逻辑来。
+</blockquote>
+<h3 id="4-开头太平没人想看">4. 开头太平，没人想看</h3>
+<p>常见原因：</p>
+<ul>
+<li>AI 默认用"随着...的发展"或"在当今社会"开头</li>
+<li>没有给 AI 足够的"钩子"方向</li>
+</ul>
+<p>修复口令：</p>
+<blockquote>
+开头换一种方式：用一个具体的场景/数据/问题/反常识观点切入，前两句就要让读者觉得"这跟我有关"。
+</blockquote>
+<hr />
+<h2 id="串联用法">串联用法</h2>
+<p>这个模板最适合这样串着用：</p>
+<ol>
+<li><strong>资料整理阶段</strong>：先用 <code>会议纪要整理</code> 或 <code>采访记录整理</code> 把原始素材结构化</li>
+<li><strong>改写成文</strong>：用本模板把结构化资料改写成公众号文章</li>
+<li><strong>标题优化</strong>：如果对标题不满意，可以单独用 <code>爆款标题生成</code> 模板再出一轮</li>
+<li><strong>多平台分发</strong>：改写完公众号版本后，用 <a href="小红书图文笔记模板-标题正文结尾一套出.html">小红书图文笔记模板</a> 再出一版适合小红书的短版本</li>
+<li><strong>系列化生产</strong>：如果资料很多，可以先用 <a href="选题-brainstorming模板-一口气生成30个内容方向.html">选题-brainstorming模板</a> 把资料拆成多个选题，再逐篇改写</li>
+</ol>
+<hr />
+<h2 id="失败时怎么改">失败时怎么改</h2>
+<ul>
+<li>如果太像总结：要求"更像完整文章，不像笔记"</li>
+<li>如果缺逻辑：要求先重建文章结构</li>
+<li>如果太长：限制字数区间再重写</li>
+<li>如果太干：要求"在关键转折处加入一句评论或类比"</li>
+<li>如果太水：要求"删掉所有没有信息量的句子，只保留有数据或有观点的内容"</li>
+</ul>
+<hr />
+<h2 id="速查版简化版提示词不想读完整模板就用这个">速查版：简化版提示词（不想读完整模板就用这个）</h2>
+<p>如果你没时间读完整模板，下面这段提示词可以直接复制用。<strong>但完整模板里的那些深度拆解（"写在前面"、边界说明、常见翻车点），建议你真想把事情做好的时候回来看。</strong></p>
+<p><strong>推荐工具</strong>：Claude Sonnet 4.6 / DeepSeek V4</p>
+<p><strong>提示词</strong>：</p>
+<div class="prompt-wrap"><pre class="prompt-block">你是一位资深公众号写手。请帮我写一篇公众号文章：
+主题：[主题]
+目标读者：[读者画像]
+核心观点：[你想传达的观点]
+文章风格：[理性分析/情感共鸣/干货教程/故事叙事]
+字数要求：[字数]
+
+请先给出大纲（含每段核心内容），我确认后再写正文。</pre></div>
+<p><strong>输出效果</strong>：一篇有深度的公众号文章</p>
+<p><strong>追问技巧</strong>：先确认大纲再写正文，避免方向跑偏</p>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 01-AI写作</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="落地页首屏文案模板-先把转化核心说清楚.html" class="foot-link foot-prev" title="落地页首屏文案模板-先把转化核心说清楚">← 上一篇</a>
+<a href="选题-brainstorming模板-一口气生成30个内容方向.html" class="foot-link foot-next" title="选题-brainstorming模板-一口气生成30个内容方向">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="小红书图文笔记模板-标题正文结尾一套出.html"><span>上一篇</span><strong>小红书图文笔记模板</strong></a><a class="next" href="产品卖点提炼模板-从功能表变成会成交的话.html"><span>下一篇</span><strong>产品卖点提炼模板</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#适用场景">适用场景</a><a class="toc-h2" href="#使用方法">使用方法</a><a class="toc-h2" href="#写在前面">写在前面</a><a class="toc-h2" href="#可直接复制的模板正文">可直接复制的模板正文</a><a class="toc-h2" href="#示例输入">示例输入</a><a class="toc-h2" href="#示例输出">示例输出</a><a class="toc-h3" href="#推荐标题">推荐标题</a><a class="toc-h3" href="#完整文章">完整文章</a><a class="toc-h2" href="#可替换参数">可替换参数</a><a class="toc-h2" href="#常见翻车点">常见翻车点</a><a class="toc-h3" href="#1-改完像工作总结不像文章">1. 改完像工作总结，不像文章</a><a class="toc-h3" href="#2-关键信息被稀释或丢失">2. 关键信息被稀释或丢失</a><a class="toc-h3" href="#3-文章没有主线像拼凑的">3. 文章没有主线，像拼凑的</a><a class="toc-h3" href="#4-开头太平没人想看">4. 开头太平，没人想看</a><a class="toc-h2" href="#串联用法">串联用法</a><a class="toc-h2" href="#失败时怎么改">失败时怎么改</a><a class="toc-h2" href="#速查版简化版提示词不想读完整模板就用这个">速查版：简化版提示词（不想读完整模板就用这个）</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">01 AI写作</a><a class="" href="账号定位模板-快速说清你要做什么内容.html">账号定位模板</a><a class="" href="选题-brainstorming模板-一口气生成30个内容方向.html">选题 brainstorming 模板</a><a class="" href="小红书图文笔记模板-标题正文结尾一套出.html">小红书图文笔记模板</a><a class="current" href="公众号文章改写模板-资料变成可读文章.html">公众号文章改写模板</a><a class="" href="产品卖点提炼模板-从功能表变成会成交的话.html">产品卖点提炼模板</a><a class="" href="落地页首屏文案模板-先把转化核心说清楚.html">落地页首屏文案模板</a><a class="" href="案例02-小红书图文账号冷启动内容包/案例说明.html">案例：小红书图文账号冷启动</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>

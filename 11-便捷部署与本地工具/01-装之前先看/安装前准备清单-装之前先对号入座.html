@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="装工具前先确认系统、空间、网络和权限。">
+  <title>安装前准备清单 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../../index.html">首页</a>
+    <a href="../../index.html#modules">模块</a>
+    <a href="../../内容声明.html">内容声明</a>
+    <a href="../../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a href="../../05-AI编程/index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a class="active" href="../index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../../index.html">首页</a><span>/</span><a href="../index.html">11-便捷部署与本地工具</a><span>/</span><span>安装前准备清单</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">11 / 便捷部署与本地工具</p>
+        <h1>安装前准备清单</h1>
+        <p class="lead">装工具前先确认系统、空间、网络和权限。</p>
+      </div>
+      <div class="notice-card"><strong>使用提醒</strong><p>本页内容用于学习和实践参考。涉及平台规则、账号安全、版权、隐私、费用或商业结果的部分，请以官方说明和你的实际情况为准。</p></div>
+      <main class="content-wrap">
+
+
+
+<blockquote>
+别上来就装！先对号入座，确认你满足条件再动手。可以帮你避开 80% 的安装失败。
+</blockquote>
+<hr />
+<h2 id="通用准备所有工具都适用">通用准备（所有工具都适用）</h2>
+<p>装任何工具之前，先把这几件事确认好：</p>
+<ul>
+<li>[ ] 你的电脑是什么系统？（Windows/Mac/Linux）</li>
+<li>[ ] C 盘（或系统盘）剩余空间够吗？（建议至少 20GB 空闲）</li>
+<li>[ ] 你的网络能正常下载吗？（部分工具需要联网下载模型，几个 GB 很正常）</li>
+<li>[ ] 你的电脑是公司/学校配的吗？（受管控设备可能装不了）</li>
+</ul>
+<hr />
+<h2 id="各工具详细清单">各工具详细清单</h2>
+<h3 id="1-lm-studio">1. LM Studio</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>检查项</th>
+<th>要求</th>
+<th>怎么看/怎么做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>操作系统</td>
+<td>Windows 10/11、macOS 13+、Linux Ubuntu 20.04+</td>
+<td>右键"此电脑"→属性</td>
+</tr>
+<tr>
+<td>磁盘空间</td>
+<td>软件本身 500MB，<strong>每个模型 3-10GB</strong></td>
+<td>建议预留 30GB</td>
+</tr>
+<tr>
+<td>内存</td>
+<td>最低 8GB，推荐 16GB+</td>
+<td>任务管理器→性能</td>
+</tr>
+<tr>
+<td>需要 Docker？</td>
+<td>❌ 不需要</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 Python？</td>
+<td>❌ 不需要</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 CUDA？</td>
+<td>❌ 不需要（有 NVIDIA 显卡会自动加速）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要联网？</td>
+<td>✅ 下载模型时需要，使用时不需要</td>
+<td>—</td>
+</tr>
+<tr>
+<td>预计下载时间</td>
+<td>软件 5 分钟 + 模型下载 10-60 分钟（看网速）</td>
+<td>国内用户建议用 hf-mirror 加速</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>安装前特别提醒：</strong></p>
+<ul>
+<li>模型下载是最大的时间黑洞。建议先下一个小模型（2-3GB）试通流程，再下大的。</li>
+<li>macOS M 系列芯片用户优先推荐，体验比同配置 Windows 好很多。</li>
+</ul>
+<hr />
+<h3 id="2-comfyui">2. ComfyUI</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>检查项</th>
+<th>要求</th>
+<th>怎么看/怎么做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>操作系统</td>
+<td>Windows 10/11、macOS、Linux</td>
+<td>—</td>
+</tr>
+<tr>
+<td>磁盘空间</td>
+<td>软件 2-5GB，<strong>每个大模型 2-7GB，ControlNet 几百 MB</strong></td>
+<td>建议预留 50GB+</td>
+</tr>
+<tr>
+<td>显存</td>
+<td><strong>最低 4GB，推荐 6GB+</strong>（NVIDIA 显卡）</td>
+<td>任务管理器→性能→GPU</td>
+</tr>
+<tr>
+<td>内存</td>
+<td>最低 16GB，推荐 32GB</td>
+<td>任务管理器→性能</td>
+</tr>
+<tr>
+<td>需要 Docker？</td>
+<td>❌ 不需要（Portable 版解压即用）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 Python？</td>
+<td>❌ Portable 版不需要（内置了）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 CUDA？</td>
+<td>✅ 需 NVIDIA 显卡 + 驱动（AMD 显卡兼容性差）</td>
+<td>NVIDIA 官网下载驱动</td>
+</tr>
+<tr>
+<td>需要联网？</td>
+<td>✅ 首次下载模型和自定义节点时需要</td>
+<td>—</td>
+</tr>
+<tr>
+<td>预计下载时间</td>
+<td>只装软件 15 分钟，加模型 1-3 小时</td>
+<td>模型很大，建议睡前挂机下</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>安装前特别提醒：</strong></p>
+<ul>
+<li>如果你用的是 AMD 显卡或 Intel 显卡，ComfyUI 也能跑但得多折腾，不推荐新手。</li>
+<li>秋叶整合包对中文用户最友好，但文件很大（10GB+），网络慢的要有耐心。</li>
+<li>Flux 模型需要 12GB+ 显存才能跑完整版，6GB 显存只能跑 FP8 量化版。</li>
+</ul>
+<hr />
+<h3 id="3-ollama">3. Ollama</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>检查项</th>
+<th>要求</th>
+<th>怎么看/怎么做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>操作系统</td>
+<td>Windows 10/11、macOS、Linux</td>
+<td>ollama.com 下载</td>
+</tr>
+<tr>
+<td>磁盘空间</td>
+<td>软件很小（几百 MB），<strong>模型每个 2-10GB</strong></td>
+<td>建议预留 30GB</td>
+</tr>
+<tr>
+<td>内存</td>
+<td>最低 8GB，推荐 16GB</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 Docker？</td>
+<td>❌ 不需要（也可以 Docker 方式装）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 Python？</td>
+<td>❌ 不需要</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 CUDA？</td>
+<td>❌ 不需要（有 NVIDIA 显卡会自动用）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要联网？</td>
+<td>✅ 下载模型时需要，运行后不需要</td>
+<td>—</td>
+</tr>
+<tr>
+<td>预计下载时间</td>
+<td>软件 2 分钟 + 模型下载 10-60 分钟</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>安装前特别提醒：</strong></p>
+<ul>
+<li>Ollama 是命令行工具，没有图形界面。装完后在终端/CMD 里输入 <code>ollama run qwen2.5:7b</code> 就能用。</li>
+<li>如果你想用网页界面，需要另外装 Open WebUI 或 LobeChat 来连接 Ollama。</li>
+<li>Ollama 默认把模型存 C 盘，如果 C 盘空间紧张，安装后需要改模型存储位置。</li>
+</ul>
+<hr />
+<h3 id="4-dify">4. Dify</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>检查项</th>
+<th>要求</th>
+<th>怎么看/怎么做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>操作系统</td>
+<td>Windows 10/11（需 WSL2）、macOS、Linux</td>
+<td>Windows 用户先装 WSL2</td>
+</tr>
+<tr>
+<td>磁盘空间</td>
+<td>软件 + 容器约 5GB，<strong>知识库文件另算</strong></td>
+<td>建议预留 20GB</td>
+</tr>
+<tr>
+<td>内存</td>
+<td><strong>最低 8GB，推荐 16GB+</strong>（Docker 很吃内存）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 Docker？</td>
+<td>✅ <strong>必须装 Docker Desktop 或 Docker Compose</strong></td>
+<td>docker.com 下载</td>
+</tr>
+<tr>
+<td>需要 Python？</td>
+<td>❌ 不需要（Docker 里自带）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 CUDA？</td>
+<td>❌ 不需要（Dify 自己不跑模型）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 API Key？</td>
+<td>✅ <strong>必须准备至少一个模型 API Key</strong></td>
+<td>OpenAI/Claude/国产模型等</td>
+</tr>
+<tr>
+<td>预计下载时间</td>
+<td>Docker 镜像拉取 20-60 分钟</td>
+<td>国内网络可能很慢</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>安装前特别提醒：</strong></p>
+<ul>
+<li>Windows 用户必须先装 WSL2 + Docker Desktop，光这一步就可能折腾半小时。</li>
+<li>Dify 是"调度器"，不提供 AI 能力。没有 API Key 它就是空壳。</li>
+<li>Docker 镜像拉取国内经常超时，建议提前配置 Docker 镜像加速器。</li>
+<li>启动后别急，它要拉 5-8 个容器，首次启动可能需要 5-10 分钟。</li>
+</ul>
+<hr />
+<h3 id="5-n8n">5. n8n</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>检查项</th>
+<th>要求</th>
+<th>怎么看/怎么做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>操作系统</td>
+<td>Windows 10/11（需 WSL2）、macOS、Linux</td>
+<td>—</td>
+</tr>
+<tr>
+<td>磁盘空间</td>
+<td>软件 + 容器约 3GB</td>
+<td>建议预留 10GB</td>
+</tr>
+<tr>
+<td>内存</td>
+<td><strong>最低 8GB，推荐 16GB+</strong>（AI Starter Kit 含 Ollama）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 Docker？</td>
+<td>✅ <strong>必须装 Docker Desktop 或 Docker Compose</strong></td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 Python？</td>
+<td>❌ 不需要</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 CUDA？</td>
+<td>❌ 不需要（n8n 自己不跑模型）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 API Key？</td>
+<td>✅ 按实际需求（接 Gmail/飞书等需要各自授权）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>预计下载时间</td>
+<td>Docker 镜像拉取 20-40 分钟</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>安装前特别提醒：</strong></p>
+<ul>
+<li>AI Starter Kit 会同时启动 n8n + Ollama + 向量数据库，内存不够 16GB 不建议装 Kit 版本。</li>
+<li>如果你只是想体验 n8n 的工作流功能，可以先注册 n8n 的在线版（app.n8n.cloud），不用本地装。</li>
+<li>改 <code>.env</code> 文件里的默认密码！不改有安全风险。</li>
+</ul>
+<hr />
+<h3 id="6-iopaint">6. IOPaint</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>检查项</th>
+<th>要求</th>
+<th>怎么看/怎么做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>操作系统</td>
+<td>Windows 10/11、macOS、Linux</td>
+<td>—</td>
+</tr>
+<tr>
+<td>磁盘空间</td>
+<td>软件 + 模型约 2GB</td>
+<td>建议预留 5GB</td>
+</tr>
+<tr>
+<td>内存</td>
+<td>最低 4GB，推荐 8GB</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 Docker？</td>
+<td>❌ 不需要</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 Python？</td>
+<td>✅ <strong>需要 Python 3.10+</strong></td>
+<td>python.org 下载</td>
+</tr>
+<tr>
+<td>需要 CUDA？</td>
+<td>❌ 不需要（CPU 就能跑 LaMa 模型）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要联网？</td>
+<td>✅ 首次 pip 安装时需要</td>
+<td>—</td>
+</tr>
+<tr>
+<td>预计下载时间</td>
+<td>pip 安装 5-10 分钟</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>安装前特别提醒：</strong></p>
+<ul>
+<li>最省事的安装方式：先装 Python 3.10+，然后一行命令 <code>pip install iopaint</code>。</li>
+<li>LaMa 模型在 CPU 上去水印几秒就搞定，不挑配置。只有用 SD 修复才需要 GPU。</li>
+<li>如果你连 Python 都不想装，可以用在线版 IOPaint（iopaint.com）。</li>
+</ul>
+<hr />
+<h3 id="7-facefusion">7. FaceFusion</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>检查项</th>
+<th>要求</th>
+<th>怎么看/怎么做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>操作系统</td>
+<td>Windows 10/11、macOS、Linux</td>
+<td>—</td>
+</tr>
+<tr>
+<td>磁盘空间</td>
+<td>安装包 2-3GB，模型 1-2GB</td>
+<td>建议预留 10GB</td>
+</tr>
+<tr>
+<td>内存</td>
+<td>最低 8GB，推荐 16GB</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 Docker？</td>
+<td>❌ 不需要</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 Python？</td>
+<td>✅ Windows 一键安装包不需要，源码安装需要 Python 3.12</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要 CUDA？</td>
+<td>❌ 不需要（CPU 也能跑，有 NVIDIA 显卡会自动加速）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>需要联网？</td>
+<td>✅ 首次运行需下载模型文件（1-2GB）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>预计下载时间</td>
+<td>安装包下载 10-30 分钟（2-3GB）</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>安装前特别提醒：</strong></p>
+<ul>
+<li>推荐 Windows 用户用一键安装包（<code>facefusion_win_installer.exe</code>），不用折腾 Python。</li>
+<li>CPU 模式换一张脸约 30 秒-2 分钟，视频换脸需要耐心。</li>
+<li>首次运行会自动下载模型，如果网络慢可以参考文档里的国内镜像。</li>
+</ul>
+<hr />
+<h2 id="小结判断优先级">小结：判断优先级</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你的情况</th>
+<th>推荐先装</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>电脑配置低（8GB 内存，无独显）</td>
+<td>IOPaint → LM Studio（小模型）</td>
+</tr>
+<tr>
+<td>配置中等（16GB 内存，6GB 显存）</td>
+<td>LM Studio → IOPaint → ComfyUI</td>
+</tr>
+<tr>
+<td>配置好（32GB 内存，12GB 显存）</td>
+<td>随意，都能装</td>
+</tr>
+<tr>
+<td>Windows 不想折腾 Docker</td>
+<td>跳过 Dify 和 n8n，先用在线版</td>
+</tr>
+<tr>
+<td>只想体验，不想装一堆东西</td>
+<td>用在线服务即可，本地部署不是必须的</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+📅 本文档最后更新：2026年5月
+</blockquote>
+</main>
+
+<nav class="footer-nav">
+<a href="../index.html" class="foot-link foot-module">⬅ 返回 11-便捷部署与本地工具</a>
+<a href="../../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="../../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="../index.html"><span>上一篇</span><strong>11 便捷部署与本地工具</strong></a><a class="next" href="硬件要求总表-你的电脑能不能跑.html"><span>下一篇</span><strong>硬件要求总表</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#通用准备所有工具都适用">通用准备（所有工具都适用）</a><a class="toc-h2" href="#各工具详细清单">各工具详细清单</a><a class="toc-h3" href="#1-lm-studio">1. LM Studio</a><a class="toc-h3" href="#2-comfyui">2. ComfyUI</a><a class="toc-h3" href="#3-ollama">3. Ollama</a><a class="toc-h3" href="#4-dify">4. Dify</a><a class="toc-h3" href="#5-n8n">5. n8n</a><a class="toc-h3" href="#6-iopaint">6. IOPaint</a><a class="toc-h3" href="#7-facefusion">7. FaceFusion</a><a class="toc-h2" href="#小结判断优先级">小结：判断优先级</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="../index.html">11 便捷部署与本地工具</a><a class="current" href="安装前准备清单-装之前先对号入座.html">安装前准备清单</a><a class="" href="硬件要求总表-你的电脑能不能跑.html">硬件要求总表</a><a class="" href="常见安装报错手册-遇到问题先看这里.html">常见安装报错手册</a><a class="" href="../02-一键部署（推荐）/LM Studio本地模型指南.html">LM Studio 本地模型指南</a><a class="" href="../05-工具选型与中转方案/AI工具速查表-有梯子没梯子都能用.html">AI 工具速查表</a><a class="" href="../05-工具选型与中转方案/AI工具横向对比与选型指南.html">AI 工具横向对比与选型</a><a class="" href="../06-官方资源与下载/官方资源链接汇总-所有工具源头都在这里.html">官方资源链接汇总</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../../assets/js/main.js"></script>
+<script src="../../assets/js/search.js"></script>
+<script src="../../assets/js/copy.js"></script>
+</body>
+</html>

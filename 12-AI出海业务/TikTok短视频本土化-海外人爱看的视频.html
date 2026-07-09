@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="把脚本、画面和声音调成海外用户更熟悉的样子。">
+  <title>TikTok 短视频本土化 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a href="../05-AI编程/index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a class="active" href="index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">12-AI出海业务</a><span>/</span><span>TikTok 短视频本土化</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">12 / AI出海业务</p>
+        <h1>TikTok 短视频本土化</h1>
+        <p class="lead">把脚本、画面和声音调成海外用户更熟悉的样子。</p>
+      </div>
+      <div class="notice-card"><strong>使用提醒</strong><p>本页内容用于学习和实践参考。涉及平台规则、账号安全、版权、隐私、费用或商业结果的部分，请以官方说明和你的实际情况为准。</p></div>
+      <main class="content-wrap">
+
+
+
+<blockquote>
+📅 2026 年 5 月
+TikTok 是中国创作者出海最容易的入口——比 Amazon 门槛低、比独立站启动快。但中国短视频套路直接搬到 TikTok 美国/欧洲，10 个有 9 个会扑街。这一篇讲 AI 怎么帮你做"本土化"——脚本、画面、音乐、剪辑，全套换成海外人爱看的样子。
+</blockquote>
+<hr />
+<h2 id="一中国短视频套路-vs-海外短视频套路">一、中国短视频套路 vs 海外短视频套路</h2>
+<p><strong>别再问"我用抖音那套搬到 TikTok 行不行"——大部分情况下不行。</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>抖音 / 国内</th>
+<th>TikTok 美国 / 欧洲</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>开头</strong></td>
+<td>标题党、字幕轰炸、强信息密度</td>
+<td>"POV:" "Wait until you see..." 慢节奏钩子</td>
+</tr>
+<tr>
+<td><strong>节奏</strong></td>
+<td>1-2 秒一个切换，密集卡点</td>
+<td>3-5 秒一个镜头，留白多</td>
+</tr>
+<tr>
+<td><strong>配音</strong></td>
+<td>普通话播报感强，像新闻联播</td>
+<td>自然口语化、带点 vlog 感、甚至刻意松弛</td>
+</tr>
+<tr>
+<td><strong>画面</strong></td>
+<td>高饱和、强滤镜、大字幕</td>
+<td>低饱和、自然光、字幕简洁</td>
+</tr>
+<tr>
+<td><strong>结尾</strong></td>
+<td>"点赞收藏关注" 直接喊</td>
+<td>"What do you think?" 开放式问句引评论</td>
+</tr>
+<tr>
+<td><strong>时长</strong></td>
+<td>15-60 秒最常见</td>
+<td>20-90 秒，深度内容到 3 分钟也有</td>
+</tr>
+<tr>
+<td><strong>音乐</strong></td>
+<td>DJ 卡点、电子节拍</td>
+<td>Indie/Pop/Trending sound 为主</td>
+</tr>
+<tr>
+<td><strong>审美关键词</strong></td>
+<td>精致、华丽、网红感</td>
+<td>真实、松弛、随手感（the "raw" aesthetic）</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+💡 <strong>核心区别一句话</strong>：抖音短视频是"信息轰炸 + 强情绪"，TikTok 是"生活感 + 轻情绪"。你直接搬抖音爆款，老外刷过去会觉得"这视频好用力，吵"。
+</blockquote>
+<hr />
+<h2 id="二tiktok-美国-欧洲-东南亚的不同流量逻辑">二、TikTok 美国 / 欧洲 / 东南亚的不同流量逻辑</h2>
+<p><strong>别把"海外"当一个市场。</strong> 至少分三个区：</p>
+<h3 id="美国-加拿大">美国 / 加拿大</h3>
+<ul>
+<li><strong>审美</strong>：randomcore、authentic、anti-aesthetic（越像随手拍越火）</li>
+<li><strong>常爆话题</strong>：DTC 好物开箱、餐厅试吃、生活 hack、ADHD/打工人共鸣</li>
+<li><strong>平均时长</strong>：30-60 秒</li>
+<li><strong>黄金发布时间</strong>：美东时间 18:00-22:00 / 中国时间 7:00-11:00（次日）</li>
+<li><strong>变现</strong>：TikTok Shop（已开放）、Affiliate、引流到独立站</li>
+</ul>
+<h3 id="西欧英国-德国-法国">西欧（英国 / 德国 / 法国）</h3>
+<ul>
+<li><strong>审美</strong>：比美国更克制，slow-life、minimal、欧洲咖啡馆感</li>
+<li><strong>常爆话题</strong>：旅行 vlog、可持续生活、复古风、英式幽默</li>
+<li><strong>审美避雷</strong>：过度炫富、过度卡点都会扣分</li>
+<li><strong>变现</strong>：TikTok Shop（英国已开放）、品牌合作</li>
+</ul>
+<h3 id="东南亚印尼-马来-越南-泰国">东南亚（印尼 / 马来 / 越南 / 泰国）</h3>
+<ul>
+<li><strong>审美</strong>：跟国内更接近，可以大字幕、强情绪、夸张表演</li>
+<li><strong>常爆话题</strong>：美食、便宜好物、家庭日常、宗教生活</li>
+<li><strong>优势</strong>：中国卖家最容易做的市场，平台审核相对宽松</li>
+<li><strong>变现</strong>：TikTok Shop（印尼/马来/泰国/越南都开放）</li>
+</ul>
+<blockquote>
+⚠️ <strong>东南亚陷阱</strong>：印尼禁过 TikTok Shop 一阵子（2023 年），后来跟 Tokopedia 合并恢复。规则一直在变，要持续看官方公告。
+</blockquote>
+<hr />
+<h2 id="三ai-帮你本土化的三个层面">三、AI 帮你本土化的三个层面</h2>
+<h3 id="层面-1文案本土化脚本-字幕">层面 1：文案本土化（脚本 + 字幕）</h3>
+<p>中国脚本 → AI 改写成 TikTok 调性 → 配上海外人爱用的字幕风格。</p>
+<h3 id="层面-2画面本土化">层面 2：画面本土化</h3>
+<p>国内出图工具（即梦/可灵）默认偏中式审美 → 用提示词技巧扭转 → 出符合海外审美的画面。</p>
+<h3 id="层面-3声音本土化">层面 3：声音本土化</h3>
+<p>中文配音 → 翻译成英文 → 用 ElevenLabs / 海外配音工具生成自然英文配音。</p>
+<p>下面分别讲怎么做。</p>
+<hr />
+<h2 id="四文案本土化用-ai-写-tiktok-英文脚本">四、文案本土化：用 AI 写 TikTok 英文脚本</h2>
+<h3 id="提示词模板核心模板多场景通用">提示词模板（核心模板，多场景通用）</h3>
+<div class="prompt-wrap"><pre class="prompt-block">You are a TikTok scriptwriter for a brand targeting [US / UK / SEA] audience aged [范围].
+
+Write a [15s / 30s / 60s] TikTok script for the following:
+
+Product / topic: [产品或话题]
+Goal of this video: [视频目的：awareness / conversion / engagement]
+Hook style: [POV / question / before-after / shock / story]
+Format: [talking-head / voiceover + b-roll / text-only / skit]
+
+Output structure:
+- Time stamp + scene description (visual)
+- On-screen text (max 8 words per shot)
+- Voiceover or dialogue (conversational, contractions OK)
+- Music suggestion (mood, not specific song)
+- CTA in last 3 seconds (subtle, not &quot;buy now&quot;)
+
+Constraints:
+- First 3 seconds must stop scroll
+- Use lowercase casual style for on-screen text
+- Avoid &quot;Hey TikTok&quot; / &quot;Don&#x27;t forget to like&quot; — outdated
+- Include ONE moment of unexpected pattern interrupt
+- Write voiceover at 6th-grade reading level
+
+After the script, give me:
+- 3 trending hashtag suggestions (specific, not just #fyp)
+- 1 alternative hook variation</pre></div>
+<h3 id="中国脚本-tiktok-脚本对照">中国脚本 → TikTok 脚本对照</h3>
+<p><strong>原中文脚本</strong>（抖音风）：</p>
+<blockquote>
+0-2 秒：（爆破音）"姐妹们！我发现了一个超神的早餐神器！"
+
+2-15 秒：（密集卡点）一边操作一边解说"只要 99 块、3 分钟出餐、5 种口味、刷酸值不高"
+
+15-20 秒：成品展示 + "评论区告诉我你想要哪款！点赞过万出第二期！"
+</blockquote>
+<p><strong>AI 改写后的 TikTok 脚本</strong>（让 Claude 用上面提示词）：</p>
+<blockquote>
+<strong>0-3s</strong> [VISUAL: hands placing the gadget on a wooden counter, morning sunlight]
+[ON-SCREEN TEXT]: i think i found the breakfast cheat code
+[VOICEOVER]: ok so this thing has been sitting on my counter for two weeks and...
+
+<strong>3-10s</strong> [VISUAL: pours batter, closes lid, time-lapse, opens to fluffy waffle]
+[ON-SCREEN TEXT]: pour. close. wait 3 mins.
+[VOICEOVER]: ...it has officially replaced my $14 brunch addiction.
+
+<strong>10-20s</strong> [VISUAL: cutting into waffle, syrup pour, slow chew]
+[ON-SCREEN TEXT]: $13 vs $14 every weekend
+[VOICEOVER]: math is mathing. and yes — the recipe just plain pancake mix.
+
+<strong>20-25s</strong> [VISUAL: lazy POV, eating in bed, dog sneaks in]
+[ON-SCREEN TEXT]: i don't even need to leave bed
+[VOICEOVER]: ...this might be the best $13 i've spent this year.
+
+<strong>25-30s</strong> [VISUAL: gadget on counter, gentle pan]
+[ON-SCREEN TEXT]: linked in bio, you're welcome
+[VOICEOVER]: which flavor should i try next?
+
+<strong>Music</strong>: chill lo-fi indie pop (around 90 BPM)
+<strong>Hashtags</strong>: #breakfasthack #kitchenfinds #amazonfinds
+<strong>Alt hook</strong>: "POV: you finally cancelled your Sunday brunch reservation"
+</blockquote>
+<p><strong>对比能感受到什么</strong>：</p>
+<ul>
+<li>没有 "Hey guys"</li>
+<li>没有 "点赞关注"</li>
+<li>价格用对比（$13 vs $14）替代干巴巴的报价</li>
+<li>"math is mathing" 这种网络流行语 AI 会自然加入</li>
+<li>"you're welcome" 是 TikTok 美国常用结尾梗</li>
+</ul>
+<hr />
+<h2 id="五画面本土化用-ai-出图避免中式审美">五、画面本土化：用 AI 出图避免中式审美</h2>
+<h3 id="国产-ai-出图工具默认偏中式审美">国产 AI 出图工具默认偏中式审美</h3>
+<p>即梦、可灵、豆包出图——你不加任何修饰词，默认会出"中国脸 + 中国家居 + 中国街景"。这不是 bug，是训练数据决定的。</p>
+<p><strong>怎么扭转</strong>：在提示词里<strong>明确指定地域和审美关键词</strong>。</p>
+<h3 id="提示词修饰词速查中海外审美">提示词修饰词速查（中→海外审美）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你想要的画面</th>
+<th>加这些英文关键词</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>美国家居感</td>
+<td>"American suburban home", "wooden countertop", "exposed brick wall", "natural light from large window"</td>
+</tr>
+<tr>
+<td>欧洲咖啡馆感</td>
+<td>"European cafe", "marble round table", "linen fabric", "soft window light"</td>
+</tr>
+<tr>
+<td>TikTok 网红房间感</td>
+<td>"y2k aesthetic", "cluttered desk", "LED strip lights", "shot on iPhone vibe"</td>
+</tr>
+<tr>
+<td>美国超市感</td>
+<td>"American grocery store aisle", "Target shelf style", "fluorescent lighting"</td>
+</tr>
+<tr>
+<td>真实生活感（不像广告）</td>
+<td>"candid", "unposed", "amateur photography", "natural imperfections"</td>
+</tr>
+<tr>
+<td>模特：美国白人</td>
+<td>"Caucasian model", "girl-next-door look", "minimal makeup"</td>
+</tr>
+<tr>
+<td>模特：拉美</td>
+<td>"Latina model, in her late 20s", "warm skin tone", "natural curly hair"</td>
+</tr>
+<tr>
+<td>模特：东南亚</td>
+<td>"Southeast Asian model", "Filipina/Thai/Indonesian features"（具体到国家更准）</td>
+</tr>
+<tr>
+<td>模特：欧洲</td>
+<td>"Northern European features", "British / Scandinavian look"</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="反向避雷词要避免的中式审美关键词">反向避雷词（要避免的中式审美关键词）</h3>
+<p>不要在出海产品图里用：</p>
+<ul>
+<li>❌ "Chinese style", "oriental", "Asian beauty"（除非你做亚文化产品）</li>
+<li>❌ "anime style", "kawaii"（除非目标是宅文化人群）</li>
+<li>❌ "high gloss", "premium luxury feel"（容易出过度修饰的"中式高端假感"）</li>
+<li>❌ "model with porcelain skin"（很容易出网红整容脸）</li>
+</ul>
+<h3 id="一个完整的提示词例子">一个完整的提示词例子</h3>
+<p><strong>目标</strong>：给一个 Amazon 上的便携榨汁杯做主图，目标美国市场。</p>
+<p><strong>提示词</strong>（给 Midjourney 或即梦）：</p>
+<div class="prompt-wrap"><pre class="prompt-block">Product photography of a portable USB-rechargeable juicer cup,
+sitting on a light wooden kitchen counter,
+American suburban home in the background, soft morning light from a window on the left,
+fresh oranges and a green apple beside it, water droplets on the cup,
+shot from 30-degree angle, depth of field, natural shadows,
+clean modern minimalist style, white and neutral tone palette,
+no text, no logo, photorealistic, 8k
+
+--ar 1:1 --style raw</pre></div>
+<p><strong>关键技巧</strong>：</p>
+<ul>
+<li>"American suburban home" 直接锁定地域</li>
+<li>"neutral tone palette" 避免中式高饱和</li>
+<li>"natural shadows" 避免棚拍假感</li>
+<li>"shot from 30-degree angle" 符合 Amazon 主图惯例</li>
+</ul>
+<blockquote>
+💡 <strong>更详细的产品图技巧看《AI 做出海产品图》那一篇</strong>
+</blockquote>
+<hr />
+<h2 id="六声音本土化英文配音怎么做">六、声音本土化：英文配音怎么做</h2>
+<h3 id="工具对比">工具对比</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>英文配音质量</th>
+<th>价格</th>
+<th>国内能用吗</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ElevenLabs</strong></td>
+<td>⭐⭐⭐⭐⭐ 跟真人难分</td>
+<td>免费额度+按量付费</td>
+<td>需要梯子</td>
+</tr>
+<tr>
+<td><strong>CapCut 国际版自带 TTS</strong></td>
+<td>⭐⭐⭐⭐ 够用</td>
+<td>免费</td>
+<td>国际版要梯子</td>
+</tr>
+<tr>
+<td><strong>HeyGen 配音</strong></td>
+<td>⭐⭐⭐⭐ 自然</td>
+<td>付费订阅</td>
+<td>需要梯子</td>
+</tr>
+<tr>
+<td><strong>剪映国内版 AI 朗读</strong></td>
+<td>⭐⭐ 英文有口音</td>
+<td>免费</td>
+<td>国内直接用</td>
+</tr>
+<tr>
+<td><strong>DeepSeek + 自己读</strong></td>
+<td>⭐⭐⭐ 看你英文水平</td>
+<td>免费</td>
+<td>国内直接用</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="推荐路径">推荐路径</h3>
+<ul>
+<li><strong>没梯子 + 没钱</strong>：DeepSeek 出英文脚本 → 自己念一遍录下来 → 用剪映加 BGM。带点中国口音其实在 TikTok 上反而会被认为 "authentic"</li>
+<li><strong>有梯子 + 想质量好</strong>：脚本 → ElevenLabs 配音 → CapCut 国际版剪辑</li>
+<li><strong>不想露脸</strong>：HeyGen 出 AI 数字人 + 配音一站式（但 AI 痕迹明显，慎用）</li>
+</ul>
+<h3 id="elevenlabs-配音的提示词技巧">ElevenLabs 配音的提示词技巧</h3>
+<p>ElevenLabs 不只是机械朗读，它能控制语气：</p>
+<div class="prompt-wrap"><pre class="prompt-block">[breathy] [pause 0.3s] ok so [emphasized] this thing
+has been sitting on my counter for two weeks and [pause 0.5s]
+[laugh] it has [emphasized] officially replaced
+my $14 brunch addiction.</pre></div>
+<p>加这些 SSML 标记，配音会更像真人。</p>
+<hr />
+<h2 id="七剪辑本土化capcut-国际版-vs-国内剪映">七、剪辑本土化：CapCut 国际版 vs 国内剪映</h2>
+<h3 id="关键区别">关键区别</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>功能</th>
+<th>剪映（国内）</th>
+<th>CapCut 国际版</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>音乐库</strong></td>
+<td>抖音热门歌单为主</td>
+<td>TikTok 全球 trending sound</td>
+</tr>
+<tr>
+<td><strong>模板</strong></td>
+<td>国内审美模板</td>
+<td>海外审美模板（更多 randomcore）</td>
+</tr>
+<tr>
+<td><strong>AI 翻译字幕</strong></td>
+<td>中文优先</td>
+<td>多语言互译（含小语种）</td>
+</tr>
+<tr>
+<td><strong>背景去除</strong></td>
+<td>都有</td>
+<td>都有</td>
+</tr>
+<tr>
+<td><strong>登录</strong></td>
+<td>国内手机号</td>
+<td>海外手机或 Google 账号</td>
+</tr>
+<tr>
+<td><strong>导出水印</strong></td>
+<td>抖音水印</td>
+<td>TikTok 水印（同账号无水印）</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="用剪映做出海视频的尴尬">用剪映做出海视频的尴尬</h3>
+<p>用剪映剪好上传 TikTok：</p>
+<ul>
+<li>水印是抖音的（TikTok 算法可能压流量）</li>
+<li>用的音乐库是抖音版权，TikTok 上可能匹配失败</li>
+<li>模板是中式审美</li>
+</ul>
+<p><strong>最佳实践</strong>：</p>
+<ul>
+<li><strong>没梯子</strong>：剪映先出粗剪 → 导出原素材 → 用 TikTok 自带剪辑工具补字幕和音乐</li>
+<li><strong>有梯子</strong>：直接用 CapCut 国际版</li>
+</ul>
+<hr />
+<h2 id="八5-个-tiktok-爆款模板直接复制改">八、5 个 TikTok 爆款模板（直接复制改）</h2>
+<h3 id="模板-1pov-痛点解决型最稳定爆款">模板 1：POV 痛点解决型（最稳定爆款）</h3>
+<div class="prompt-wrap"><pre class="prompt-block">[Hook] POV: [描述一个目标人群每天都会遇到的小烦恼]
+[Body] 展示烦恼 → 拿出产品 → 用产品 → 烦恼消失
+[CTA] linked / in bio / let me know if you want me to test more
+
+时长：15-25 秒
+适合：DTC 好物、生活小工具、办公用品
+关键：第一秒必须让人觉得&quot;这就是我&quot;</pre></div>
+<h3 id="模板-2before-after-视觉冲击型">模板 2：Before / After 视觉冲击型</h3>
+<div class="prompt-wrap"><pre class="prompt-block">[Hook] [大字幕] BEFORE 用产品前的状态（脏/乱/丑/慢）
+[Mid] 一下子切到 AFTER（干净/整齐/漂亮/快）
+[Body] 解说 &quot;this $X gadget&quot; + 用了多久
+[CTA] tag a friend who needs this
+
+时长：15-30 秒
+适合：清洁、整理、美容、健身类
+关键：BEFORE 要真实丑，不要美化</pre></div>
+<h3 id="模板-3day-in-my-life-软植入型">模板 3：Day in My Life 软植入型</h3>
+<div class="prompt-wrap"><pre class="prompt-block">[Hook] day in my life as a [职业 / 身份]
+[Body] 一天流水账，产品在 1-2 个场景中自然出现，不强调
+[End] 结尾轻轻提一句 &quot;btw this [产品] has been a game changer&quot;
+[CTA] 评论区互动，不卖
+
+时长：60-90 秒
+适合：内容博主、个人 IP、长线种草
+关键：植入痕迹越淡越好</pre></div>
+<h3 id="模板-4storytime-故事钩子型">模板 4：Storytime 故事钩子型</h3>
+<div class="prompt-wrap"><pre class="prompt-block">[Hook] storytime: how I [意外结果]
+[Body] 1 分钟讲完一个有起承转合的故事，产品是故事中的关键
+[End] &quot;and that&#x27;s how I ended up with...&quot;
+[CTA] should I do part 2?
+
+时长：60-180 秒
+适合：服务类、知识类、个人经验分享
+关键：故事必须真实，编的会被识破</pre></div>
+<h3 id="模板-5reaction-tier-list-评论型">模板 5：Reaction / Tier List 评论型</h3>
+<div class="prompt-wrap"><pre class="prompt-block">[Hook] ranking [N] [品类] from worst to best
+[Body] 一个一个展示 + 真实评价（夸 + 黑都行）
+[End] 引导评论 &quot;agree or disagree?&quot;
+[CTA] which one should I review next?
+
+时长：30-90 秒
+适合：测评、买手、清单博主
+关键：不要全是好评，真实负面意见反而涨粉</pre></div>
+<hr />
+<h2 id="九完整工作流从想法到发布">九、完整工作流：从想法到发布</h2>
+<p>假设你今晚要做一条 TikTok 视频推一个充电宝产品：</p>
+<ol>
+<li><strong>第 1 步</strong>：用 AI 写中文版核心卖点（10 分钟）</li>
+<li><strong>第 2 步</strong>：用上面"文案本土化"的提示词改写成 TikTok 脚本（5 分钟）</li>
+<li><strong>第 3 步</strong>：选模板（POV / Before-After 等）</li>
+<li><strong>第 4 步</strong>：出图：用即梦 + 海外审美关键词出 5-8 张产品场景图（15 分钟）</li>
+<li><strong>第 5 步</strong>：配音：用 ElevenLabs 或自己录英文配音（10 分钟）</li>
+<li><strong>第 6 步</strong>：剪辑：CapCut 国际版套模板（30 分钟）</li>
+<li><strong>第 7 步</strong>：发布：标题 + 3-5 个精准 hashtag + 美国时间 18:00-22:00 发</li>
+</ol>
+<p>整个流程从原来"找代运营 200 块一条"压到"自己 1.5 小时出一条"。</p>
+<hr />
+<h2 id="十踩坑提醒">十、踩坑提醒</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>坑</th>
+<th>怎么避</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>用国内剪映剪了上 TikTok，水印导致限流</td>
+<td>用 CapCut 国际版，或剪映导出后用 TikTok App 重新剪</td>
+</tr>
+<tr>
+<td>直接用抖音热门 BGM</td>
+<td>TikTok 没版权，要用 TikTok 内置 trending sound</td>
+</tr>
+<tr>
+<td>AI 出图带明显中国元素（春联、中文标识）</td>
+<td>提示词里加 "American/European setting, no Chinese text"</td>
+</tr>
+<tr>
+<td>视频开头 5 秒还在自我介绍</td>
+<td>海外平台第 1 秒必须给信息，"Hi guys I'm xx" 是 90% 扑街视频开头</td>
+</tr>
+<tr>
+<td>标题党 + 全大写</td>
+<td>TikTok 算法会判垃圾内容，标题用小写更地道</td>
+</tr>
+<tr>
+<td>一上来就卖货</td>
+<td>TikTok 内容比例 7:2:1（内容:互动:转化），别一开始就硬广</td>
+</tr>
+<tr>
+<td>矩阵号文案完全一致</td>
+<td>TikTok 查重严，矩阵号要让 AI 出 5 个变体而不是复制</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="十一最后说一句">十一、最后说一句</h2>
+<p>TikTok 是中国创作者出海最容易的入口。语言关 AI 帮你解了，审美关 AI 帮你解了，剪辑关 CapCut 帮你解了。</p>
+<p>唯一你自己要解的是：<strong>对目标人群的理解</strong>。</p>
+<p>挑一个国家（推荐先做美国或东南亚），刷 100 条该国家的 TikTok，找出 5-10 个共通的爆款套路，然后用 AI 套着做。一周内你就能有自己的判断。</p>
+<blockquote>
+<strong>下一步推荐</strong>：
+- 想做产品图配合 TikTok → 看《AI 做出海产品图｜去中国元素的产品摄影》
+- 想做多语言版本 → 看《AI 多语言翻译｜本地化不只是翻译》
+- 想引流到独立站 → 看《AI 做独立站｜Shopify + AI 快速搭出海站》
+</blockquote>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 12-AI出海业务</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="AI做出海产品图-去中国元素的产品摄影.html" class="foot-link foot-prev" title="AI做出海产品图-去中国元素的产品摄影">← 上一篇</a>
+<a href="AI多语言翻译-本地化不只是翻译.html" class="foot-link foot-next" title="AI多语言翻译-本地化不只是翻译">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="AI跨境接单-用AI差异化做高客单价.html"><span>上一篇</span><strong>AI 跨境接单</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#一中国短视频套路-vs-海外短视频套路">一、中国短视频套路 vs 海外短视频套路</a><a class="toc-h2" href="#二tiktok-美国-欧洲-东南亚的不同流量逻辑">二、TikTok 美国 / 欧洲 / 东南亚的不同流量逻辑</a><a class="toc-h3" href="#美国-加拿大">美国 / 加拿大</a><a class="toc-h3" href="#西欧英国-德国-法国">西欧（英国 / 德国 / 法国）</a><a class="toc-h3" href="#东南亚印尼-马来-越南-泰国">东南亚（印尼 / 马来 / 越南 / 泰国）</a><a class="toc-h2" href="#三ai-帮你本土化的三个层面">三、AI 帮你本土化的三个层面</a><a class="toc-h3" href="#层面-1文案本土化脚本-字幕">层面 1：文案本土化（脚本 + 字幕）</a><a class="toc-h3" href="#层面-2画面本土化">层面 2：画面本土化</a><a class="toc-h3" href="#层面-3声音本土化">层面 3：声音本土化</a><a class="toc-h2" href="#四文案本土化用-ai-写-tiktok-英文脚本">四、文案本土化：用 AI 写 TikTok 英文脚本</a><a class="toc-h3" href="#提示词模板核心模板多场景通用">提示词模板（核心模板，多场景通用）</a><a class="toc-h3" href="#中国脚本-tiktok-脚本对照">中国脚本 → TikTok 脚本对照</a><a class="toc-h2" href="#五画面本土化用-ai-出图避免中式审美">五、画面本土化：用 AI 出图避免中式审美</a><a class="toc-h3" href="#国产-ai-出图工具默认偏中式审美">国产 AI 出图工具默认偏中式审美</a><a class="toc-h3" href="#提示词修饰词速查中海外审美">提示词修饰词速查（中→海外审美）</a><a class="toc-h3" href="#反向避雷词要避免的中式审美关键词">反向避雷词（要避免的中式审美关键词）</a><a class="toc-h3" href="#一个完整的提示词例子">一个完整的提示词例子</a><a class="toc-h2" href="#六声音本土化英文配音怎么做">六、声音本土化：英文配音怎么做</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">12 AI出海业务</a><a class="" href="AI做出海产品图-去中国元素的产品摄影.html">AI 做出海产品图</a><a class="" href="AI做独立站-Shopify+AI快速搭出海站.html">AI 做独立站</a><a class="" href="AI写英文文案-不会英语也能做出海.html">AI 写英文文案</a><a class="" href="AI多语言翻译-本地化不只是翻译.html">AI 多语言翻译与本地化</a><a class="" href="AI跨境接单-用AI差异化做高客单价.html">AI 跨境接单</a><a class="current" href="TikTok短视频本土化-海外人爱看的视频.html">TikTok 短视频本土化</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>

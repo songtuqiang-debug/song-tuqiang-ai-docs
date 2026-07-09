@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="代码补全、解释和持续开发的基础方案。">
+  <title>GitHub Copilot · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a class="active" href="index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">05-AI编程</a><span>/</span><span>GitHub Copilot</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">05 / AI编程</p>
+        <h1>GitHub Copilot</h1>
+        <p class="lead">代码补全、解释和持续开发的基础方案。</p>
+      </div>
+      
+      <main class="content-wrap">
+
+
+
+<blockquote>
+⚠️ 本文提到的价格和免费额度以 2026 年 5 月为准，可能已调整，请以各工具官网为准。
+</blockquote>
+<h2 id="工具一句话简介">工具一句话简介</h2>
+<p>GitHub Copilot 更适合已经有基本开发环境的人，把很多重复写、查文档、补全代码的时间节省下来。</p>
+<h2 id="适合谁">适合谁</h2>
+<ul>
+<li>有一定开发基础的人</li>
+<li>需要长期写代码的人</li>
+<li>想提升编码速度的人</li>
+<li>会写代码但经常要查文档、查语法的人</li>
+</ul>
+<h2 id="最适合做什么">最适合做什么</h2>
+<ul>
+<li>代码补全（写注释或函数名，自动补全实现）</li>
+<li>重复逻辑生成（批量写类似结构的代码）</li>
+<li>注释转代码（用自然语言描述，生成对应代码）</li>
+<li>辅助理解已有代码（解释复杂函数的逻辑）</li>
+<li>写单元测试（根据已有函数自动生成测试用例）</li>
+</ul>
+<hr />
+<h2 id="安装步骤以-vs-code-为例">安装步骤（以 VS Code 为例）</h2>
+<ol>
+<li>打开 VS Code，点击左侧扩展图标（或按 <code>Ctrl+Shift+X</code>）</li>
+<li>搜索 "GitHub Copilot"，找到官方插件（发布者是 GitHub）</li>
+<li>点击"安装"</li>
+<li>安装完成后，右下角会提示登录 GitHub 账号</li>
+<li>点击登录，在浏览器中完成 GitHub 授权</li>
+<li>回到 VS Code，状态栏右下角出现 Copilot 图标即表示激活成功</li>
+</ol>
+<p>验证是否生效：新建一个 <code>.js</code> 文件，输入 <code>// 写一个函数计算两个数的和</code>，回车后如果出现灰色的补全建议，说明已经正常工作。按 <code>Tab</code> 接受补全，按 <code>Esc</code> 忽略。</p>
+<hr />
+<h2 id="三个核心使用场景">三个核心使用场景</h2>
+<h3 id="场景-1代码补全写注释让它补实现">场景 1：代码补全——写注释，让它补实现</h3>
+<p>这是最高频的用法。你写一行注释描述意图，Copilot 自动补全下面的代码。</p>
+<p><strong>你输入：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="python"># 读取CSV文件，过滤掉价格低于100的行，按价格降序排列</pre></div>
+<p><strong>Copilot 补全：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="python">import pandas as pd
+
+def filter_and_sort_csv(file_path):
+    df = pd.read_csv(file_path)
+    filtered = df[df[&#x27;price&#x27;] &gt;= 100]
+    sorted_df = filtered.sort_values(&#x27;price&#x27;, ascending=False)
+    return sorted_df</pre></div>
+<p><strong>技巧</strong>：注释写得越具体，补全越准。"处理数据"太模糊，"读取CSV，过滤价格低于100的行"就很明确。</p>
+<hr />
+<h3 id="场景-2代码解释看不懂的代码让它讲">场景 2：代码解释——看不懂的代码让它讲</h3>
+<p>选中一段代码，按 <code>Ctrl+I</code>（或点击 Copilot Chat），输入 <code>/explain</code>，它会用自然语言解释这段代码在做什么。</p>
+<p><strong>你选中这段代码：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="javascript">const debounce = (fn, delay) =&gt; {
+  let timer;
+  return (...args) =&gt; {
+    clearTimeout(timer);
+    timer = setTimeout(() =&gt; fn.apply(this, args), delay);
+  };
+};</pre></div>
+<p><strong>你输入：</strong> <code>/explain</code></p>
+<p><strong>Copilot 回答：</strong></p>
+<blockquote>
+这是一个防抖函数。它的作用是：当一个函数被频繁调用时，只有在最后一次调用后等待指定的延迟时间（delay）后才真正执行。常见用途是搜索框输入时避免每敲一个字就发请求。
+</blockquote>
+<p><strong>技巧</strong>：除了 <code>/explain</code>，还可以问具体问题，比如"这个函数在什么情况下会出bug？"</p>
+<hr />
+<h3 id="场景-3写测试根据函数自动生成测试用例">场景 3：写测试——根据函数自动生成测试用例</h3>
+<p>选中一个函数，输入 <code>/tests</code>，Copilot 会根据函数逻辑生成对应的测试代码。</p>
+<p><strong>你选中这个函数：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="python">def calculate_discount(price, membership_level):
+    if membership_level == &quot;gold&quot;:
+        return price * 0.8
+    elif membership_level == &quot;silver&quot;:
+        return price * 0.9
+    else:
+        return price</pre></div>
+<p><strong>你输入：</strong> <code>/tests</code></p>
+<p><strong>Copilot 生成：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="python">import pytest
+
+def test_gold_membership_discount():
+    assert calculate_discount(100, &quot;gold&quot;) == 80.0
+
+def test_silver_membership_discount():
+    assert calculate_discount(100, &quot;silver&quot;) == 90.0
+
+def test_no_membership_no_discount():
+    assert calculate_discount(100, &quot;basic&quot;) == 100
+
+def test_zero_price():
+    assert calculate_discount(0, &quot;gold&quot;) == 0</pre></div>
+<p><strong>技巧</strong>：生成的测试是起点，不是终点。你需要检查它是否覆盖了边界情况（比如负数价格、空字符串等）。</p>
+<hr />
+<h2 id="免费版-vs-pro-vs-pro-功能对比">免费版 vs Pro vs Pro+ 功能对比</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>功能</th>
+<th>Free</th>
+<th>Pro（$10/月）</th>
+<th>Pro+（$39/月）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>代码补全</td>
+<td>有限次数</td>
+<td>无限</td>
+<td>无限</td>
+</tr>
+<tr>
+<td>Copilot Chat</td>
+<td>有限次数</td>
+<td>有限信用额度</td>
+<td>无限</td>
+</tr>
+<tr>
+<td>高级模型（Claude Sonnet 4.6、GPT-5 系列）</td>
+<td>不支持</td>
+<td>信用额度内可用</td>
+<td>无限使用</td>
+</tr>
+<tr>
+<td>多文件编辑（Edits）</td>
+<td>不支持</td>
+<td>支持</td>
+<td>支持</td>
+</tr>
+<tr>
+<td>Agent 模式</td>
+<td>不支持</td>
+<td>信用额度内可用</td>
+<td>无限使用</td>
+</tr>
+<tr>
+<td>自定义指令</td>
+<td>不支持</td>
+<td>支持</td>
+<td>支持</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么选：</strong></p>
+<ul>
+<li><strong>Free</strong>：先体验，看看代码补全对你有没有用。GitHub 账号即可开通。</li>
+<li><strong>Pro</strong>：确认有用后升级，日常开发够用。学生和开源贡献者可申请免费 Pro。</li>
+<li><strong>Pro+</strong>：重度依赖 AI 辅助开发、需要频繁使用 Chat 和 Agent 模式的人。</li>
+</ul>
+<hr />
+<h2 id="copilot-vs-cursor怎么选">Copilot vs Cursor：怎么选</h2>
+<p>这两个工具定位不同，不是"谁更好"的问题：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>GitHub Copilot</th>
+<th>Cursor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>核心能力</td>
+<td>行级/函数级代码补全</td>
+<td>项目级代码理解和修改</td>
+</tr>
+<tr>
+<td>工作方式</td>
+<td>嵌入现有编辑器（VS Code等）</td>
+<td>独立编辑器（基于 VS Code 魔改）</td>
+</tr>
+<tr>
+<td>最擅长</td>
+<td>写新代码时加速</td>
+<td>理解大型项目、跨文件修改</td>
+</tr>
+<tr>
+<td>上下文范围</td>
+<td>当前文件 + 相关文件</td>
+<td>整个项目（可索引整个代码库）</td>
+</tr>
+<tr>
+<td>适合谁</td>
+<td>已有稳定开发环境的人</td>
+<td>需要频繁重构或接手新项目的人</td>
+</tr>
+<tr>
+<td>价格</td>
+<td>Free / $10 / $39 月</td>
+<td>Free / $20 月</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>简单判断：</strong></p>
+<ul>
+<li>如果你主要是<strong>写新代码、补全重复逻辑</strong> → Copilot</li>
+<li>如果你经常需要<strong>理解别人的代码、做跨文件修改</strong> → Cursor</li>
+<li>如果预算允许，两个可以同时用（Copilot 在 VS Code 里补全，Cursor 处理复杂重构）</li>
+</ul>
+<hr />
+<h2 id="上手建议">上手建议</h2>
+<ol>
+<li>先从简单的重复性代码开始用，建立信任感</li>
+<li>写清楚注释再让它补全，比直接等它猜要准得多</li>
+<li>关键业务逻辑一定要自己审查，不要"看着像对就收下"</li>
+<li>搭配测试一起用——让 Copilot 帮你写测试，反过来验证它写的代码</li>
+<li>学会用 <code>Ctrl+I</code> 打开 Copilot Chat，比纯补全能做更多事</li>
+</ol>
+<hr />
+<h2 id="坑点提醒">坑点提醒</h2>
+<ul>
+<li>容易让人"看着像对就收下"——补全的代码不一定正确，尤其是边界情况</li>
+<li>对完全新手不一定友好——你需要能判断补全结果对不对</li>
+<li>有时会生成过时的 API 用法——模型训练数据有截止时间</li>
+<li>涉及安全相关代码（加密、认证）时要格外小心审查</li>
+<li>补全质量跟你的注释质量直接相关——垃圾进垃圾出</li>
+</ul>
+<hr />
+<h2 id="是否推荐进主线学习">是否推荐进主线学习</h2>
+<p>推荐给有持续开发需求的人，不是所有人都必须学。如果你每周写代码超过 5 小时，值得花 30 分钟装上试试。</p>
+<hr />
+<h2 id="推荐搭配">推荐搭配</h2>
+<ul>
+<li>搭配 Git 版本管理，方便回退 AI 生成的有问题的代码</li>
+<li>搭配测试框架（Jest / pytest 等），用测试验证补全结果</li>
+<li>如果需要更重的 AI 辅助（整个项目级别的理解和修改），考虑 Cursor</li>
+<li>搭配 ESLint / Prettier 等代码规范工具，自动格式化 AI 生成的代码</li>
+</ul>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 05-AI编程</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="Claude-Code-终端编程助手接入指南.html" class="foot-link foot-prev" title="Claude-Code-终端编程助手接入指南">← 上一篇</a>
+<a href="编程代码提示词手册.html" class="foot-link foot-next" title="编程代码提示词手册">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="Claude-Code-终端编程助手接入指南.html"><span>上一篇</span><strong>Claude Code 接入指南</strong></a><a class="next" href="编程代码提示词手册.html"><span>下一篇</span><strong>编程代码提示词手册</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#工具一句话简介">工具一句话简介</a><a class="toc-h2" href="#适合谁">适合谁</a><a class="toc-h2" href="#最适合做什么">最适合做什么</a><a class="toc-h2" href="#安装步骤以-vs-code-为例">安装步骤（以 VS Code 为例）</a><a class="toc-h2" href="#三个核心使用场景">三个核心使用场景</a><a class="toc-h3" href="#场景-1代码补全写注释让它补实现">场景 1：代码补全——写注释，让它补实现</a><a class="toc-h3" href="#场景-2代码解释看不懂的代码让它讲">场景 2：代码解释——看不懂的代码让它讲</a><a class="toc-h3" href="#场景-3写测试根据函数自动生成测试用例">场景 3：写测试——根据函数自动生成测试用例</a><a class="toc-h2" href="#免费版-vs-pro-vs-pro-功能对比">免费版 vs Pro vs Pro+ 功能对比</a><a class="toc-h2" href="#copilot-vs-cursor怎么选">Copilot vs Cursor：怎么选</a><a class="toc-h2" href="#上手建议">上手建议</a><a class="toc-h2" href="#坑点提醒">坑点提醒</a><a class="toc-h2" href="#是否推荐进主线学习">是否推荐进主线学习</a><a class="toc-h2" href="#推荐搭配">推荐搭配</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">05 AI编程</a><a class="" href="30分钟做出能用的小工具-完整项目实战.html">30 分钟做出能用的小工具</a><a class="" href="Cursor-AI编程与改代码-适合非科班上手.html">Cursor AI 编程</a><a class="" href="在线AI编程工具速查-Bolt-V0-Lovable-Replit.html">在线 AI 编程工具速查</a><a class="" href="AI编程IDE免费方案-KIRO-Continue-Copilot.html">AI 编程 IDE 免费方案</a><a class="" href="Claude-Code-终端编程助手接入指南.html">Claude Code 接入指南</a><a class="current" href="GitHubCopilot-代码补全与解释-适合持续开发.html">GitHub Copilot</a><a class="" href="编程代码提示词手册.html">编程代码提示词手册</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>

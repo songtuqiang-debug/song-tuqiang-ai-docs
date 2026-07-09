@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="让自动化工具参与剪辑任务。">
+  <title>OpenClaw 自动化剪辑指南 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a href="../05-AI编程/index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a class="active" href="index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">08-AI自动化运营</a><span>/</span><span>OpenClaw 自动化剪辑指南</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">08 / AI自动化运营</p>
+        <h1>OpenClaw 自动化剪辑指南</h1>
+        <p class="lead">让自动化工具参与剪辑任务。</p>
+      </div>
+      <div class="notice-card"><strong>使用提醒</strong><p>本页内容用于学习和实践参考。涉及平台规则、账号安全、版权、隐私、费用或商业结果的部分，请以官方说明和你的实际情况为准。</p></div>
+      <main class="content-wrap">
+
+
+
+<blockquote>
+💡 <strong>不想折腾命令行？</strong> 用剪映的"图文成片"功能可以达到 80% 效果，见 <a href="AI自动化剪辑工作流.html">AI自动化剪辑工作流</a>。
+</blockquote>
+<blockquote>
+<strong>一句话定位：用龙虾 AI + 自动化工具大幅降低剪辑工作量，让你专注内容判断而不是手工调整。</strong>
+</blockquote>
+<hr />
+<h2 id="-三种方案对比">📋 三种方案对比</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方案</th>
+<th>核心能力</th>
+<th>适合场景</th>
+<th>上手难度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>jianying-editor-skill</strong> ⭐</td>
+<td>自动接管剪映，多轨剪辑</td>
+<td>精细调整的项目</td>
+<td>中等</td>
+</tr>
+<tr>
+<td><strong>CutClaw</strong></td>
+<td>音乐驱动自动踩点，一句指令出片</td>
+<td>旅拍/Vlog/批量出片</td>
+<td>中等</td>
+</tr>
+<tr>
+<td><strong>byted-las-video-edit</strong>（火山引擎）</td>
+<td>自然语言描述剪辑需求</td>
+<td>企业级需求</td>
+<td>简单</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="方案ajianying-editor-skill">方案A：jianying-editor-skill</h2>
+<ul>
+<li><strong>GitHub</strong>：<a href="https://github.com/luoluoluo22/jianying-editor-skill" target="_blank" rel="noopener noreferrer">luoluoluo22/jianying-editor-skill</a>（⚠️ 需要梯子访问 GitHub）</li>
+<li>直接操作剪映工程文件，支持多轨编辑，效果最可控</li>
+<li>2026年仍在维护</li>
+</ul>
+<h3 id="安装">安装</h3>
+<blockquote>
+📌 <strong>前提</strong>：先按《OpenClaw 龙虾使用指南》装好龙虾本身（用 U 盘里的 <code>OpenClaw-Setup-...exe</code> 一键安装，或命令行 <code>npm install -g openclaw@latest</code>），这个 skill 是跑在龙虾里的。
+</blockquote>
+<blockquote>
+📺 B站搜索"jianying-editor-skill 安装教程"有保姆级视频
+</blockquote>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash"># 1. 拉取 skill 仓库
+git clone https://github.com/luoluoluo22/jianying-editor-skill.git
+cd jianying-editor-skill
+
+# 2. 安装 Python 依赖
+pip install -r requirements.txt
+
+# 3. 注册到 OpenClaw
+# 把 SKILL.md 软链或拷贝到 ~/.openclaw/workspace/skills/jianying-editor-skill/
+# 然后重启龙虾服务即可</pre></div>
+<h3 id="工作流">工作流</h3>
+<div class="prompt-wrap"><pre class="prompt-block">素材导入 → AI识别（Gemini多模态） → 自动切片 → 生成剪映工程文件 → 微调导出</pre></div>
+<ol>
+<li><strong>素材导入</strong>：原始视频、图片放到指定文件夹</li>
+<li><strong>AI识别</strong>：自动分析场景切换、人脸、文字、语音转文字</li>
+<li><strong>自动切片</strong>：根据AI分析智能切割片段</li>
+<li><strong>生成工程文件</strong>：自动拼装成 <code>.draft_content</code>，剪映直接打开</li>
+<li><strong>微调导出</strong>：在剪映里做最后调整，导出成片</li>
+</ol>
+<h3 id="配合-gemini-多模态免费">配合 Gemini 多模态（免费）</h3>
+<ul>
+<li>Google Gemini 的多模态能力理解视频内容</li>
+<li>Gemini API 有免费额度，个人使用够用</li>
+<li>识别画面内容、分析镜头语言、提取关键帧</li>
+</ul>
+<hr />
+<h2 id="方案bcutclaw音乐驱动自动剪辑">方案B：CutClaw（音乐驱动自动剪辑）</h2>
+<ul>
+<li><strong>GitHub</strong>：<a href="https://github.com/GVCLab/CutClaw" target="_blank" rel="noopener noreferrer">GVCLab/CutClaw</a>（⚠️ 需要梯子访问 GitHub）</li>
+<li><strong>论文</strong>：<a href="https://arxiv.org/abs/2603.29664" target="_blank" rel="noopener noreferrer">arXiv:2603.29664</a></li>
+<li>2026年4月开源，北交大团队出品</li>
+<li>多智能体系统，音乐节拍驱动剪辑决策</li>
+</ul>
+<h3 id="核心特点">核心特点</h3>
+<ul>
+<li><strong>音乐感知同步</strong>：分析节拍、重拍、音高、能量曲线，剪辑点落在拍子上</li>
+<li><strong>自然语言控制</strong>：输入一句指令（如"快节奏混剪"或"慢节奏叙事"）就自动出片</li>
+<li><strong>智能自动裁剪</strong>：内容感知裁剪，自动适配抖音/小红书/视频号等不同比例</li>
+<li><strong>素材解构缓存</strong>：第一次处理慢，后续复用缓存速度很快</li>
+</ul>
+<h3 id="安装">安装</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash">git clone https://github.com/GVCLab/CutClaw.git
+cd CutClaw
+conda create -n CutClaw python=3.12
+conda activate CutClaw
+pip install -r requirements.txt</pre></div>
+<h3 id="准备素材">准备素材</h3>
+<div class="prompt-wrap"><pre class="prompt-block">resource/
+├── video/      ← 放入 .mp4 / .mkv 视频文件
+├── audio/      ← 放入 .mp3 / .wav 音频文件
+└── subtitle/   ← 可选 .srt 字幕文件（跳过ASR，节省时间）</pre></div>
+<h3 id="运行">运行</h3>
+<p><strong>UI 界面（推荐）：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash">streamlit run app.py</pre></div>
+<p>浏览器打开 <code>http://localhost:8501</code>，选择文件，输入指令即可。</p>
+<p><strong>命令行：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash">python main.py \
+  --VIDEO_PATH &quot;resource/video/你的视频.mp4&quot; \
+  --AUDIO_PATH &quot;resource/audio/你的音乐.mp3&quot; \
+  --INSTRUCTION &quot;快节奏旅行混剪&quot;</pre></div>
+<h3 id="模型配置">模型配置</h3>
+<p>系统使用 LiteLLM 作为 API 统一网关，支持多种模型：</p>
+<ul>
+<li>视频理解模型：分析画面内容</li>
+<li>音频分析模型：提取节拍和结构</li>
+<li>智能体模型：镜头规划和片段选取</li>
+</ul>
+<p>模型名称格式如 <code>openai/MiniMax-2.7</code>，具体见 <a href="https://github.com/BerriAI/litellm" target="_blank" rel="noopener noreferrer">LiteLLM 文档</a>（⚠️ 需要梯子访问 GitHub）。</p>
+<hr />
+<h2 id="方案cbyted-las-video-edit火山引擎-arkclaw">方案C：byted-las-video-edit（火山引擎 ArkClaw）</h2>
+<ul>
+<li>云端处理，自然语言交互，无需本地安装</li>
+<li>适合企业用户或不想折腾本地环境</li>
+<li>2026年仍在维护</li>
+</ul>
+<hr />
+<h2 id="-踩坑必读">⚠️ 踩坑必读</h2>
+<h3 id="最常见的坑路径问题">最常见的坑：路径问题</h3>
+<blockquote>
+<strong>剪映的安装路径和素材路径必须用纯英文，不能有中文或空格！</strong>
+</blockquote>
+<div class="prompt-wrap"><pre class="prompt-block">❌ 带空格的安装目录
+❌ 带中文的素材目录
+✅ 纯英文安装目录
+✅ 纯英文素材目录</pre></div>
+<h3 id="其他注意事项">其他注意事项</h3>
+<ol>
+<li><strong>剪映版本</strong>：建议较新版本的剪映专业版</li>
+<li><strong>素材格式</strong>：支持 MP4、MOV、JPG、PNG 等，特殊格式先转码</li>
+<li><strong>内存要求</strong>：处理长视频比较吃内存，建议 16GB 以上</li>
+<li><strong>CutClaw 首次运行</strong>：需要下载模型和解构素材，比较慢，后续会快很多</li>
+</ol>
+<hr />
+<h2 id="-小白行动清单">🎯 小白行动清单</h2>
+<ul>
+<li>[ ] 1. 选择适合你的方案（精细调整选jianying-editor，批量出片选CutClaw）</li>
+<li>[ ] 2. B站搜索对应工具的安装教程</li>
+<li>[ ] 3. 准备一小段测试素材（30秒就够）</li>
+<li>[ ] 4. 跑通第一个自动化剪辑流程</li>
+<li>[ ] 5. 逐步增加素材量和复杂度</li>
+</ul>
+<blockquote>
+💡 先用 30 秒素材跑通流程，再逐步增加素材量。
+</blockquote>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 08-AI自动化运营</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="OpenClaw小红书自动化运营.html" class="foot-link foot-prev" title="OpenClaw小红书自动化运营">← 上一篇</a>
+<a href="AI自动化剪辑工作流.html" class="foot-link foot-next" title="AI自动化剪辑工作流">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="OpenClaw小红书自动化运营.html"><span>上一篇</span><strong>OpenClaw 小红书自动化运营</strong></a><a class="next" href="成果展示-看看AI自动化运营能做到什么.html"><span>下一篇</span><strong>AI 自动化运营成果展示</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#-三种方案对比">📋 三种方案对比</a><a class="toc-h2" href="#方案ajianying-editor-skill">方案A：jianying-editor-skill</a><a class="toc-h3" href="#安装">安装</a><a class="toc-h3" href="#工作流">工作流</a><a class="toc-h3" href="#配合-gemini-多模态免费">配合 Gemini 多模态（免费）</a><a class="toc-h2" href="#方案bcutclaw音乐驱动自动剪辑">方案B：CutClaw（音乐驱动自动剪辑）</a><a class="toc-h3" href="#核心特点">核心特点</a><a class="toc-h3" href="#安装">安装</a><a class="toc-h3" href="#准备素材">准备素材</a><a class="toc-h3" href="#运行">运行</a><a class="toc-h3" href="#模型配置">模型配置</a><a class="toc-h2" href="#方案cbyted-las-video-edit火山引擎-arkclaw">方案C：byted-las-video-edit（火山引擎 ArkClaw）</a><a class="toc-h2" href="#-踩坑必读">⚠️ 踩坑必读</a><a class="toc-h3" href="#最常见的坑路径问题">最常见的坑：路径问题</a><a class="toc-h3" href="#其他注意事项">其他注意事项</a><a class="toc-h2" href="#-小白行动清单">🎯 小白行动清单</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">08 AI自动化运营</a><a class="" href="AI自动化剪辑工作流.html">AI 自动化剪辑工作流</a><a class="" href="OpenClaw小红书自动化运营.html">OpenClaw 小红书自动化运营</a><a class="current" href="OpenClaw自动化剪辑指南.html">OpenClaw 自动化剪辑指南</a><a class="" href="成果展示-看看AI自动化运营能做到什么.html">AI 自动化运营成果展示</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>

@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="用 OpenClaw 处理小红书运营流程。">
+  <title>OpenClaw 小红书自动化运营 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a href="../05-AI编程/index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a class="active" href="index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">08-AI自动化运营</a><span>/</span><span>OpenClaw 小红书自动化运营</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">08 / AI自动化运营</p>
+        <h1>OpenClaw 小红书自动化运营</h1>
+        <p class="lead">用 OpenClaw 处理小红书运营流程。</p>
+      </div>
+      <div class="notice-card"><strong>使用提醒</strong><p>本页内容用于学习和实践参考。涉及平台规则、账号安全、版权、隐私、费用或商业结果的部分，请以官方说明和你的实际情况为准。</p></div>
+      <main class="content-wrap">
+
+
+
+<blockquote>
+💡 <strong>零代码方案在这里</strong>：如果你不想碰命令行，直接跳到下面的「浏览器插件版 x-mcp」或「魔搭版」，零代码即可使用。
+</blockquote>
+<blockquote>
+<strong>一句话定位：用龙虾AI + xiaohongshu-mcp 实现小红书从选题到发布的全自动化流水线。</strong>
+</blockquote>
+<hr />
+<h2 id="-使用须知">💡 使用须知</h2>
+<p>小红书对全自动注册、评论一条龙有管控，2026年3月发过公告。我们推荐的做法是<strong>让 AI 完成内容生产和发布，你自己把控内容方向和质量标准</strong>——这跟纯手工运营的核心区别是效率，而不是放开不管。</p>
+<hr />
+<h2 id="-核心工具xiaohongshu-mcp">🎯 核心工具：xiaohongshu-mcp</h2>
+<p><strong>xiaohongshu-mcp</strong> 是基于 MCP 协议的小红书自动化工具，让龙虾等 AI 助手直接操作小红书：搜索、获取内容、发布图文/视频、点赞、收藏、评论，全都能做。</p>
+<ul>
+<li><strong>GitHub</strong>：<a href="https://github.com/xpzouying/xiaohongshu-mcp" target="_blank" rel="noopener noreferrer">xpzouying/xiaohongshu-mcp</a>（⭐ 13k+，持续维护中）（⚠️ 需要梯子访问 GitHub）</li>
+<li><strong>最新版</strong>：持续维护中（建议从 GitHub Releases 取最新版）</li>
+<li><strong>协议</strong>：MCP（Model Context Protocol）</li>
+<li><strong>效果展示</strong>：<a href="https://github.com/xpzouying/xiaohongshu-mcp/issues/476" target="_blank" rel="noopener noreferrer">GitHub Issue #476 网友ShowCase</a>（大量真实用户分享的数据截图）（⚠️ 需要梯子访问 GitHub）</li>
+</ul>
+<h3 id="可用版本对比">可用版本对比</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>版本</th>
+<th>语言</th>
+<th>适合人群</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>原版（Go）</strong></td>
+<td>Go</td>
+<td>开发者</td>
+<td>功能最全，社区最大</td>
+</tr>
+<tr>
+<td><strong>Node.js 版</strong></td>
+<td>TypeScript</td>
+<td>前端开发者</td>
+<td>Playwright 驱动，调试方便</td>
+</tr>
+<tr>
+<td><strong>Python 版</strong></td>
+<td>Python</td>
+<td>Python 用户</td>
+<td>FastAPI + Playwright</td>
+</tr>
+<tr>
+<td><strong>浏览器插件版（x-mcp）</strong></td>
+<td>浏览器插件</td>
+<td><strong>非技术同学（推荐）</strong></td>
+<td>无需部署，插件即用</td>
+</tr>
+<tr>
+<td><strong>魔搭版（xhs_mcp_server）</strong></td>
+<td>Python</td>
+<td>零代码用户</td>
+<td>手机号+验证码登录，魔搭平台托管</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="-登录流程">🔑 登录流程</h2>
+<p>xiaohongshu-mcp 用 cookies 文件登录，流程很简单：</p>
+<div class="prompt-wrap"><pre class="prompt-block">① 本地电脑运行登录工具 → ② 浏览器弹出二维码 → ③ 手机扫码
+→ ④ 自动生成 cookies.json → ⑤ 传给龙虾 → ⑥ 龙虾就能操作你的小红书了</pre></div>
+<h3 id="方案a预编译二进制最简单">方案A：预编译二进制（最简单）</h3>
+<p>安装包已在本盘 <code>11-便捷部署与本地工具/</code> 目录下，直接复制使用即可。如需最新版，从 <a href="https://github.com/xpzouying/xiaohongshu-mcp/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a>（⚠️ 需要梯子访问 GitHub）下载对应系统的安装包，解压后有两个核心文件：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>系统</th>
+<th>登录工具</th>
+<th>MCP服务</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows</td>
+<td><code>xiaohongshu-login-windows-amd64.exe</code></td>
+<td><code>xiaohongshu-mcp-windows-amd64.exe</code></td>
+</tr>
+<tr>
+<td>Mac (Apple Silicon)</td>
+<td><code>xiaohongshu-login-darwin-arm64</code></td>
+<td><code>xiaohongshu-mcp-darwin-arm64</code></td>
+</tr>
+<tr>
+<td>Mac (Intel)</td>
+<td><code>xiaohongshu-login-darwin-amd64</code></td>
+<td><code>xiaohongshu-mcp-darwin-amd64</code></td>
+</tr>
+<tr>
+<td>Linux</td>
+<td><code>xiaohongshu-login-linux-amd64</code></td>
+<td><code>xiaohongshu-mcp-linux-amd64</code></td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+首次运行会自动下载无头浏览器（约 150MB），需要联网。
+</blockquote>
+<p><strong>第一步：本地登录</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash"># Windows
+xiaohongshu-login-windows-amd64.exe
+
+# Mac（首次需赋予执行权限）
+chmod +x xiaohongshu-login-darwin-arm64
+./xiaohongshu-login-darwin-arm64</pre></div>
+<p>浏览器弹出小红书二维码，用 App 扫码登录。<strong>登录成功后目录下会生成 <code>cookies.json</code>。</strong></p>
+<blockquote>
+⚠️ 小红书不允许多个网页端同时登录。登录 MCP 后不要在其他浏览器登录同一账号（手机 App 不影响）。
+</blockquote>
+<p><strong>第二步：传给龙虾</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash"># 直接复制
+scp cookies.json root@你的龙虾IP:/root/xiaohongshu-mcp/
+
+# 或通过飞书/QQ/微信发文件给自己，在龙虾上下载</pre></div>
+<p><strong>第三步：龙虾启动</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash">chmod +x xiaohongshu-mcp-linux-amd64
+
+# 无头模式（推荐）
+./xiaohongshu-mcp-linux-amd64
+
+# 有头模式（调试用，会弹出浏览器窗口）
+./xiaohongshu-mcp-linux-amd64 -headless=false</pre></div>
+<p>成功标志：终端显示 <code>MCP 服务启动在 http://localhost:18060/mcp</code></p>
+<h3 id="方案bdocker-部署">方案B：Docker 部署</h3>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash">docker pull xpzouying/xiaohongshu-mcp
+mkdir -p /root/xhs-data /root/xhs-images
+cp cookies.json /root/xhs-data/
+docker run -d -p 18060:18060 \
+  -v /root/xhs-data:/app/data \
+  -v /root/xhs-images:/app/images \
+  --name xhs-mcp xpzouying/xiaohongshu-mcp</pre></div>
+<h3 id="方案c浏览器插件版零代码推荐">方案C：浏览器插件版（零代码，推荐）</h3>
+<p><a href="https://github.com/xpzouying/x-mcp" target="_blank" rel="noopener noreferrer">x-mcp</a>（⚠️ 需要梯子访问 GitHub） 是浏览器插件，装上就能用：</p>
+<ol>
+<li>安装 Chrome/Edge 插件</li>
+<li>浏览器登录小红书</li>
+<li>插件自动获取登录状态</li>
+<li>直接在 AI 客户端使用</li>
+</ol>
+<h3 id="方案d魔搭版零代码手机号登录">方案D：魔搭版（零代码，手机号登录）</h3>
+<p><a href="https://www.modelscope.cn/mcp/servers/@XGenerationLab/xhs_mcp_server" target="_blank" rel="noopener noreferrer">魔搭 xhs_mcp_server</a> 支持手机号+验证码登录，不需要扫码：</p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash"># 安装并登录
+uvx --from xhs_mcp_server@latest login --phone 你的手机号 --json_path /你的cookies目录
+# 输入验证码即可完成登录</pre></div>
+<p>配合 Cherry Studio 客户端 + Qwen3 免费模型，可以实现零代码全流程自动化。</p>
+<h3 id="方案ecookie-直接登录不用扫码">方案E：Cookie 直接登录（不用扫码）</h3>
+<p>如果扫码有问题，可以直接从浏览器复制 Cookie：</p>
+<ol>
+<li>Chrome 登录小红书电脑版</li>
+<li>F12 → 网络 → 过滤 "XHS" → 找一个有返回数据的请求</li>
+<li>找到 Cookie 字段，复制完整值</li>
+<li>发给龙虾：<code>使用小红书技能，帮我用cookie登录小红书：[粘贴Cookie]</code></li>
+</ol>
+<hr />
+<h2 id="-验证-mcp-服务">🔍 验证 MCP 服务</h2>
+<p>部署完成后，用 MCP Inspector 验证服务是否正常：</p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash">npx @modelcontextprotocol/inspector</pre></div>
+<p>操作步骤：</p>
+<ol>
+<li>左上角 Transport Type 改为 <strong>Streamable HTTP</strong></li>
+<li>URL 输入框填入 <code>http://localhost:18060/mcp</code></li>
+<li>点击 <strong>Connect</strong></li>
+<li>成功标志：左下角显示 <strong>Connected</strong></li>
+<li>点击 <strong>List Tools</strong> 查看所有可用工具</li>
+</ol>
+<hr />
+<h2 id="-接入-openclaw龙虾">📦 接入 OpenClaw（龙虾）</h2>
+<h3 id="方式一直接配置-mcp">方式一：直接配置 MCP</h3>
+<p>在龙虾配置中添加 MCP 服务器：</p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="json">{
+  &quot;mcpServers&quot;: {
+    &quot;xiaohongshu&quot;: {
+      &quot;type&quot;: &quot;streamable_http&quot;,
+      &quot;url&quot;: &quot;http://localhost:18060/mcp&quot;
+    }
+  }
+}</pre></div>
+<p>验证：在龙虾对话中输入 <code>检查小红书 MCP 的登录状态</code>，返回"已登录"即成功。</p>
+<h3 id="方式二安装小红书-skill更省事">方式二：安装小红书 Skill（更省事）</h3>
+<blockquote>
+📌 前提：你已经按照《OpenClaw 龙虾使用指南》完成了龙虾本身的安装。
+
+- 用桌面版（U盘里的 <code>OpenClaw-Setup-...exe</code>）的用户：在龙虾对话框里跟它说"帮我装 xiaohongshu-mcp 这个 skill"即可
+- 用命令行装的用户：跑 <code>npm install -g openclaw@latest</code> + <code>openclaw onboard --install-daemon</code> 之后用下面的 CLI 命令
+</blockquote>
+<p>OpenClaw 有现成的小红书运营 Skill，通过官方 CLI 一键安装：</p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash"># 通过 OpenClaw CLI 安装（推荐）
+openclaw skill install xiaohongshu-mcp
+
+# 查看已安装 skill
+openclaw skill list</pre></div>
+<p>或手动方式：把 <code>SKILL.md</code> 文件放到 <code>~/.openclaw/workspace/skills/xiaohongshu-mcp/</code> 目录，重启 OpenClaw 服务即可生效。</p>
+<p>skill 来源是官方注册中心 ClawHub：https://github.com/openclaw/clawhub（⚠️ 需要梯子访问 GitHub）</p>
+<h3 id="方式三xiaohongshu-ops-skill功能最全">方式三：xiaohongshu-ops-skill（功能最全）</h3>
+<p><a href="https://github.com/Xiangyu-CAS/xiaohongshu-ops-skill" target="_blank" rel="noopener noreferrer">xiaohongshu-ops-skill</a>（⚠️ 需要梯子访问 GitHub） 是专门的小红书运营 Skill，6大核心功能：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>功能</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>📊 推荐流分析</td>
+<td>分析笔记被推荐的原因、传播钩子</td>
+</tr>
+<tr>
+<td>🩺 账号体检诊断</td>
+<td>分析账号定位与笔记差异化</td>
+</tr>
+<tr>
+<td>💡 选题灵感生成</td>
+<td>结合知识库+账号定位给个性化选题</td>
+</tr>
+<tr>
+<td>🔥 爆款复刻</td>
+<td>分析爆款结构，生成同类原创笔记</td>
+</tr>
+<tr>
+<td>🎨 封面图生成</td>
+<td>调用 Gemini API（免费白嫖）</td>
+</tr>
+<tr>
+<td>📚 知识库沉淀</td>
+<td>收藏内容自动转为AI记忆库</td>
+</tr>
+</tbody>
+</table></div>
+<p>安装方式：通过 OpenClaw CLI 拉取 GitHub 仓库即可：</p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash">openclaw skill install Xiangyu-CAS/xiaohongshu-ops-skill</pre></div>
+<p>或手动 <code>git clone</code> 这个仓库后把 SKILL.md 放到 <code>~/.openclaw/workspace/skills/xiaohongshu-ops-skill/</code>，重启服务生效。</p>
+<blockquote>
+💡 封面图免费方案：去 <code>aistudio.google.com</code> 申请 Gemini API Key，配置到 OpenClaw 即可。
+</blockquote>
+<h3 id="方式四接入-cursor-编辑器">方式四：接入 Cursor 编辑器</h3>
+<p>创建/编辑 <code>.cursor/mcp.json</code>：</p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="json">{
+  &quot;mcpServers&quot;: {
+    &quot;xiaohongshu-mcp&quot;: {
+      &quot;url&quot;: &quot;http://localhost:18060/mcp&quot;,
+      &quot;description&quot;: &quot;小红书内容发布服务&quot;
+    }
+  }
+}</pre></div>
+<p>保存后重启 Cursor，在对话框中输入 <code>检查小红书MCP的登录状态</code> 验证连接。</p>
+<hr />
+<h2 id="-运营链路">🔗 运营链路</h2>
+<div class="prompt-wrap"><pre class="prompt-block">选题分析 → 生成笔记文案 → 生成封面图片 → 通过MCP发布
+   ↓           ↓              ↓            ↓
+ 热点追踪    AI写作        AI绘图/模板    自动发布</pre></div>
+<h3 id="mcp-全部能力">MCP 全部能力</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>MCP 工具名</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>搜索笔记</td>
+<td><code>search_feeds</code></td>
+<td>关键词搜索，支持筛选排序</td>
+</tr>
+<tr>
+<td>获取推荐</td>
+<td><code>list_feeds</code></td>
+<td>首页推荐流</td>
+</tr>
+<tr>
+<td>获取帖子详情</td>
+<td><code>get_feed_detail</code></td>
+<td>标题、正文、图片、评论全拿到</td>
+</tr>
+<tr>
+<td>获取用户主页</td>
+<td><code>user_profile</code></td>
+<td>用户信息和笔记列表</td>
+</tr>
+<tr>
+<td>发布图文</td>
+<td><code>publish_content</code></td>
+<td>支持标题、正文、标签、图片、定时发布</td>
+</tr>
+<tr>
+<td>发布视频</td>
+<td><code>publish_with_video</code></td>
+<td>支持本地视频文件</td>
+</tr>
+<tr>
+<td>点赞/收藏</td>
+<td><code>like_feed</code> / <code>favorite_feed</code></td>
+<td>互动操作</td>
+</tr>
+<tr>
+<td>发表评论</td>
+<td><code>post_comment_to_feed</code></td>
+<td>评论互动</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="发布图文示例">发布图文示例</h3>
+<p>在龙虾里直接说：</p>
+<div class="prompt-wrap"><pre class="prompt-block">帮我发布一篇小红书笔记：
+标题：2026年最值得用的5个AI工具
+内容：[你的文案内容]
+图片：[素材目录]/tool1.jpg, [素材目录]/tool2.jpg
+标签：#AI工具 #效率提升 #科技干货</pre></div>
+<blockquote>
+⚠️ 图片路径请使用你自己项目中的真实文件位置，避免中文、空格和临时目录；示例中用占位符表示。
+</blockquote>
+<h3 id="定时发布">定时发布</h3>
+<div class="prompt-wrap"><pre class="prompt-block">帮我明天早上8点发布这篇笔记：[内容]</pre></div>
+<h3 id="日常指令示例">日常指令示例</h3>
+<div class="prompt-wrap"><pre class="prompt-block"># 追热点发帖
+今天有什么热点？帮我写个关于[你的领域]的笔记发出去
+
+# 指定主题发帖
+帮我发一篇关于春季护肤的小红书笔记，包含3个护肤步骤，风格轻松活泼
+
+# 定时任务
+每天早上9点，自动搜索[主题]热点，写一篇发到小红书
+
+# 竞品分析
+帮我搜索&quot;AI工具推荐&quot;领域点赞最高的10篇笔记，分析它们的标题结构</pre></div>
+<hr />
+<h2 id="-三个最值得先上手的玩法">🎮 三个最值得先上手的玩法</h2>
+<h3 id="玩法1ai-全流程发帖-最核心">玩法1：AI 全流程发帖 ⭐ 最核心</h3>
+<p><strong>做什么</strong>：龙虾搜热点 → 写文案 → 做封面 → 自动发布，一条龙</p>
+<p><strong>操作步骤</strong>：</p>
+<ol>
+<li>告诉龙虾账号定位（比如：AI工具推荐）</li>
+<li>龙虾搜索热门笔记，分析爆款规律</li>
+<li>AI 生成文案和封面</li>
+<li>龙虾通过 MCP 直接发布</li>
+</ol>
+<p><strong>预期效果</strong>：每天 2-3 篇笔记，省下 2-3 小时</p>
+<h3 id="玩法2爆款复刻批量产-最提效">玩法2：爆款复刻批量产 ⭐ 最提效</h3>
+<p><strong>做什么</strong>：找到爆款，拆解结构，批量生成类似内容</p>
+<p><strong>操作步骤</strong>：</p>
+<ol>
+<li>龙虾搜索目标领域爆款（点赞>1000）</li>
+<li>获取详情，AI 拆解标题结构、文案套路</li>
+<li>基于模板生成 10-20 篇类似笔记</li>
+<li>龙虾批量发布（注意控制频率）</li>
+</ol>
+<p><strong>预期效果</strong>：找到内容"公式"，规模化产出</p>
+<h3 id="玩法3竞品数据监控-最安全">玩法3：竞品数据监控 ⭐ 最安全</h3>
+<p><strong>做什么</strong>：用 MCP 的搜索和详情功能做竞品分析</p>
+<p><strong>操作步骤</strong>：</p>
+<ol>
+<li>龙虾定期搜索特定关键词</li>
+<li>分析点赞、收藏、评论数据</li>
+<li>提取高互动内容的共性</li>
+<li>指导自己的内容策略</li>
+</ol>
+<p><strong>预期效果</strong>：数据驱动，精准选题</p>
+<hr />
+<h2 id="-进阶玩法采集发布全自动流水线">🚀 进阶玩法：采集+发布全自动流水线</h2>
+<p>如果你想更进一步，可以搭建一条从「采集到发布」全自动的内容流水线。</p>
+<h3 id="技术栈">技术栈</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>组件</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>影刀RPA</strong></td>
+<td>爬取小红书笔记数据（一次录制，稳定执行）</td>
+</tr>
+<tr>
+<td><strong>飞书多维表</strong></td>
+<td>存储采集的笔记数据</td>
+</tr>
+<tr>
+<td><strong>小红书Skill</strong></td>
+<td>生成爆款文案（标题+正文+标签+互动）</td>
+</tr>
+<tr>
+<td><strong>OpenClaw</strong></td>
+<td>读取数据、调用Skill生成文案</td>
+</tr>
+<tr>
+<td><strong>xiaohongshu-mcp</strong></td>
+<td>自动发布内容</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="流程">流程</h3>
+<div class="prompt-wrap"><pre class="prompt-block">影刀RPA采集热门笔记 → 飞书多维表存储 → OpenClaw读取+Skill生成文案 → MCP自动发布</pre></div>
+<h3 id="关键提示词模板">关键提示词模板</h3>
+<p>让龙虾生成小红书文案时，可以用这个框架：</p>
+<div class="prompt-wrap"><pre class="prompt-block">角色：你是一位精通小红书生态的顶级内容策划人
+
+生成框架：
+- 标题：2个emoji + 数据化结论 + 获得感承诺
+- 正文：场景痛点 → 解决方案 → 模块化方法论 → 低门槛呼吁
+- 标签：5个精准话题标签
+- 互动问题：经验共享、观点对抗、资源交换</pre></div>
+<hr />
+<h2 id="-实际效果来自公开案例">📊 实际效果（来自公开案例）</h2>
+<h3 id="案例1openclaw-xiaohongshu-mcp-自动运营">案例1：OpenClaw + xiaohongshu-mcp 自动运营</h3>
+<blockquote>
+来源：腾讯云开发者社区
+</blockquote>
+<ul>
+<li><strong>效率提升</strong>：生产效率约提升 2 倍，工作时间从 6 小时缩到 2 小时</li>
+<li><strong>操作方式</strong>：在 OpenClaw 里发一句指令，自动完成登录检查、内容投放</li>
+<li><strong>变现案例</strong>：10 天内收入 8 万（热点挖掘 + 自动写作 + 定时发布）</li>
+</ul>
+<blockquote>
+💡 这是头部跑通的案例，关键动作是：精准选题 + 高质量内容 + 持续输出。资料里"小红书冷启动模板""选题 brainstorming 模板"就是给你抄的现成方法。
+</blockquote>
+<h3 id="案例2ai-小红书带货">案例2：AI 小红书带货</h3>
+<blockquote>
+来源：自媒体公开报道。<strong>以下为公开报道中的头部极端案例，不代表普通用户的典型收益</strong>。
+</blockquote>
+<ul>
+<li><strong>李婉如</strong>：零粉账号，用 DeepSeek 生成《美妆避坑指南》，单篇 223 万浏览，6 天盈利超 40 万</li>
+<li><strong>@野XXX小薯条</strong>：65 天发布 134 篇笔记，卖出 5900 多单，营收 11.7 万</li>
+<li><strong>@王者猫车</strong>：69 粉账号，3 个月销售额突破 80 万</li>
+</ul>
+<blockquote>
+💡 以上是公开报道的头部案例，给你一个"做到极致能到哪里"的参考。日常稳定运营更现实的目标是月入 3000-10000，资料里的"AI 副业变现路径地图"详细给了每条变现路径的节奏。
+</blockquote>
+<h3 id="案例3qwen3-mcps-零代码方案">案例3：Qwen3 + MCPs 零代码方案</h3>
+<blockquote>
+来源：CSDN
+</blockquote>
+<ul>
+<li><strong>工具组合</strong>：Cherry Studio + Qwen3-235B（免费）+ 魔搭小红书 MCP</li>
+<li><strong>流程</strong>：搜索资讯 → 生成文案 → 生成配图 → 自动发布，全程零代码</li>
+<li><strong>成本</strong>：Qwen3 API 和文生图 MCP 均免费</li>
+</ul>
+<h3 id="案例4成都旅游账号矩阵">案例4：成都旅游账号矩阵</h3>
+<blockquote>
+来源：腾讯云开发者社区
+</blockquote>
+<p>用 OpenClaw 运营成都旅游方向，批量生成笔记数据参考：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>笔记标题</th>
+<th>点赞</th>
+<th>收藏</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>成都必去10个地方</td>
+<td>3.5万</td>
+<td>2.5万</td>
+</tr>
+<tr>
+<td>成都美食攻略</td>
+<td>2.8万</td>
+<td>1.9万</td>
+</tr>
+<tr>
+<td>成都酒店性价比之王</td>
+<td>7.5万</td>
+<td>5.2万</td>
+</tr>
+<tr>
+<td>成都3天2夜完美行程</td>
+<td>4.2万</td>
+<td>3.1万</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+💡 更多真实用户效果展示：<a href="https://github.com/xpzouying/xiaohongshu-mcp/issues/476" target="_blank" rel="noopener noreferrer">GitHub Issue #476 网友ShowCase</a>（⚠️ 需要梯子访问 GitHub）
+</blockquote>
+<hr />
+<h2 id="-踩过的坑">⚠️ 踩过的坑</h2>
+<h3 id="坑1发帖太猛被限流">坑1：发帖太猛被限流</h3>
+<p>一天发 10 多篇，推荐量暴跌。</p>
+<p><strong>解决</strong>：每天 2-3 篇，间隔 2 小时以上，新号更克制（一天 1 篇）。</p>
+<h3 id="坑2人设反复横跳">坑2：人设反复横跳</h3>
+<p>今天发美食明天发穿搭，算法不知道你是谁。</p>
+<p><strong>解决</strong>：选定 1-2 个垂直领域，所有内容围绕同一人设。</p>
+<h3 id="坑3不看数据瞎发">坑3：不看数据瞎发</h3>
+<p>每天发帖但不复盘，不知道什么有效。</p>
+<p><strong>解决</strong>：每周看一次数据，找到互动率最高的内容模式，复制放大。</p>
+<h3 id="坑4cookies-过期">坑4：cookies 过期</h3>
+<p>MCP 报错"未登录"。</p>
+<p><strong>解决</strong>：重新本地登录获取新 cookies.json，替换后重启 MCP 服务。有效期约 2-4 周。</p>
+<h3 id="坑5mac-上-chrome-登录冲突">坑5：Mac 上 Chrome 登录冲突</h3>
+<p>扫码后无法保存 cookies。</p>
+<p><strong>解决</strong>：运行登录工具前完全退出 Chrome（Cmd+Q）。</p>
+<h3 id="坑6图片路径错误">坑6：图片路径错误</h3>
+<p>发布时报错"图片路径错误"。</p>
+<p><strong>解决</strong>：使用你自己项目中的真实图片位置，目录名尽量保持英文、无空格，并确认文件可被发布工具读取。</p>
+<h3 id="坑7端口被占用">坑7：端口被占用</h3>
+<p>MCP 服务启动失败。</p>
+<p><strong>解决</strong>：检查端口占用。Windows：<code>netstat -ano | findstr 18060</code>。Mac/Linux：<code>lsof -i:18060</code></p>
+<h3 id="坑8发布成功但帖子不见">坑8：发布成功但帖子不见</h3>
+<p>含违禁词触发审核延迟或静默屏蔽。</p>
+<p><strong>解决</strong>：用违禁词检测工具提前扫描，避免纯搬运内容。</p>
+<h3 id="坑9笔记曝光极低">坑9：笔记曝光极低</h3>
+<p>新号冷启动期 + 可能含违禁词/引流内容。</p>
+<p><strong>解决</strong>：坚持垂直内容，新号前两周克制发布频率，个人简介不要带联系方式。</p>
+<hr />
+<h2 id="-执行清单">✅ 执行清单</h2>
+<h3 id="第一天">第一天</h3>
+<ul>
+<li>[ ] 下载 xiaohongshu-mcp 登录工具，扫码登录</li>
+<li>[ ] cookies.json 传到龙虾，启动 MCP 服务</li>
+<li>[ ] 用 MCP Inspector 验证连接</li>
+<li>[ ] 让龙虾搜索一条笔记试试</li>
+</ul>
+<h3 id="第一周">第一周</h3>
+<ul>
+<li>[ ] 龙虾搜索热门笔记，分析 3 个竞品账号</li>
+<li>[ ] AI 生成 3 篇笔记并发布</li>
+<li>[ ] 记录每篇数据（阅读、点赞、收藏）</li>
+</ul>
+<h3 id="第一个月">第一个月</h3>
+<ul>
+<li>[ ] 复盘数据，找到最佳选题方向</li>
+<li>[ ] 优化封面风格和文案模板</li>
+<li>[ ] 稳定日产 2-3 篇</li>
+</ul>
+<hr />
+<h2 id="-cookies-管理">📋 cookies 管理</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>部署方式</th>
+<th>cookies 路径</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>二进制文件</td>
+<td>程序所在目录 <code>cookies.json</code></td>
+</tr>
+<tr>
+<td>Docker</td>
+<td><code>/app/data/cookies.json</code></td>
+</tr>
+<tr>
+<td>Node.js 版</td>
+<td><code>~/.mcp/rednote/cookies.json</code></td>
+</tr>
+<tr>
+<td>Python 版</td>
+<td><code>./data/cookies.json</code> 或 <code>COOKIES_PATH</code> 环境变量</td>
+</tr>
+</tbody>
+</table></div>
+<p>多账号时每个账号一个 cookies.json，切换时替换文件重启服务即可。</p>
+<hr />
+<h2 id="-资源汇总">🔗 资源汇总</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>资源</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>xiaohongshu-mcp 主项目</td>
+<td><a href="https://github.com/xpzouying/xiaohongshu-mcp" target="_blank" rel="noopener noreferrer">GitHub</a>（⚠️ 需要梯子访问 GitHub）</td>
+</tr>
+<tr>
+<td>xiaohongshu-ops-skill（运营Skill）</td>
+<td><a href="https://github.com/Xiangyu-CAS/xiaohongshu-ops-skill" target="_blank" rel="noopener noreferrer">GitHub</a>（⚠️ 需要梯子访问 GitHub）</td>
+</tr>
+<tr>
+<td>openclaw-xhs（热点追踪+记忆导出）</td>
+<td><a href="https://github.com/zhjiang22/openclaw-xhs" target="_blank" rel="noopener noreferrer">GitHub</a>（⚠️ 需要梯子访问 GitHub）</td>
+</tr>
+<tr>
+<td>x-mcp 浏览器插件版</td>
+<td><a href="https://github.com/xpzouying/x-mcp" target="_blank" rel="noopener noreferrer">GitHub</a>（⚠️ 需要梯子访问 GitHub）</td>
+</tr>
+<tr>
+<td>魔搭 xhs_mcp_server</td>
+<td><a href="https://www.modelscope.cn/mcp/servers/@XGenerationLab/xhs_mcp_server" target="_blank" rel="noopener noreferrer">魔搭</a></td>
+</tr>
+<tr>
+<td>网友效果展示</td>
+<td><a href="https://github.com/xpzouying/xiaohongshu-mcp/issues/476" target="_blank" rel="noopener noreferrer">GitHub Issue #476</a>（⚠️ 需要梯子访问 GitHub）</td>
+</tr>
+<tr>
+<td>Gemini API 免费申请</td>
+<td><a href="https://aistudio.google.com" target="_blank" rel="noopener noreferrer">aistudio.google.com</a></td>
+</tr>
+<tr>
+<td>ClawHub 技能市场</td>
+<td><a href="https://github.com/openclaw/clawhub" target="_blank" rel="noopener noreferrer">github.com/openclaw/clawhub</a>（⚠️ 需要梯子访问 GitHub）</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="-最后的话">💡 最后的话</h2>
+<blockquote>
+xiaohongshu-mcp 能把小红书运营效率提升好几倍。核心思路：<strong>AI 干脏活累活（搜热点、写初稿、做封面、发布），你把控内容方向。</strong>
+
+先手动运营 1-2 周找到感觉，再用自动化放大效率。
+</blockquote>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 08-AI自动化运营</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="成果展示-看看AI自动化运营能做到什么.html" class="foot-link foot-prev" title="成果展示-看看AI自动化运营能做到什么">← 上一篇</a>
+<a href="OpenClaw自动化剪辑指南.html" class="foot-link foot-next" title="OpenClaw自动化剪辑指南">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="AI自动化剪辑工作流.html"><span>上一篇</span><strong>AI 自动化剪辑工作流</strong></a><a class="next" href="OpenClaw自动化剪辑指南.html"><span>下一篇</span><strong>OpenClaw 自动化剪辑指南</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#-使用须知">💡 使用须知</a><a class="toc-h2" href="#-核心工具xiaohongshu-mcp">🎯 核心工具：xiaohongshu-mcp</a><a class="toc-h3" href="#可用版本对比">可用版本对比</a><a class="toc-h2" href="#-登录流程">🔑 登录流程</a><a class="toc-h3" href="#方案a预编译二进制最简单">方案A：预编译二进制（最简单）</a><a class="toc-h3" href="#方案bdocker-部署">方案B：Docker 部署</a><a class="toc-h3" href="#方案c浏览器插件版零代码推荐">方案C：浏览器插件版（零代码，推荐）</a><a class="toc-h3" href="#方案d魔搭版零代码手机号登录">方案D：魔搭版（零代码，手机号登录）</a><a class="toc-h3" href="#方案ecookie-直接登录不用扫码">方案E：Cookie 直接登录（不用扫码）</a><a class="toc-h2" href="#-验证-mcp-服务">🔍 验证 MCP 服务</a><a class="toc-h2" href="#-接入-openclaw龙虾">📦 接入 OpenClaw（龙虾）</a><a class="toc-h3" href="#方式一直接配置-mcp">方式一：直接配置 MCP</a><a class="toc-h3" href="#方式二安装小红书-skill更省事">方式二：安装小红书 Skill（更省事）</a><a class="toc-h3" href="#方式三xiaohongshu-ops-skill功能最全">方式三：xiaohongshu-ops-skill（功能最全）</a><a class="toc-h3" href="#方式四接入-cursor-编辑器">方式四：接入 Cursor 编辑器</a><a class="toc-h2" href="#-运营链路">🔗 运营链路</a><a class="toc-h3" href="#mcp-全部能力">MCP 全部能力</a><a class="toc-h3" href="#发布图文示例">发布图文示例</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">08 AI自动化运营</a><a class="" href="AI自动化剪辑工作流.html">AI 自动化剪辑工作流</a><a class="current" href="OpenClaw小红书自动化运营.html">OpenClaw 小红书自动化运营</a><a class="" href="OpenClaw自动化剪辑指南.html">OpenClaw 自动化剪辑指南</a><a class="" href="成果展示-看看AI自动化运营能做到什么.html">AI 自动化运营成果展示</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>

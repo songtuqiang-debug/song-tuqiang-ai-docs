@@ -1,0 +1,13 @@
+<svg width="180" height="170" viewBox="0 0 180 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">开心的小鸟</title>
+  <desc id="desc">统一白色线稿小鸟，安静地陪你翻页。</desc>
+  <path d="M77 31C54 36 39 55 38 82C37 110 57 131 84 133C112 135 136 116 139 88C143 57 113 31 88 30C84 30 80 30 77 31Z" fill="#FFFFFF" stroke="#3A312D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M138 72L162 62L142 88" stroke="#3A312D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M58 78L23 65L56 63" stroke="#3A312D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M75 75C89 89 99 105 104 123" stroke="#3A312D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M82 133L71 158" stroke="#3A312D" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M105 130L120 156" stroke="#3A312D" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M92 60C97 64 103 64 108 60" stroke="#3A312D" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M69 24C64 14 68 8 77 6" stroke="#3A312D" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="103" cy="54" r="3.8" fill="#3A312D"/>
+</svg>

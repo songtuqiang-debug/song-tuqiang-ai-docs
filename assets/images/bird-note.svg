@@ -1,0 +1,11 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">小鸟提示</title>
+  <desc id="desc">统一白色线稿小鸟，站在纸页旁边提醒你慢慢看。</desc>
+  <path d="M70 30C50 34 36 52 35 77C34 103 50 124 74 128C100 132 124 116 130 91C138 61 111 31 84 29C79 28 74 29 70 30Z" fill="#FFFFFF" stroke="#3A312D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M129 73L151 64L132 88" stroke="#3A312D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M56 76L27 67L54 63" stroke="#3A312D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M66 72C78 86 86 101 91 116" stroke="#3A312D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M73 128L63 151" stroke="#3A312D" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M96 125L111 150" stroke="#3A312D" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="94" cy="57" r="4" fill="#3A312D"/>
+</svg>

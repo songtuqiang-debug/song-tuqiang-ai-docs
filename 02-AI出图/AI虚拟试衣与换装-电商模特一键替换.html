@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="围绕电商模特、服装展示和换装场景出图。">
+  <title>AI 虚拟试衣与换装 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a class="active" href="index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a href="../05-AI编程/index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">02-AI出图</a><span>/</span><span>AI 虚拟试衣与换装</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">02 / AI出图</p>
+        <h1>AI 虚拟试衣与换装</h1>
+        <p class="lead">围绕电商模特、服装展示和换装场景出图。</p>
+      </div>
+      <div class="notice-card"><strong>使用提醒</strong><p>本页内容用于学习和实践参考。涉及平台规则、账号安全、版权、隐私、费用或商业结果的部分，请以官方说明和你的实际情况为准。</p></div>
+      <main class="content-wrap">
+
+
+
+<blockquote>
+📅 2026年5月
+定位：给电商卖家省模特费、省拍摄时间的实用指南
+目标读者：淘宝/拼多多/小红书卖家、小型工作室、独立设计师
+</blockquote>
+<hr />
+<h2 id="这东西能帮你省什么">这东西能帮你省什么</h2>
+<p>做电商的都知道一组像样的模特图要多少钱。</p>
+<p>拍一次棚，请一个过得去的平面模特，加上场地、摄影师、化妆、修图，一套下来基础款 800 到 2000 块，出细节的精修图一套 3000 往上。上新一批 20 款的夏装，光模特费就能干掉小卖家小半个月的利润。</p>
+<p>然后还得等。档期、沟通、复拍、修图，正常流程一周起步，赶得急就得加钱。</p>
+<p>AI 虚拟试衣解决的就是这两件事：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>传统真人拍摄</th>
+<th>AI 虚拟试衣</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单张成本</td>
+<td>200～500 元</td>
+<td>免费～几元</td>
+</tr>
+<tr>
+<td>出图周期</td>
+<td>3～7 天</td>
+<td>几分钟到几小时</td>
+</tr>
+<tr>
+<td>改款成本</td>
+<td>重新拍</td>
+<td>换张图重生成</td>
+</tr>
+<tr>
+<td>模特多样性</td>
+<td>看你预算</td>
+<td>任意切换体型/肤色/风格</td>
+</tr>
+<tr>
+<td>批量上新</td>
+<td>档期限制</td>
+<td>想出几套出几套</td>
+</tr>
+</tbody>
+</table></div>
+<p>对小卖家来说这不是"锦上添花"，是"生死线"。一个月省下来的模特费，够再进一批货。</p>
+<p><strong>下一节告诉你哪些品类用 AI 试衣最赚，哪些品类需要搭配真人拍摄做组合。</strong></p>
+<hr />
+<h2 id="哪些品类用-ai-试衣最赚按成功率排序">哪些品类用 AI 试衣最赚（按成功率排序）</h2>
+<p>2026 年的 AI 试衣相比两年前强太多了，下面是 2026 年 5 月的实战推荐：</p>
+<p><strong>🟢 强烈推荐（成功率 90%+）：</strong></p>
+<ul>
+<li>棉 T、卫衣、基础款 T 恤</li>
+<li>简约连衣裙、衬衫、polo 衫</li>
+<li>单人正面/侧面静态展示</li>
+</ul>
+<p><strong>🟡 可以做（搭配技巧）：</strong></p>
+<ul>
+<li>真丝、雪纺、蕾丝（出图后用 PS 贴回原料质感）</li>
+<li>印花/LOGO 服装（出图后手动贴回印花，详见后文）</li>
+<li>半身近景（避开手部特写）</li>
+</ul>
+<p><strong>🔴 直接拍真人（这些场景拍摄反而更划算）：</strong></p>
+<ul>
+<li>礼服、西装、毛呢大衣（靠布料说话的高端品类）</li>
+<li>多人场景（情侣装、亲子装）</li>
+<li>高客单价旗舰款（用真人拍能直接拉转化）</li>
+</ul>
+<blockquote>
+💡 <strong>资料里"AI 出图提示词手册"专门有"服装电商品类提示词模板"</strong>，按上面的分类直接抄就行。新手第一个月只做"绿区"品类，单条出图成本 1-3 元，足够把流程跑顺。
+</blockquote>
+<ul>
+<li><strong>姿势不可控。</strong> 平铺图喂进去，出来的模特姿势是 AI 自己编的。想要统一姿势的整套图，得反复抽卡或配合 ControlNet 锁姿态。</li>
+</ul>
+<p><strong>结论：</strong> 基础款和快反款用 AI 能省 80% 模特费；高客单价品类可以"AI 出概念图 + 真人拍主图"组合，发挥两者最强环节。</p>
+<blockquote>
+💡 简单原则：这张图要挂主图还是详情页小图？详情页小图、色卡图、搭配场景图放心用 AI；高客单价主图建议搭配真人图做组合展示。
+</blockquote>
+<hr />
+<h2 id="工具对比2026-年-5-月">工具对比（2026 年 5 月）</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>类型</th>
+<th>使用门槛</th>
+<th>费用</th>
+<th>效果</th>
+<th>适合谁</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>淘宝商家后台 AI 模特</strong></td>
+<td>阿里官方</td>
+<td>零门槛</td>
+<td>绑定店铺免费，部分收费</td>
+<td>⭐⭐⭐⭐</td>
+<td>淘系卖家首选</td>
+</tr>
+<tr>
+<td><strong>可灵 AI 试衣</strong>（Kolors）</td>
+<td>在线平台</td>
+<td>零门槛</td>
+<td>免费额度 + 会员</td>
+<td>⭐⭐⭐⭐</td>
+<td>拼多多/小红书/抖店卖家</td>
+</tr>
+<tr>
+<td><strong>即梦 AI 试衣</strong></td>
+<td>在线平台</td>
+<td>零门槛</td>
+<td>免费额度</td>
+<td>⭐⭐⭐</td>
+<td>轻量入门、日常尝鲜</td>
+</tr>
+<tr>
+<td><strong>触站 AI 换装</strong></td>
+<td>在线平台</td>
+<td>零门槛</td>
+<td>免费 + 付费模板</td>
+<td>⭐⭐⭐</td>
+<td>想要模板快速出图</td>
+</tr>
+<tr>
+<td><strong>Kolors Virtual Try-On</strong>（开源）</td>
+<td>本地部署</td>
+<td>需显卡 + Python</td>
+<td>完全免费</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>批量上新、工作室</td>
+</tr>
+<tr>
+<td><strong>IDM-VTON</strong>（开源）</td>
+<td>本地部署</td>
+<td>需显卡 + Python</td>
+<td>完全免费</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>追求细节、懂技术</td>
+</tr>
+<tr>
+<td><strong>OOTDiffusion</strong>（开源）</td>
+<td>本地部署</td>
+<td>需显卡 + Python</td>
+<td>完全免费</td>
+<td>⭐⭐⭐⭐</td>
+<td>对样式控制要求高</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>一句话选工具：</strong></p>
+<ul>
+<li>你是<strong>淘宝卖家</strong>，优先用<strong>淘宝官方 AI 模特</strong>，数据打通，不额外训练，出图直接挂商品</li>
+<li>你是<strong>拼多多 / 小红书 / 抖店卖家</strong>，用<strong>可灵 AI 试衣</strong>，在线操作、效果稳定、出图快</li>
+<li>你<strong>想试试水、不想花钱</strong>，用<strong>即梦 AI</strong> 的试衣功能，每天有免费额度</li>
+<li>你有<strong>小工作室、一天出几十套图</strong>，装<strong>Kolors Virtual Try-On</strong> 本地版，无限出图</li>
+<li>你是<strong>独立设计师、要看打样效果</strong>，用 <strong>IDM-VTON</strong>，细节保真度最高</li>
+</ul>
+<hr />
+<h2 id="淘宝-ai-模特淘系卖家首选">淘宝 AI 模特（淘系卖家首选）</h2>
+<p>阿里官方在千牛后台集成了"AI 模特"，属于万相实验室的能力。最大优点是数据和店铺打通，出图直接发商品主图、详情页、SKU 图。</p>
+<h3 id="操作步骤">操作步骤</h3>
+<ol>
+<li>登录<strong>千牛工作台</strong>，搜"AI 模特"或"万相"进入万相实验室</li>
+<li>选商品图（直接从商品库挑，不用重传）</li>
+<li>选 AI 模特：女模、男模、童模，肤色体型发型都能调</li>
+<li>选场景：棚拍、街拍、室内预设</li>
+<li>选姿势：站立、行走、侧身、坐姿</li>
+<li>生成，10～30 秒出图，满意可直接"设为主图"</li>
+</ol>
+<h3 id="淘系卖家选它的三个理由">淘系卖家选它的三个理由</h3>
+<ul>
+<li><strong>合规：</strong> 平台自己的图不会被判"图片滥用"</li>
+<li><strong>直通率：</strong> 对直通车、引力魔方素材审核更友好</li>
+<li><strong>批量：</strong> 商家版支持批量生成，一晚上跑一季新品</li>
+</ul>
+<blockquote>
+⚠️ 注意：按次或按月收费，具体看店铺等级。加入"AI 提效计划"可能有免费额度。
+</blockquote>
+<hr />
+<h2 id="可灵-ai-试衣非淘系卖家首选">可灵 AI 试衣（非淘系卖家首选）</h2>
+<p>可灵（KlingAI）是快手旗下的 AI 平台，底层就是开源 Kolors Virtual Try-On 的商业版。对拼多多 / 小红书 / 抖店卖家来说，可灵是目前在线方案里效果最稳的。</p>
+<h3 id="操作步骤">操作步骤</h3>
+<ol>
+<li>打开 <a href="https://klingai.kuaishou.com" target="_blank" rel="noopener noreferrer">klingai.kuaishou.com</a>，手机号或快手账号登录</li>
+<li>首页找<strong>「AI 试衣」</strong>或<strong>「虚拟换装」</strong></li>
+<li>上传服装图：<strong>白底平铺图</strong> 最佳，模特穿着图次之，手机实物图先抠图</li>
+<li>选模特：性别、体型、肤色、发型；也能上传自己的模特照</li>
+<li>选场景：纯色、街拍、室内、户外、摄影棚</li>
+<li>生成，10～20 秒出图；不满意就重抽</li>
+</ol>
+<h3 id="什么情况下效果好-vs-翻车">什么情况下效果好 vs 翻车</h3>
+<p><strong>效果好：</strong> T恤、衬衫、连衣裙、卫衣、牛仔裤等版型规整基础款；纯色、小碎花、简单条纹；正侧面全身常规姿态。</p>
+<p><strong>翻车：</strong> 真丝薄纱蕾丝毛呢羽绒等特殊材质；大幅印花/字母 LOGO；超长裙/超大廓形外套；帽子围巾腰带叠穿。</p>
+<blockquote>
+💡 <strong>效率技巧：</strong>可灵会员版支持批量生成和参数锁定。50 款新品先定好模特+场景+姿势模板，批量跑，一小时两三百张。
+</blockquote>
+<hr />
+<h2 id="即梦-ai-试衣轻量入门">即梦 AI 试衣（轻量入门）</h2>
+<p><a href="https://jimeng.jianying.com" target="_blank" rel="noopener noreferrer">即梦</a>（字节系）的试衣是附带功能，胜在<strong>免费额度大、注册简单、国内直连</strong>。</p>
+<p>适合：还没决定要不要投入 AI 试衣先免费玩；小红书博主出一两张穿搭图；偶尔给自己 P 张试穿发朋友圈。</p>
+<p>操作：打开即梦官网 → 抖音账号登录 → 图片生成里的"AI 试穿"或图生图上传参考图 → 生成。</p>
+<p><strong>不推荐当电商主力。</strong> 它的优势是<strong>通用创意</strong>，不是<strong>电商精细化出图</strong>，复杂服装翻车率比可灵高。</p>
+<hr />
+<h2 id="触站-ai-换装模板党">触站 AI 换装（模板党）</h2>
+<p><a href="https://www.touchrom.com" target="_blank" rel="noopener noreferrer">触站</a>走"海量预设模板"路线。挑一个好看的模特模板把衣服"贴"上去，或上传自己的照片让 AI 帮你穿上。</p>
+<p><strong>坑点：</strong> 模板质量良莠不齐、高级模板付费、电商商用授权要单独确认。</p>
+<p>触站更适合<strong>个人穿搭博主</strong>，不是大批量上新的电商卖家。</p>
+<hr />
+<h2 id="kolors-virtual-try-on-本地部署工作室首选">Kolors Virtual Try-On 本地部署（工作室首选）</h2>
+<p>一天要出几十套图、一个月上百款新品，在线额度肯定不够，得上本地开源方案。</p>
+<p><strong>Kolors Virtual Try-On</strong> 是快手开源的，也是可灵 AI 试衣背后的模型。本地部署后效果和可灵网页版几乎一致，但<strong>无限出图、数据不上云</strong>。</p>
+<p><strong>环境要求：</strong> NVIDIA 显卡，显存 12GB 起（推荐 16GB/24GB）；Python 3.10+；硬盘 30GB+；建议 Linux 或 WSL2（Windows 能跑但要改代码）。</p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash"># 1. 克隆仓库
+git clone https://github.com/Kwai-Kolors/Kolors-Virtual-Try-On.git
+cd Kolors-Virtual-Try-On
+
+# 2. 虚拟环境
+conda create -n kolors-vton python=3.10
+conda activate kolors-vton
+
+# 3. 依赖
+pip install -r requirements.txt
+
+# 4. 下载预训练模型（国内用镜像）
+export HF_ENDPOINT=https://hf-mirror.com
+huggingface-cli download Kwai-Kolors/Kolors-Virtual-Try-On
+
+# 5. 启动 Web UI
+python app.py</pre></div>
+<p>启动后浏览器打开 <code>http://localhost:7860</code>。</p>
+<blockquote>
+💡 本地部署后可以配合 <a href="../11-便捷部署与本地工具/index.html">ComfyUI</a> 串起整套电商出图工作流：抠图 → 换装 → 换背景 → 换姿势 → 批量输出，一套节点图跑到底。
+</blockquote>
+<hr />
+<h2 id="idm-vton开源细节王">IDM-VTON（开源细节王）</h2>
+<p><a href="https://huggingface.co/spaces/yisol/IDM-VTON" target="_blank" rel="noopener noreferrer">IDM-VTON</a> 是学术界开源试衣的代表，强项是<strong>纹理、花纹、logo 的保真度</strong>。衣服有关键印花、品牌标识，IDM-VTON 比 Kolors 更能把细节"搬"过去。</p>
+<p><strong>在线 Demo：</strong> <a href="https://huggingface.co/spaces/yisol/IDM-VTON" target="_blank" rel="noopener noreferrer">huggingface.co/spaces/yisol/IDM-VTON</a>（⚠️ 需要梯子访问 HuggingFace），上传人物图+服装图，点 Generate。免费但要排队。</p>
+<p><strong>本地部署：</strong> 流程和 Kolors 类似，<code>git clone https://github.com/yisol/IDM-VTON.git</code> → 装依赖 → <code>python app.py</code>。显存要求名义 8GB+，实测建议 12GB 以上。</p>
+<p><strong>什么时候用 IDM-VTON 而不是 Kolors：</strong> 复杂印花/卡通图案/LOGO 要保留；商品详情页的高清细节图；领口袖口下摆线条要求高；褶皱质感要尽量真实。</p>
+<hr />
+<h2 id="实操流程从一张平铺图到一整套买家秀">实操流程：从一张平铺图到一整套买家秀</h2>
+<p>下面这套流程是给<strong>淘宝/拼多多卖家</strong>准备的完整实操链路。就按这个顺序走，别跳步。</p>
+<h3 id="第一步商品图预处理最重要决定出图下限">第一步：商品图预处理（最重要，决定出图下限）</h3>
+<p>原图垃圾，AI 救不回来。上传前必须做的事：</p>
+<ol>
+<li><strong>抠图去背景</strong>：用稿定、醒图、PS 或 <a href="https://www.remove.bg" target="_blank" rel="noopener noreferrer">remove.bg</a> 把服装抠成白底透明 PNG</li>
+<li><strong>摆正平铺</strong>：衣服要摆正，不要倾斜、不要翻折，袖子要铺开</li>
+<li><strong>去褶皱</strong>：明显的褶皱会被 AI 当成设计细节学习，手动 P 平或拍照前熨一下</li>
+<li><strong>保留关键细节</strong>：LOGO、印花、品牌标签要在图里清晰可见</li>
+</ol>
+<blockquote>
+经验值：预处理做得好的图，AI 出图成功率能从 30% 提到 70%。
+</blockquote>
+<h3 id="第二步选定模特标准形象">第二步：选定模特"标准形象"</h3>
+<p>别每次都换模特。定一个你品牌的"标准模特"形象：</p>
+<ul>
+<li><strong>女装店</strong>：身高 168cm、偏瘦、微笑、肤色自然的亚洲女生</li>
+<li><strong>男装店</strong>：身高 180cm、标准身材、短发的亚洲男生</li>
+<li><strong>童装店</strong>：5～8 岁、有表情、活泼的儿童</li>
+</ul>
+<p>统一模特形象的好处是<strong>店铺风格一致</strong>，买家看多几张就能认出你的店。</p>
+<h3 id="第三步批量出图">第三步：批量出图</h3>
+<ol>
+<li>在可灵/淘宝 AI 模特/本地 Kolors 里，锁定模特形象和场景</li>
+<li>把每款服装的平铺图依次上传</li>
+<li>每款至少生成 3～5 张，挑一张最好的</li>
+<li>存到本地文件夹，按 SKU 分类命名</li>
+</ol>
+<h3 id="第四步挑图最消耗人的一步">第四步：挑图（最消耗人的一步）</h3>
+<p>AI 批量出的图里：</p>
+<ul>
+<li>约 50% 能直接用</li>
+<li>约 30% 需要后期修一下</li>
+<li>约 20% 直接扔</li>
+</ul>
+<p>挑图时重点看：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>检查项</th>
+<th>常见问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>手部</td>
+<td>六指、手指融化、手腕角度反</td>
+</tr>
+<tr>
+<td>领口袖口</td>
+<td>歪掉、不对称、布料穿进肉里</td>
+</tr>
+<tr>
+<td>印花 LOGO</td>
+<td>变形、糊掉、错位</td>
+</tr>
+<tr>
+<td>下装衔接</td>
+<td>腰线不对、裙摆扭曲</td>
+</tr>
+<tr>
+<td>光影一致性</td>
+<td>面部光和服装光方向不一致</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="第五步后期精修">第五步：后期精修</h3>
+<p>留下来的图，用 PS / 醒图 / Photoshop Beta 快速修一下：</p>
+<ul>
+<li><strong>AI 生成式填充</strong>修手部、修 logo</li>
+<li><strong>仿制图章</strong>修小瑕疵</li>
+<li><strong>液化</strong>微调身形</li>
+<li><strong>曲线</strong>统一色调</li>
+</ul>
+<p>一张图平均 3～5 分钟能搞定，比重拍快百倍。</p>
+<h3 id="第六步挂图上新">第六步：挂图上新</h3>
+<ul>
+<li><strong>主图</strong>：用精修过的、无瑕疵的 AI 图（或搭配一张真人图）</li>
+<li><strong>详情页</strong>：AI 图 + 细节实拍图穿插，告诉买家"这是效果图，实物以细节图为准"</li>
+<li><strong>SKU 图</strong>：不同颜色直接让 AI 换色，不用重新拍</li>
+</ul>
+<blockquote>
+⚠️ <strong>合规提醒：</strong>部分平台要求电商主图"必须真实反映商品"，AI 生成图挂详情页是安全的，但挂主图要小心。淘系对 AI 图相对宽松（毕竟自家有 AI 模特），拼多多/抖店建议至少混搭一张真人实拍图。
+</blockquote>
+<hr />
+<h2 id="常见问题">常见问题</h2>
+<p><strong>Q：布料质感对不上怎么办？</strong></p>
+<p>（1）换材质更接近的 AI 模特图多抽几次；（2）用 IDM-VTON 代替 Kolors，保真度更高；（3）实在不行，这款衣服就别用 AI，老实拍。</p>
+<p><strong>Q：领口/袖口穿帮怎么修？</strong></p>
+<p>Photoshop Beta 的<strong>生成式填充</strong>，圈选出错区域，写"高领圆领 T 恤领口"之类的描述让 AI 重画。或者用醒图的"智能修复"。</p>
+<p><strong>Q：多人场景（情侣装/亲子装）能出吗？</strong></p>
+<p>2026 年 5 月的 AI 试衣在多人场景目前还不太稳，经常衣服串穿、人物融合。<strong>多人场景建议用真人拍</strong>，单人款式可以放心用 AI。</p>
+<p><strong>Q：光影不匹配怎么办？</strong></p>
+<p>这是 AI 把"模特"和"衣服"分别生成再合成的典型问题。（1）提示词里指定统一光源；（2）后期用 Camera Raw 的径向滤镜统一光影。</p>
+<p><strong>Q：生成的模特脸总是一个样？</strong></p>
+<p>可灵和 Kolors 都支持<strong>上传自己的模特人像</strong>作为参考，能出独特面孔。</p>
+<p><strong>Q：淘宝主图能用 AI 生成图吗？</strong></p>
+<p>淘系官方 AI 模特出的图<strong>肯定安全</strong>。第三方 AI 工具出的图没明文禁止，但"与实物严重不符"会被投诉。建议：（1）主图用 AI，细节图要有真人实拍；（2）详情页标注"效果图仅供参考"。</p>
+<p><strong>Q：AI 试衣能完全替代模特拍摄吗？</strong></p>
+<p><strong>不能。</strong> 基础款快反款能替代 70～80%；重点款、主推款、高客单价还得拍真人；品牌宣传视频必须拍真人。</p>
+<hr />
+<h2 id="结合-ai-出图-提示词手册">结合 AI 出图 + 提示词手册</h2>
+<p>AI 试衣不是孤立的工具，它是整套电商出图链路里的一环。</p>
+<h3 id="用提示词手册描述更适合-ai-试衣的服装模特">用提示词手册描述"更适合 AI 试衣"的服装/模特</h3>
+<p>想让 AI 试衣效果更好，在<strong>生成模特</strong>的阶段就要下功夫。比如在 Midjourney / FLUX / 即梦里出一个"干净、光比合理、姿态标准"的模特照，再拿去做试衣，效果远好于直接用网图。</p>
+<p>一个能用的模特生成提示词模板：</p>
+<div class="prompt-wrap"><pre class="prompt-block">full body portrait of an asian female model, 25 years old,
+standing pose, front view, neutral expression,
+plain white studio background, soft even lighting,
+clean minimalist aesthetic, professional fashion photography,
+high detail, 8k, shot on Hasselblad</pre></div>
+<p>具体的模型差异、提示词写法，去看 👉 <strong><a href="AI出图提示词手册-模型区分版.html">AI 出图提示词手册</a></strong>，里面有 GPT Image 2 / Midjourney V8.1 / FLUX.2 / SD 3.5 的完整对比和实操模板。</p>
+<h3 id="给服装图拍ai-友好的平铺图">给服装图拍"AI 友好"的平铺图</h3>
+<p>如果你有自拍能力，拍服装平铺图时记住这几点：</p>
+<ul>
+<li>白底或浅灰底，光线均匀</li>
+<li>衣服铺平、袖子展开、不折叠</li>
+<li>垂直俯拍，不要有透视畸变</li>
+<li>保留 5～10% 边距，不要紧贴画面边缘</li>
+</ul>
+<p>这种图喂给 AI 试衣工具，出图质量最稳定。</p>
+<hr />
+<h2 id="更进一步">更进一步</h2>
+<ul>
+<li>📂 <strong><a href="AI出图提示词手册-模型区分版.html">AI 出图提示词手册（模型区分版）</a></strong> — 学会写好模特生成提示词</li>
+<li>📂 <strong><a href="即梦AI-中文海报与人物场景图-国内用户友好.html">即梦 AI</a></strong> — 国内用户出图入门</li>
+<li>📂 <strong><a href="Canva可画-海报封面与图文排版-小白友好.html">Canva 可画</a></strong> — AI 出图后做详情页排版</li>
+<li>📂 <strong><a href="../11-便捷部署与本地工具/index.html">ComfyUI 工作流实战</a></strong> — 本地批量出图的完整工作流</li>
+<li>📂 <strong>[01-AI写作] 产品卖点提炼模板 / 案例11-电商产品文案批量生产</strong> — 配合出图的标题、卖点、详情页文案</li>
+</ul>
+<hr />
+<h2 id="收束">收束</h2>
+<p>AI 虚拟试衣在 2026 年已经是<strong>电商卖家必备</strong>的生产力工具了，但它不是魔法。</p>
+<p><strong>三条拿来就能用的结论：</strong></p>
+<ol>
+<li><strong>淘宝卖家</strong>直接用后台 AI 模特，合规省心</li>
+<li><strong>拼多多/小红书/抖店卖家</strong>用<strong>可灵 AI 试衣</strong>，在线操作最稳</li>
+<li><strong>一天几十套图的工作室</strong>装<strong>Kolors 本地版</strong>，无限出图</li>
+</ol>
+<p><strong>三件别做的事：</strong></p>
+<ol>
+<li>别把 AI 图当唯一素材，真人实拍至少混搭</li>
+<li>别对高端服装、复杂材质抱幻想</li>
+<li>别跳过"挑图+精修"这步，AI 批量生的图有三成直接扔</li>
+</ol>
+<p>省钱、省时间、省麻烦，这三件事 AI 试衣都能帮到。但<strong>品牌感、真实感、信任感</strong>还是得靠你自己的运营功夫。</p>
+<hr />
+<blockquote>
+📅 本文更新于 2026 年 5 月
+工具版本变化快，价格和功能以官方最新为准
+</blockquote>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 02-AI出图</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="AI写真与证件照-不用去照相馆了.html" class="foot-link foot-prev" title="AI写真与证件照-不用去照相馆了">← 上一篇</a>
+<a href="index.html" class="foot-link foot-next" title="AI实时换脸直播-从安装到开播全流程">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="AI写真与证件照-不用去照相馆了.html"><span>上一篇</span><strong>AI 写真与证件照</strong></a><a class="next" href="Canva可画-海报封面与图文排版-小白友好.html"><span>下一篇</span><strong>Canva 可画</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#这东西能帮你省什么">这东西能帮你省什么</a><a class="toc-h2" href="#哪些品类用-ai-试衣最赚按成功率排序">哪些品类用 AI 试衣最赚（按成功率排序）</a><a class="toc-h2" href="#工具对比2026-年-5-月">工具对比（2026 年 5 月）</a><a class="toc-h2" href="#淘宝-ai-模特淘系卖家首选">淘宝 AI 模特（淘系卖家首选）</a><a class="toc-h3" href="#操作步骤">操作步骤</a><a class="toc-h3" href="#淘系卖家选它的三个理由">淘系卖家选它的三个理由</a><a class="toc-h2" href="#可灵-ai-试衣非淘系卖家首选">可灵 AI 试衣（非淘系卖家首选）</a><a class="toc-h3" href="#操作步骤">操作步骤</a><a class="toc-h3" href="#什么情况下效果好-vs-翻车">什么情况下效果好 vs 翻车</a><a class="toc-h2" href="#即梦-ai-试衣轻量入门">即梦 AI 试衣（轻量入门）</a><a class="toc-h2" href="#触站-ai-换装模板党">触站 AI 换装（模板党）</a><a class="toc-h2" href="#kolors-virtual-try-on-本地部署工作室首选">Kolors Virtual Try-On 本地部署（工作室首选）</a><a class="toc-h2" href="#idm-vton开源细节王">IDM-VTON（开源细节王）</a><a class="toc-h2" href="#实操流程从一张平铺图到一整套买家秀">实操流程：从一张平铺图到一整套买家秀</a><a class="toc-h3" href="#第一步商品图预处理最重要决定出图下限">第一步：商品图预处理（最重要，决定出图下限）</a><a class="toc-h3" href="#第二步选定模特标准形象">第二步：选定模特&quot;标准形象&quot;</a><a class="toc-h3" href="#第三步批量出图">第三步：批量出图</a><a class="toc-h3" href="#第四步挑图最消耗人的一步">第四步：挑图（最消耗人的一步）</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">02 AI出图</a><a class="" href="AI生图这块现在到底怎么选-怎么用-怎么上车.html">AI 生图怎么选怎么用</a><a class="" href="AI出图提示词手册-模型区分版.html">AI 出图提示词手册</a><a class="" href="AI神奇玩法速查-20个普通人最容易上手的应用.html">20 个普通人易上手应用</a><a class="" href="AI写真与证件照-不用去照相馆了.html">AI 写真与证件照</a><a class="current" href="AI虚拟试衣与换装-电商模特一键替换.html">AI 虚拟试衣与换装</a><a class="" href="Canva可画-海报封面与图文排版-小白友好.html">Canva 可画</a><a class="" href="即梦AI-中文海报与人物场景图-国内用户友好.html">即梦 AI</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>

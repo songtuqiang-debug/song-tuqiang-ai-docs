@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="遇到安装问题先按常见路径排查。">
+  <title>常见安装报错手册 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../../index.html">首页</a>
+    <a href="../../index.html#modules">模块</a>
+    <a href="../../内容声明.html">内容声明</a>
+    <a href="../../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a href="../../05-AI编程/index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a href="../../09-AI智能体/index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a class="active" href="../index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../../index.html">首页</a><span>/</span><a href="../index.html">11-便捷部署与本地工具</a><span>/</span><span>常见安装报错手册</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">11 / 便捷部署与本地工具</p>
+        <h1>常见安装报错手册</h1>
+        <p class="lead">遇到安装问题先按常见路径排查。</p>
+      </div>
+      <div class="notice-card"><strong>使用提醒</strong><p>本页内容用于学习和实践参考。涉及平台规则、账号安全、版权、隐私、费用或商业结果的部分，请以官方说明和你的实际情况为准。</p></div>
+      <main class="content-wrap">
+
+
+
+<blockquote>
+遇到问题先别慌着重装！80% 的报错都能在这里找到答案。
+</blockquote>
+<hr />
+<h2 id="一看就懂报错排查三步法">一看就懂：报错排查三步法</h2>
+<ol>
+<li><strong>看报错信息的关键词</strong>（比如 "out of memory"、"port already in use"）</li>
+<li><strong>在下面找到对应的问题</strong></li>
+<li><strong>按顺序试解决方法</strong>（从简单到复杂）</li>
+</ol>
+<hr />
+<h2 id="1-docker-启动拉取失败">1. Docker 启动/拉取失败</h2>
+<h3 id="如果你遇到docker-启动后闪退报错-docker-desktop-is-unable-to-start">如果你遇到：Docker 启动后闪退、报错 "Docker Desktop is unable to start"</h3>
+<p><strong>试试这样做：</strong></p>
+<p><strong>Windows 用户：</strong></p>
+<ul>
+<li>检查 WSL2 有没有装：打开 PowerShell，输入 <code>wsl --status</code>，如果提示未安装，需要先去装 WSL2</li>
+<li>检查虚拟化有没有开：任务管理器→性能→CPU→"虚拟化：已启用"（没开的话需要进 BIOS 开）</li>
+<li>完全退出 Docker Desktop（右键系统托盘图标→Quit），再重新打开</li>
+<li>如果还是不行，去"控制面板→程序和功能→启用或关闭 Windows 功能"，确保"Hyper-V"和"适用于 Linux 的 Windows 子系统"都勾上了</li>
+</ul>
+<p><strong>Mac 用户：</strong></p>
+<ul>
+<li>确认 macOS 版本是否支持（Docker Desktop 需要 macOS 11+）</li>
+<li>如果是 Apple Silicon（M1/M2/M3），确保下载的是 Apple Chip 版本，不是 Intel 版本</li>
+</ul>
+<p><strong>所有用户：</strong></p>
+<ul>
+<li>重启电脑，有时候就这么简单</li>
+<li>Docker Desktop 免费版对个人使用是免费的，不需要付费</li>
+</ul>
+<hr />
+<h3 id="如果你遇到docker-拉镜像特别慢或者报-dial-tcp-lookup-xxx-no-such-host">如果你遇到：Docker 拉镜像特别慢，或者报 "dial tcp: lookup xxx: no such host"</h3>
+<p><strong>试试这样做：</strong></p>
+<ul>
+<li>给 Docker 配置国内镜像加速器：</li>
+<li>Docker Desktop → Settings → Docker Engine → 在 JSON 里加上：</li>
+</ul>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="json">    &quot;registry-mirrors&quot;: [
+      &quot;https://docker.m.daocloud.io&quot;,
+      &quot;https://docker.1panel.live&quot;
+    ]</pre></div>
+<ul>
+<li>点 "Apply & Restart"</li>
+<li>如果用了加速器还是慢，可能是你这个时间段网络不好，换个时间再试</li>
+<li>如果你有梯子/代理，Docker 默认不走代理，需要手动设置</li>
+</ul>
+<hr />
+<h2 id="2-端口被占用">2. 端口被占用</h2>
+<h3 id="如果你遇到启动时报-port-is-already-in-use-或-bind-address-already-in-use">如果你遇到：启动时报 "port is already in use" 或 "bind: address already in use"</h3>
+<p>这意味着你电脑上已经有别的程序占用了这个端口。换个说法：就像两个程序都想用同一个"门牌号"，后来的那个进不去。</p>
+<p><strong>试试这样做：</strong></p>
+<p><strong>第一步：找出是谁占用了端口</strong></p>
+<p>Windows（PowerShell）：</p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="powershell">netstat -ano | findstr :8080</pre></div>
+<p>（把 8080 换成你报错的那个端口号）</p>
+<p>Mac/Linux：</p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash">lsof -i :8080</pre></div>
+<p><strong>第二步：决定怎么做</strong></p>
+<ul>
+<li><strong>方案 A（推荐）：</strong> 换个端口启动。比如 ComfyUI 默认 8188，启动时可以改成 8288</li>
+<li>ComfyUI：修改启动参数里的端口</li>
+<li>Ollama：默认 11434</li>
+<li>Open WebUI：启动时把 <code>-p 3000:8080</code> 改成 <code>-p 3001:8080</code></li>
+<li>Dify：改 <code>.env</code> 文件里的端口</li>
+<li>n8n：默认 5678</li>
+<li>IOPaint：启动时 <code>--port=8081</code> 换一个</li>
+<li>FaceFusion：默认 7860</li>
+</ul>
+<ul>
+<li><strong>方案 B：</strong> 关掉占用端口的程序。找到是哪个程序在用，去任务管理器关掉它。</li>
+</ul>
+<p><strong>常见端口对照表：</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>默认端口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ComfyUI</td>
+<td>8188</td>
+</tr>
+<tr>
+<td>Ollama</td>
+<td>11434</td>
+</tr>
+<tr>
+<td>Open WebUI</td>
+<td>3000</td>
+</tr>
+<tr>
+<td>Dify</td>
+<td>80（主界面）</td>
+</tr>
+<tr>
+<td>n8n</td>
+<td>5678</td>
+</tr>
+<tr>
+<td>IOPaint</td>
+<td>8080</td>
+</tr>
+<tr>
+<td>FaceFusion</td>
+<td>7860</td>
+</tr>
+<tr>
+<td>LM Studio</td>
+<td>1234（API 服务器）</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="3-模型下载失败">3. 模型下载失败</h2>
+<h3 id="如果你遇到模型下载一半断了速度极慢下载完加载报错">如果你遇到：模型下载一半断了、速度极慢、下载完加载报错</h3>
+<p><strong>试试这样做：</strong></p>
+<p><strong>下载慢/断连（最常见）：</strong></p>
+<ul>
+<li><strong>国内用户首选：</strong> 去 ModelScope（魔搭，modelscope.cn）下载，阿里服务器国内飞快</li>
+<li><strong>HuggingFace 镜像：</strong> 在 LM Studio 设置里把下载源改成 <code>https://hf-mirror.com</code></li>
+<li><strong>换个时间下：</strong> 晚上高峰期（20:00-23:00）下载人多，建议睡前或早上挂机下</li>
+<li><strong>手动下载：</strong> 如果自动下载一直失败，直接在网页下载模型文件（.gguf），下完后放到对应目录：</li>
+<li>LM Studio：放到 <code>LM Studio/models/</code> 目录</li>
+<li>Ollama：用 <code>ollama create</code> 命令导入</li>
+<li>ComfyUI：放到 <code>ComfyUI/models/checkpoints/</code> 目录</li>
+</ul>
+<p><strong>下载完加载报错（"failed to load model"）：</strong></p>
+<ul>
+<li>检查文件大小：一个 7B Q4 量化模型大约 4-5GB，如果只有几百 MB，说明没下完整</li>
+<li>检查文件格式：LM Studio 要 <code>.gguf</code> 格式，ComfyUI 要 <code>.safetensors</code> 格式</li>
+<li>重新下载一次，很多时候就是下载过程中文件损坏了</li>
+</ul>
+<p><strong>下载了但找不到模型：</strong></p>
+<ul>
+<li>LM Studio：下载后在 "Chat" 页面的模型下拉列表里找</li>
+<li>Ollama：<code>ollama list</code> 查看已下载</li>
+<li>ComfyUI：模型放到对应目录后，重启 ComfyUI</li>
+</ul>
+<hr />
+<h2 id="4-gpu-不识别-cuda-报错">4. GPU 不识别 / CUDA 报错</h2>
+<h3 id="如果你遇到明明有显卡但提示-cuda-not-available-或只能用-cpu-跑">如果你遇到：明明有显卡，但提示 "CUDA not available" 或只能用 CPU 跑</h3>
+<p><strong>试试这样做：</strong></p>
+<p><strong>第一步：确认显卡驱动装了没</strong></p>
+<ul>
+<li>NVIDIA 显卡：去 nvidia.com/download 下载最新驱动</li>
+<li>装完后重启电脑</li>
+</ul>
+<p><strong>第二步：确认是 NVIDIA 显卡</strong></p>
+<ul>
+<li>AMD 和 Intel 显卡对 AI 工具的兼容性不如 NVIDIA，很多工具默认只支持 CUDA（NVIDIA 的技术）</li>
+<li>FaceFusion 是少数同时支持 NVIDIA/AMD/Intel 显卡的工具</li>
+</ul>
+<p><strong>第三步：确认 CUDA 版本</strong></p>
+<ul>
+<li>打开 CMD/终端，输入 <code>nvidia-smi</code>，看右上角的 CUDA Version</li>
+<li>ComfyUI 和 Ollama 通常需要 CUDA 11.8 或 12.x</li>
+</ul>
+<p><strong>第四步：检查工具设置</strong></p>
+<ul>
+<li>LM Studio：右侧设置里勾选 "GPU Offload"，把层数拉满</li>
+<li>Ollama：安装时会自动检测显卡，不需要额外设置</li>
+<li>ComfyUI：用 <code>run_nvidia_gpu.bat</code> 启动，不要用 <code>run_cpu.bat</code></li>
+<li>IOPaint：启动命令用 <code>--device=cuda</code>（不是 cpu）</li>
+<li>FaceFusion：安装时选 <code>--onnxruntime cuda</code></li>
+</ul>
+<p><strong>Mac 用户注意：</strong></p>
+<ul>
+<li>M 系列芯片没有 NVIDIA 显卡，但有 Metal 加速（Apple 自己的 GPU 加速）</li>
+<li>LM Studio 对 Apple Silicon 支持最好，会自动用 Metal 加速</li>
+<li>ComfyUI 在 Mac 上也能用 MPS 加速，但某些工作流可能不兼容</li>
+</ul>
+<hr />
+<h2 id="5-python-版本不对">5. Python 版本不对</h2>
+<h3 id="如果你遇到pip-install-报-requires-python-310-或各种依赖冲突">如果你遇到：pip install 报 "requires Python >= 3.10" 或各种依赖冲突</h3>
+<p><strong>试试这样做：</strong></p>
+<p><strong>检查 Python 版本：</strong></p>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash">python --version</pre></div>
+<p><strong>版本要求速查：</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>最低 Python 版本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IOPaint</td>
+<td>3.10</td>
+</tr>
+<tr>
+<td>FaceFusion（源码安装）</td>
+<td>3.12</td>
+</tr>
+<tr>
+<td>ComfyUI Portable</td>
+<td>不需要装 Python（内置）</td>
+</tr>
+<tr>
+<td>Ollama</td>
+<td>不需要 Python</td>
+</tr>
+<tr>
+<td>LM Studio</td>
+<td>不需要 Python</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>装错版本怎么办：</strong></p>
+<ul>
+<li>去 python.org 下载正确版本，安装时勾选"Add Python to PATH"</li>
+<li>如果你电脑上有多个 Python 版本，用 <code>python3.12</code> 或 <code>py -3.12</code> 来指定版本</li>
+<li>如果 pip 报权限错误，试试 <code>pip install --user xxx</code></li>
+</ul>
+<hr />
+<h2 id="6-依赖安装失败">6. 依赖安装失败</h2>
+<h3 id="如果你遇到pip-install-时各种红字报错装到一半卡住">如果你遇到：pip install 时各种红字报错、装到一半卡住</h3>
+<p><strong>试试这样做：</strong></p>
+<p><strong>通用方法（从简单到复杂）：</strong></p>
+<ol>
+<li>升级 pip 本身：<code>python -m pip install --upgrade pip</code></li>
+<li>不用缓存重装：<code>pip install xxx --no-cache-dir</code></li>
+<li>用国内镜像加速（适合国内用户）：</li>
+</ol>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash">   pip install xxx -i https://mirrors.aliyun.com/pypi/simple/</pre></div>
+<ol>
+<li>如果某个包一直装不上，试试单独装它：</li>
+</ol>
+<div class="prompt-wrap"><pre class="prompt-block" data-lang="bash">   # 比如 PyTorch 装不上
+   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121</pre></div>
+<p><strong>ComfyUI 自定义节点安装失败（"Import Failed"）：</strong></p>
+<ul>
+<li>打开 ComfyUI Manager，看哪个节点报错</li>
+<li>点 "Try Fix" 让它自动修复</li>
+<li>如果还是不行，去 <code>ComfyUI/custom_nodes/</code> 目录手动删掉那个节点文件夹，重新安装</li>
+<li>有些节点需要额外的系统依赖（比如 FFmpeg），根据报错提示安装</li>
+</ul>
+<p><strong>Dify/n8n Docker 依赖问题：</strong></p>
+<ul>
+<li>确保 <code>.env</code> 文件存在且配置正确（Dify 需要从 <code>.env.example</code> 复制一份改成 <code>.env</code>）</li>
+<li>确保 Docker Desktop 分配了足够的内存（Settings → Resources → Memory → 至少 8GB）</li>
+</ul>
+<hr />
+<h2 id="7-什么时候该停下来别继续折腾了">7. 什么时候该停下来，别继续折腾了</h2>
+<p>出现以下情况，建议先收手：</p>
+<ul>
+<li>你已经连续试了 <strong>30 分钟以上</strong>，但情况没有好转</li>
+<li>你的电脑配置<strong>明显低于最低要求</strong>（比如 8GB 内存想跑 Flux）</li>
+<li>你<strong>并不需要这个工具</strong>完成当前目标（只是为了"装一个试试"）</li>
+<li>是<strong>公司/学校电脑</strong>，受管控的设备本来就装不了这些东西</li>
+<li>报错信息你<strong>完全看不懂</strong>，网上也搜不到</li>
+</ul>
+<p><strong>停下来不等于失败。</strong> 很多工具都有在线版，或者换一个更简单的替代品。比如：</p>
+<ul>
+<li>ComfyUI 装不上 → 先用在线出图（Tensor.Art、LiblibAI）</li>
+<li>Dify 装不上 → 先用 Coze（扣子）在线版</li>
+<li>n8n 装不上 → 先用 n8n 在线版（app.n8n.cloud）</li>
+</ul>
+<blockquote>
+📅 本文档最后更新：2026年5月
+</blockquote>
+</main>
+
+<nav class="footer-nav">
+<a href="../index.html" class="foot-link foot-module">⬅ 返回 11-便捷部署与本地工具</a>
+<a href="../../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="../../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="硬件要求总表-你的电脑能不能跑.html"><span>上一篇</span><strong>硬件要求总表</strong></a><a class="next" href="../02-一键部署（推荐）/LM Studio本地模型指南.html"><span>下一篇</span><strong>LM Studio 本地模型指南</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#一看就懂报错排查三步法">一看就懂：报错排查三步法</a><a class="toc-h2" href="#1-docker-启动拉取失败">1. Docker 启动/拉取失败</a><a class="toc-h3" href="#如果你遇到docker-启动后闪退报错-docker-desktop-is-unable-to-start">如果你遇到：Docker 启动后闪退、报错 &quot;Docker Desktop is unable to start&quot;</a><a class="toc-h3" href="#如果你遇到docker-拉镜像特别慢或者报-dial-tcp-lookup-xxx-no-such-host">如果你遇到：Docker 拉镜像特别慢，或者报 &quot;dial tcp: lookup xxx: no such host&quot;</a><a class="toc-h2" href="#2-端口被占用">2. 端口被占用</a><a class="toc-h3" href="#如果你遇到启动时报-port-is-already-in-use-或-bind-address-already-in-use">如果你遇到：启动时报 &quot;port is already in use&quot; 或 &quot;bind: address already in use&quot;</a><a class="toc-h2" href="#3-模型下载失败">3. 模型下载失败</a><a class="toc-h3" href="#如果你遇到模型下载一半断了速度极慢下载完加载报错">如果你遇到：模型下载一半断了、速度极慢、下载完加载报错</a><a class="toc-h2" href="#4-gpu-不识别-cuda-报错">4. GPU 不识别 / CUDA 报错</a><a class="toc-h3" href="#如果你遇到明明有显卡但提示-cuda-not-available-或只能用-cpu-跑">如果你遇到：明明有显卡，但提示 &quot;CUDA not available&quot; 或只能用 CPU 跑</a><a class="toc-h2" href="#5-python-版本不对">5. Python 版本不对</a><a class="toc-h3" href="#如果你遇到pip-install-报-requires-python-310-或各种依赖冲突">如果你遇到：pip install 报 &quot;requires Python &gt;= 3.10&quot; 或各种依赖冲突</a><a class="toc-h2" href="#6-依赖安装失败">6. 依赖安装失败</a><a class="toc-h3" href="#如果你遇到pip-install-时各种红字报错装到一半卡住">如果你遇到：pip install 时各种红字报错、装到一半卡住</a><a class="toc-h2" href="#7-什么时候该停下来别继续折腾了">7. 什么时候该停下来，别继续折腾了</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="../index.html">11 便捷部署与本地工具</a><a class="" href="安装前准备清单-装之前先对号入座.html">安装前准备清单</a><a class="" href="硬件要求总表-你的电脑能不能跑.html">硬件要求总表</a><a class="current" href="常见安装报错手册-遇到问题先看这里.html">常见安装报错手册</a><a class="" href="../02-一键部署（推荐）/LM Studio本地模型指南.html">LM Studio 本地模型指南</a><a class="" href="../05-工具选型与中转方案/AI工具速查表-有梯子没梯子都能用.html">AI 工具速查表</a><a class="" href="../05-工具选型与中转方案/AI工具横向对比与选型指南.html">AI 工具横向对比与选型</a><a class="" href="../06-官方资源与下载/官方资源链接汇总-所有工具源头都在这里.html">官方资源链接汇总</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../../assets/js/main.js"></script>
+<script src="../../assets/js/search.js"></script>
+<script src="../../assets/js/copy.js"></script>
+</body>
+</html>

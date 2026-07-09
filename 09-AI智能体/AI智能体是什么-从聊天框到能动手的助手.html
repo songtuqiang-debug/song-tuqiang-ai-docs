@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="理解智能体和普通聊天机器人的区别。">
+  <title>AI 智能体是什么 · 宋图强 AI 实用文档精选版</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>window.SEARCH_INDEX_URL = "../../assets/data/search-index.json";</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../index.html" aria-label="宋图强 AI 实用文档精选版">
+    <span class="brand-mark">宋</span>
+    <span>宋图强 AI 实用文档精选版</span>
+  </a>
+  <nav class="top-links" aria-label="全站导航">
+    <a href="../index.html">首页</a>
+    <a href="../index.html#modules">模块</a>
+    <a href="../内容声明.html">内容声明</a>
+    <a href="../宋图强个人声明.html">个人声明</a>
+  </nav>
+  <div class="header-search">
+    <input class="site-search-input" type="search" placeholder="搜索文档、模板、工具..." autocomplete="off" aria-label="全站搜索">
+    <div class="search-results" role="listbox"></div>
+  </div>
+</header>
+
+<div class="site-shell">
+  <aside class="module-sidebar" aria-label="模块导航">
+    <a href="../00-快速开始/index.html"><span>00</span><strong>快速开始</strong></a>
+    <a href="../01-AI写作/index.html"><span>01</span><strong>AI写作</strong></a>
+    <a href="../02-AI出图/index.html"><span>02</span><strong>AI出图</strong></a>
+    <a href="../03-AI视频/index.html"><span>03</span><strong>AI视频</strong></a>
+    <a href="../04-AI做PPT/index.html"><span>04</span><strong>AI做PPT</strong></a>
+    <a href="../05-AI编程/index.html"><span>05</span><strong>AI编程</strong></a>
+    <a href="../06-AI办公/index.html"><span>06</span><strong>AI办公</strong></a>
+    <a href="../07-AI求职副业/index.html"><span>07</span><strong>AI求职副业</strong></a>
+    <a href="../08-AI自动化运营/index.html"><span>08</span><strong>AI自动化运营</strong></a>
+    <a class="active" href="index.html"><span>09</span><strong>AI智能体</strong></a>
+    <a href="../10-模型与提示词库/index.html"><span>10</span><strong>模型与提示词库</strong></a>
+    <a href="../11-便捷部署与本地工具/index.html"><span>11</span><strong>便捷部署与本地工具</strong></a>
+    <a href="../12-AI出海业务/index.html"><span>12</span><strong>AI出海业务</strong></a>
+  </aside>
+  
+<main class="doc-layout">
+  <section class="doc-main">
+    <nav class="breadcrumbs" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="index.html">09-AI智能体</a><span>/</span><span>AI 智能体是什么</span></nav>
+    <article class="article-card">
+      <div class="article-head">
+        <p class="module-label">09 / AI智能体</p>
+        <h1>AI 智能体是什么</h1>
+        <p class="lead">理解智能体和普通聊天机器人的区别。</p>
+      </div>
+      <div class="notice-card"><strong>使用提醒</strong><p>本页内容用于学习和实践参考。涉及平台规则、账号安全、版权、隐私、费用或商业结果的部分，请以官方说明和你的实际情况为准。</p></div>
+      <main class="content-wrap">
+
+
+
+<blockquote>
+📅 2026 年 5 月
+这一篇先把"智能体"这个词捅破——它没那么玄乎，就是 AI 从"光会聊天"升级到"能动手帮你干活"。看完这一篇，你就能判断什么时候该用聊天框、什么时候该用智能体。
+</blockquote>
+<hr />
+<h2 id="先看一个对比">先看一个对比</h2>
+<p>打开 ChatGPT 或豆包，你问："帮我整理一下这周收到的 30 封邮件，把发票相关的挑出来。"</p>
+<p>它会说：<strong>"好的，请把邮件内容发给我，我帮你整理。"</strong></p>
+<p>然后呢？你得自己一封封复制粘贴进对话框。30 封邮件你能复制 5 封就头大了。</p>
+<p>换一种用法：你装了一个能连接邮箱的 AI 助手，你说同一句话。</p>
+<p>它会：<strong>自己打开邮箱 → 一封封读完 → 把含发票/报销/税务关键词的挑出来 → 把附件下载到一个文件夹 → 列一张表给你看 → 问你"要不要再发一封统一回复"。</strong></p>
+<p>这就是区别。</p>
+<ul>
+<li><strong>聊天框 AI</strong>：你说，它答。它有嘴，没手。</li>
+<li><strong>AI 智能体（Agent）</strong>：你说，它去做。它有嘴，也有手。</li>
+</ul>
+<hr />
+<h2 id="5-个场景对比秒懂">5 个场景对比，秒懂</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>你想做的事</th>
+<th>聊天框 AI 怎么帮你</th>
+<th>AI 智能体怎么帮你</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>整理 PDF</strong></td>
+<td>给你整理思路、教你用什么工具</td>
+<td>直接打开你电脑上的 PDF 文件夹，把 50 份合同读完，按客户分类放进新文件夹</td>
+</tr>
+<tr>
+<td><strong>写日报</strong></td>
+<td>你把今天做的事告诉它，它帮你写</td>
+<td>自动从你的飞书任务/日历里取数据，写完发到你的微信</td>
+</tr>
+<tr>
+<td><strong>回邮件</strong></td>
+<td>给你写一份邮件草稿</td>
+<td>直接打开你的邮箱，挑出 5 封要回的，写好回复，等你点"发送"</td>
+</tr>
+<tr>
+<td><strong>追小红书热点</strong></td>
+<td>告诉你"可以搜 XX 关键词"</td>
+<td>每天早上自动爬 50 篇热门笔记，提炼今日 3 个选题给你</td>
+</tr>
+<tr>
+<td><strong>批量改图</strong></td>
+<td>教你用什么工具、怎么改</td>
+<td>一次性处理你文件夹里的 200 张图，加水印、改尺寸、统一命名</td>
+</tr>
+</tbody>
+</table></div>
+<p>看出来了吗？聊天框 AI 是"老师"——它给你方法。智能体是"实习生"——它替你执行。</p>
+<hr />
+<h2 id="智能体长什么样普通人最容易遇到的-5-种">智能体长什么样？普通人最容易遇到的 5 种</h2>
+<p>不要被"智能体"三个字吓到。你已经在用了，只是没意识到。</p>
+<h3 id="1-豆包智能体最容易上手">1. 豆包智能体（最容易上手）</h3>
+<p>打开豆包 App，底部有个"智能体"标签。里面全是别人做好的：作文批改助手、菜谱推荐官、英语口语陪练、面试模拟官……</p>
+<p><strong>点一下就能用，免费。</strong> 你也可以 5 分钟做一个属于自己的，比如"帮我写日报的助手"。</p>
+<p>详细玩法看本模块的《豆包智能体-5分钟做一个自己的AI助手》。</p>
+<h3 id="2-chatgpt-的-gpts">2. ChatGPT 的 GPTs</h3>
+<p>GPT 应用商店里几十万个智能体——做思维导图的、教你做菜的、帮你订酒店的、画 LOGO 的。需要 ChatGPT Plus 会员（约 $20/月），有梯子的人可以用。</p>
+<p>跟豆包智能体一个套路，区别是模型更强、玩法更野、要付费。</p>
+<h3 id="3-coze-扣子国内做智能体的主战场">3. Coze 扣子（国内做智能体的主战场）</h3>
+<p>字节出的"智能体平台"。打开 coze.cn，零代码就能拖出一个能跑的智能体——挂知识库、装工具、设定流程，全程不写代码。</p>
+<p>详细玩法看本模块的《Coze扣子-零代码搭建智能体》。</p>
+<h3 id="4-自动化运营工具其实也是智能体">4. 自动化运营工具（其实也是智能体）</h3>
+<p>OpenClaw、xiaohongshu-mcp、CutClaw、jianying-editor-skill——这些工具看起来像"自动化脚本"，本质上就是智能体。</p>
+<p>它们能：自动追小红书热点、自动写笔记、自动剪视频、自动发布。你只需要审一下质量。</p>
+<p>详细玩法看本模块的《AI自动化助手-让电脑自己干活》。</p>
+<h3 id="5-各类ai-助手类-app">5. 各类"AI 助手类 App"</h3>
+<p>剪映里的"图文成片助手"、Notion AI 的"自动整理笔记"、飞书的"妙记会议总结"、WPS AI 的"全文改稿"——这些都是智能体，只是套了产品壳子。</p>
+<blockquote>
+💡 <strong>划重点</strong>：智能体不是一个新东西。它就是 AI 加上"动手能力"。你不需要专门学"智能体技术"，会用工具就行。
+</blockquote>
+<hr />
+<h2 id="什么时候该用聊天框什么时候该用智能体">什么时候该用聊天框，什么时候该用智能体</h2>
+<p>不要为了用智能体而用智能体。判断标准就一条：<strong>这件事会重复做吗？</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>情况</th>
+<th>推荐用</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>想写一篇小红书笔记，今天就要</td>
+<td>聊天框（豆包/Claude）</td>
+<td>一次性的事，聊天框最快</td>
+</tr>
+<tr>
+<td>每天要处理 30 篇资料、提炼要点</td>
+<td>智能体（Coze/扣子工作流）</td>
+<td>做一次就能天天用，省时</td>
+</tr>
+<tr>
+<td>帮我把这份合同读懂</td>
+<td>聊天框</td>
+<td>一次性事件</td>
+</tr>
+<tr>
+<td>每周帮我整理 50 份合同到不同文件夹</td>
+<td>智能体（OpenClaw 类工具）</td>
+<td>重复劳动，值得让 AI 自动化</td>
+</tr>
+<tr>
+<td>翻译一段英文</td>
+<td>聊天框</td>
+<td>即时事件</td>
+</tr>
+<tr>
+<td>每天自动监控 5 个海外资讯网站，翻译重点给我</td>
+<td>智能体（Coze 定时任务 / n8n）</td>
+<td>持续追踪</td>
+</tr>
+<tr>
+<td>给我个减肥菜谱</td>
+<td>聊天框（豆包）</td>
+<td>一次性</td>
+</tr>
+<tr>
+<td>每天根据我的体重和当天食欲推荐三餐</td>
+<td>智能体（豆包智能体 + 长期记忆）</td>
+<td>个性化、长期</td>
+</tr>
+</tbody>
+</table></div>
+<p>简单说：<strong>一次性事用聊天框，重复事用智能体。</strong></p>
+<hr />
+<h2 id="为什么-2026-年要开始用智能体">为什么 2026 年要开始用智能体</h2>
+<p>2024 年大家还在比"哪个模型更聪明"。2025 年下半年起，方向变了——大家开始比"哪个模型动手能力更强"。</p>
+<p>到了 2026 年，主流 AI 工具基本都有"智能体能力"：</p>
+<ul>
+<li><strong>豆包</strong>：智能体、定时任务、长期记忆</li>
+<li><strong>扣子（Coze）</strong>：零代码搭智能体、工作流编排、技能商店</li>
+<li><strong>ChatGPT</strong>：GPTs、Tasks（定时任务）、Operator（操作浏览器）</li>
+<li><strong>Claude</strong>：Computer Use（直接控制你的电脑）、Skills（技能模块）</li>
+<li><strong>Gemini</strong>：Gemini Agent、深度研究模式</li>
+</ul>
+<p><strong>对普通人意味着什么</strong>：以前你用 AI 是"问问题"，现在你用 AI 是"派活儿"。这个转变很重要。</p>
+<p>举个具体例子：</p>
+<ul>
+<li>以前的工作方式："我要写本周复盘 → 打开豆包 → 一段一段贴数据 → 让它写"——耗时 30 分钟</li>
+<li>现在的工作方式："我有一个'周复盘智能体' → 周五下午 5 点自动跑 → 它从飞书拉数据、提炼亮点、生成报告 → 6 点发到我邮箱"——耗时 0 分钟，你只需要在 6 点审一下</li>
+</ul>
+<p>第二种方式不是"科幻"——2026 年用 Coze 或豆包智能体，30 分钟就能搭一个。</p>
+<hr />
+<h2 id="智能体的门槛问题这一段最重要">智能体的"门槛"问题（这一段最重要）</h2>
+<p>很多人听到"智能体"就慌，觉得"我又得学新技术了"。</p>
+<p>不用。</p>
+<p>按门槛从低到高排：</p>
+<h3 id="-零门槛90-的人停在这一档就够了">🟢 零门槛（90% 的人停在这一档就够了）</h3>
+<ul>
+<li>用别人做好的智能体——豆包智能体广场、Coze 技能商店、GPTs 商店</li>
+<li>找到合适的，点一下"添加"或"使用"，就能用</li>
+<li>跟跟它聊天就行，跟用普通 AI 没区别</li>
+</ul>
+<h3 id="-5-分钟门槛">🟡 5 分钟门槛</h3>
+<ul>
+<li>自己做一个简单智能体——豆包智能体、扣子的"一句话生成"</li>
+<li>不用拖控件、不用写代码，描述清楚需求就能做出来</li>
+<li>给个名字、给段提示词、点发布，就有了一个能用的智能体</li>
+</ul>
+<h3 id="-半小时门槛">🟠 半小时门槛</h3>
+<ul>
+<li>在 Coze/扣子里做一个工作流——挂知识库、加几个步骤、设定时任务</li>
+<li>拖拽式操作，照着教程走半小时能做出像样的东西</li>
+<li>适合有点耐心的普通人</li>
+</ul>
+<h3 id="-折腾门槛普通人不用碰">🔴 折腾门槛（普通人不用碰）</h3>
+<ul>
+<li>用 OpenClaw、n8n、Dify 这种本地工具部署</li>
+<li>接 API、用 Python、配置 MCP 协议</li>
+<li>这是技术派的玩具——本盘《08-AI自动化运营》和《11-便捷部署与本地工具》有详细文档</li>
+</ul>
+<p><strong>普通人的最佳路线</strong>：先在🟢档玩一周（用别人做好的）→ 觉得有些事可以"为我定制" → 进入🟡档（豆包/扣子做一个自己的）→ 这时候你已经比 80% 的人都先一步了。</p>
+<hr />
+<h2 id="一句话总结">一句话总结</h2>
+<blockquote>
+<strong>AI 智能体 = 给 AI 装上"手"。它不再只是回答你的问题，而是替你把事做完。</strong>
+</blockquote>
+<p>什么时候用？<strong>重复的事、繁琐的事、需要等待的事</strong>——都让智能体接手。</p>
+<p>怎么用？<strong>先看本模块剩下 4 份文档</strong>：</p>
+<ul>
+<li><a href="豆包智能体-5分钟做一个自己的AI助手.html">豆包智能体-5分钟做一个自己的AI助手</a> — 最低门槛上手</li>
+<li><a href="Coze扣子-零代码搭建智能体.html">Coze扣子-零代码搭建智能体</a> — 国内零代码主战场</li>
+<li><a href="AI自动化助手-让电脑自己干活.html">AI自动化助手-让电脑自己干活</a> — 让 AI 操作你的电脑</li>
+<li><a href="智能体场景速查-20个普通人能用的AI助手.html">智能体场景速查-20个普通人能用的AI助手</a> — 速查盘，挑一个直接用</li>
+</ul>
+<hr />
+<h2 id="常见疑问">常见疑问</h2>
+<p><strong>Q：智能体安全吗？它真的能动我的电脑/邮箱/账号？</strong></p>
+<p>A：分情况。</p>
+<ul>
+<li>豆包智能体、扣子智能体在<strong>云端运行</strong>——它们能调用各家平台的 API，不会真的访问你电脑文件</li>
+<li>OpenClaw 这类<strong>本地工具</strong>才会访问你的文件、操作你的浏览器——这种工具用之前看一下来源是否可靠</li>
+<li>涉及账号登录的智能体（比如自动发小红书），用 cookie/token 授权——你随时能撤销</li>
+</ul>
+<p><strong>Q：用智能体是不是要会写代码？</strong></p>
+<p>A：不要。豆包智能体和扣子的"一句话生成"完全是中文描述。给一段话，它给你做出来。</p>
+<p><strong>Q：免费的智能体跟付费的差别多大？</strong></p>
+<p>A：对普通人来说差别不大。豆包智能体免费、扣子免费版每天有额度（够普通人用十几次）、GPTs 需要 ChatGPT Plus（$20/月）。</p>
+<p>你需要付费的情况：每天用几十次、要更长的"记忆"、要接专业 API（比如查股票数据）。</p>
+<p><strong>Q：智能体会"幻觉"乱来吗？</strong></p>
+<p>A：会。智能体本质还是大模型，模型会幻觉它就会幻觉。</p>
+<p><strong>对策</strong>：让它干"可逆"的事（写草稿、读文件、做总结），别让它干"不可逆"的事（直接发邮件、直接转账）。涉及发布/付款的步骤，留一个人工确认按钮。</p>
+<p><strong>Q：我现在用豆包，需要"升级到"智能体吗？</strong></p>
+<p>A：不需要"升级"——豆包本身就内置了智能体功能。打开豆包 App 底部的"智能体"标签就能用。你也可以继续用聊天框，两者并不冲突。</p>
+<hr />
+<blockquote>
+💡 <strong>下一步建议</strong>：直接跳到 <a href="豆包智能体-5分钟做一个自己的AI助手.html">豆包智能体-5分钟做一个自己的AI助手</a>，跟着做一个属于你自己的助手出来。"做出来"比"看明白"重要 10 倍。
+</blockquote>
+</main>
+
+<nav class="footer-nav">
+<a href="index.html" class="foot-link foot-module">⬅ 返回 09-AI智能体</a>
+<a href="../index.html" class="foot-link foot-home">🏠 返回主页</a>
+<a href="豆包智能体-5分钟做一个自己的AI助手.html" class="foot-link foot-next" title="豆包智能体-5分钟做一个自己的AI助手">下一篇 →</a>
+<a href="../10-模型与提示词库/场景速查索引-45个提示词去哪找.html" class="foot-link foot-index">📑 场景速查索引</a>
+<a href="../index.html" class="foot-link foot-search">🔍 搜其他内容</a>
+</nav>
+    </article>
+    <nav class="pager" aria-label="上一篇下一篇"><a class="prev" href="index.html"><span>上一篇</span><strong>09 AI智能体</strong></a><a class="next" href="AI自动化助手-让电脑自己干活.html"><span>下一篇</span><strong>AI 自动化助手</strong></a></nav>
+  </section>
+  <aside class="doc-aside">
+    <nav class="page-toc" aria-label="页面目录"><div class="toc-title">目录</div><a class="toc-h2" href="#先看一个对比">先看一个对比</a><a class="toc-h2" href="#5-个场景对比秒懂">5 个场景对比，秒懂</a><a class="toc-h2" href="#智能体长什么样普通人最容易遇到的-5-种">智能体长什么样？普通人最容易遇到的 5 种</a><a class="toc-h3" href="#1-豆包智能体最容易上手">1. 豆包智能体（最容易上手）</a><a class="toc-h3" href="#2-chatgpt-的-gpts">2. ChatGPT 的 GPTs</a><a class="toc-h3" href="#3-coze-扣子国内做智能体的主战场">3. Coze 扣子（国内做智能体的主战场）</a><a class="toc-h3" href="#4-自动化运营工具其实也是智能体">4. 自动化运营工具（其实也是智能体）</a><a class="toc-h3" href="#5-各类ai-助手类-app">5. 各类&quot;AI 助手类 App&quot;</a><a class="toc-h2" href="#什么时候该用聊天框什么时候该用智能体">什么时候该用聊天框，什么时候该用智能体</a><a class="toc-h2" href="#为什么-2026-年要开始用智能体">为什么 2026 年要开始用智能体</a><a class="toc-h2" href="#智能体的门槛问题这一段最重要">智能体的&quot;门槛&quot;问题（这一段最重要）</a><a class="toc-h3" href="#-零门槛90-的人停在这一档就够了">🟢 零门槛（90% 的人停在这一档就够了）</a><a class="toc-h3" href="#-5-分钟门槛">🟡 5 分钟门槛</a><a class="toc-h3" href="#-半小时门槛">🟠 半小时门槛</a><a class="toc-h3" href="#-折腾门槛普通人不用碰">🔴 折腾门槛（普通人不用碰）</a><a class="toc-h2" href="#一句话总结">一句话总结</a><a class="toc-h2" href="#常见疑问">常见疑问</a></nav>
+    <div class="module-pages"><div class="toc-title">本模块精选</div><a class="" href="index.html">09 AI智能体</a><a class="current" href="AI智能体是什么-从聊天框到能动手的助手.html">AI 智能体是什么</a><a class="" href="AI自动化助手-让电脑自己干活.html">AI 自动化助手</a><a class="" href="Coze扣子-零代码搭建智能体.html">Coze 扣子智能体</a><a class="" href="智能体场景速查-20个普通人能用的AI助手.html">智能体场景速查</a><a class="" href="豆包智能体-5分钟做一个自己的AI助手.html">豆包智能体</a></div>
+  </aside>
+</main>
+
+</div>
+<footer class="site-footer">© 2026 宋图强 AI 实用文档精选版</footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/copy.js"></script>
+</body>
+</html>
